@@ -45,6 +45,12 @@
 .city-chip:hover { background: var(--gold-pale-deep); }
 .city-chip.active { background: var(--primary); color: var(--accent-on); }
 .city-chip .cnt { font-weight: 400; font-size: 13px; opacity: 0.75; }
+/* 看哪一科（261129）：只列有資料的科別，一次選一科 */
+.sp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.sp-row[hidden] { display: none; }
+.sp-row .lbl { font-size: 15px; font-weight: 700; color: var(--text-2); margin-right: 2px; }
+.vet-sp { font-size: 14px; color: var(--text-2); }
+.vet-sp b { font-weight: 700; color: var(--primary-deep); }
 
 .hint { margin: 4px 0 10px; font-size: 15px; color: var(--text-2); }
 .vet-list { display: grid; gap: 10px; }
@@ -104,6 +110,7 @@
     <a href="library.html">文獻庫</a>
     <a href="breeds.html">品種</a>
     <a href="feeding-calculator.html">餵食量計算</a>
+    <a href="search.html">搜尋</a>
     <a href="about.html">關於</a>
   </nav>
   <div class="head-tools">
@@ -169,6 +176,8 @@
     <button id="btnCat" class="btn btn-quiet" type="button" onclick="toggleCat()">只看貓專科</button>
     <span class="loc-status" id="locStatus" role="status"></span>
   </div>
+
+  <div class="sp-row" id="spRow" role="group" aria-label="看哪一科" hidden><span class="lbl">看哪一科</span></div>
 
   <div class="near-panel" id="nearPanel" hidden>
     <div class="near-row" id="radiusChips" role="group" aria-label="搜尋範圍"></div>
@@ -236,7 +245,8 @@ const EMPTY_ART = (document.getElementById('artEmpty') || {}).innerHTML || '';
 const FALLBACK_N = 5;              // 範圍內一家都沒有時，改列最近幾家
 const RADII = [1, 3, 5, 10, 20, 0];  // km；0 = 不限
 
-let filters = { city: '', district: '', q: '', only24h: false, onlyCat: false };
+let filters = { city: '', district: '', q: '', only24h: false, onlyCat: false, sp: '' };
+const SP_LIST = ['腫瘤', '心臟', '腎臟泌尿', '牙科'];
 let myLoc = null;   // {lat, lng, acc} 定位成功才填
 let radiusKm = 5;
 let autoLocate = false;
@@ -246,6 +256,7 @@ let autoLocate = false;
   const params = new URLSearchParams(window.location.search);
   if (params.get('only24h') === '1' || params.get('e') === '1') filters.only24h = true;
   if (params.get('cat') === '1') filters.onlyCat = true;
+  if (SP_LIST.includes(params.get('sp'))) filters.sp = params.get('sp');
   if (params.get('city')) filters.city = params.get('city');
   // near=1：進站就定位（「找附近夜間急診」入口用）；r=範圍 km
   if (params.get('near') === '1') autoLocate = true;
@@ -384,6 +395,35 @@ function toggleCat() {
   refreshAll();
 }
 
+// 看哪一科：只放有醫院的科別；家數是全台
+function renderSpChips() {
+  const row = document.getElementById('spRow');
+  const counts = Object.fromEntries(SP_LIST.map(s => [s, DATA.filter(v => (v.sp || []).includes(s)).length]));
+  const avail = SP_LIST.filter(s => counts[s] > 0);
+  row.hidden = avail.length === 0;
+  row.querySelectorAll('button').forEach(b => b.remove());
+  avail.forEach(s => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'city-chip' + (filters.sp === s ? ' active' : '');
+    b.setAttribute('aria-pressed', filters.sp === s ? 'true' : 'false');
+    b.innerHTML = `${s}<span class="cnt">${counts[s]}</span>`;
+    b.onclick = () => toggleSp(s);
+    row.appendChild(b);
+  });
+}
+
+function toggleSp(s) {
+  filters.sp = filters.sp === s ? '' : s;
+  const u = new URL(location.href);
+  filters.sp ? u.searchParams.set('sp', filters.sp) : u.searchParams.delete('sp');
+  history.replaceState(null, '', u);
+  renderSpChips();
+  updateFilterHint();
+  shown = pageSize();
+  refreshAll();
+}
+
 function toggle24h() {
   filters.only24h = !filters.only24h;
   const btn = document.getElementById('btn24h');
@@ -410,6 +450,11 @@ function updateFilterHint() {
     html = '<strong>關於「夜間急診」</strong>：'
          + '名單來自台北市、台中市、高雄市政府的公告，另收醫院自己官網公告的夜間急診（目前彰化縣 1 家）；其他縣市政府沒有公告名單。'
          + '各院的夜間時段不同，以各醫院公告為準。';
+  }
+  if (filters.sp) {
+    html += (html ? '<br>' : '') + `<strong>關於「${filters.sp}」</strong>：`
+         + '依醫院官網或院方社群寫的科別、門診或檢查治療項目，經人工核對後收錄，不代表醫師具有專科資格。'
+         + '目前收錄的醫院還不多，會陸續增加；沒有列出的醫院不代表沒有這一科，以各醫院公告為準。';
   }
   if (html) {
     hint.innerHTML = html;
@@ -469,6 +514,7 @@ function compute() {
     if (filters.district && v.d !== filters.district) return false;
     if (filters.only24h && v.e !== 1) return false;
     if (filters.onlyCat && v.cat !== 1) return false;
+    if (filters.sp && !(v.sp || []).includes(filters.sp)) return false;
     if (q) {
       const hay = (v.n + ' ' + v.a + ' ' + (v.d||'')).toLowerCase();
       if (!hay.includes(q)) return false;
@@ -557,6 +603,7 @@ function renderCard(v) {
       <div class="vet-name">${escapeHtml(v.n)}${badge24}${badgeCat}${badgeCf}${pos}${dist}</div>
       <div class="vet-meta">${telLink}${addr}</div>
       ${hours}
+      ${(v.sp || []).length ? `<div class="vet-sp">門診：${v.sp.map(s => s === filters.sp ? `<b>${escapeHtml(s)}</b>` : escapeHtml(s)).join('、')}</div>` : ''}
       <div class="vet-actions">${nav}${main}<details class="vet-more"><summary>更多</summary><div class="vet-more-list">${more}</div></details></div>
     </div>
   `;
@@ -584,6 +631,8 @@ document.getElementById('q').addEventListener('input', (e) => {
 // 同步 URL 參數 → 按鈕 active 狀態
 if (filters.only24h) document.getElementById('btn24h').classList.add('active');
 if (filters.onlyCat) document.getElementById('btnCat').classList.add('active');
+renderSpChips();
+if (filters.sp) updateFilterHint();
 updateFilterHint();  // URL 帶參數進來時也要顯示對應 hint
 
 refreshAll();

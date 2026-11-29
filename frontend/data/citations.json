@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "貓健康站 literature database",
-    "total": 330
+    "total": 337
   },
   "WILHELMY-2016-BREED-COAT-BEHAVIOR": {
     "title": "Behavioral associations with breed, coat type, and eye color in single-breed cats",
@@ -176,9 +176,7 @@
     "doi": "10.1177/1098612X221118761",
     "pmid": "36002137",
     "pmcid": "PMC10812230",
-    "cited_by": [
-      "cat-fip-guide-taiwan"
-    ]
+    "cited_by": []
   },
   "ACVIM-HCM-2020": {
     "title": "ACVIM Consensus Statement: Guidelines for the Classification, Diagnosis, and Management of Cardiomyopathies in Cats",
@@ -239,10 +237,8 @@
     "pmcid": "PMC11132203",
     "cited_by": [
       "cat-ckd-complete-guide",
-      "cat-diabetes-care",
       "cat-hyperthyroidism-senior",
-      "cat-life-stages-care-taiwan",
-      "cat-zoomies-night-activity"
+      "cat-life-stages-care-taiwan"
     ]
   },
   "AAFP-VACCINATION-2020": {
@@ -274,14 +270,12 @@
     "pmid": "32845224",
     "pmcid": "PMC11135662",
     "cited_by": [
-      "cat-adoption-guide-taiwan",
+      "fiv-felv-management-taiwan",
       "cat-cancer-tumors-guide",
+      "cat-adoption-guide-taiwan",
       "cat-eye-ear-problems-taiwan",
       "cat-leaving-home-taiwan",
-      "fiv-felv-management-taiwan",
-      "kitten-care-complete-taiwan",
-      "mixed-breed-cats-taiwan",
-      "new-cat-first-week-guide"
+      "kitten-care-complete-taiwan"
     ]
   },
   "AAFP-RETROVIRUS-2020": {
@@ -314,12 +308,10 @@
     "pmid": "31916872",
     "pmcid": "PMC11135720",
     "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-indoor-vs-outdoor-taiwan",
-      "cat-neutering-aftercare-taiwan",
       "fiv-felv-management-taiwan",
       "mixed-breed-cats-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
+      "cat-indoor-vs-outdoor-taiwan",
+      "cat-adoption-guide-taiwan"
     ]
   },
   "AAFP-SENIOR-2021": {
@@ -348,18 +340,14 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-ckd-complete-guide",
-      "cat-cognitive-dysfunction",
-      "cat-end-of-life-care-taiwan",
-      "cat-eye-ear-problems-taiwan",
       "cat-food-by-life-stage",
-      "cat-ibd-intestinal-disease",
       "cat-inappropriate-elimination",
-      "cat-life-stages-care-taiwan",
       "cat-litter-box-guide",
-      "cat-neutering-aftercare-taiwan",
-      "cat-zoomies-night-activity"
+      "cat-zoomies-night-activity",
+      "cat-ibd-intestinal-disease",
+      "cat-adoption-guide-taiwan",
+      "cat-end-of-life-care-taiwan",
+      "cat-life-stages-care-taiwan"
     ]
   },
   "AAFP-DENTAL-2025": {
@@ -389,7 +377,6 @@
     "url_verified": true,
     "cited_by": [
       "cat-dental-health-taiwan",
-      "cat-food-selection-taiwan",
       "cat-life-stages-care-taiwan"
     ]
   },
@@ -422,10 +409,7 @@
     "doi": "10.1177/1098612X241241951",
     "pmid": "38587872",
     "pmcid": "PMC11103309",
-    "cited_by": [
-      "cat-life-stages-care-taiwan",
-      "scottish-fold-breed-guide-taiwan"
-    ]
+    "cited_by": []
   },
   "AAFP-NUTRITION-2018": {
     "title": "Feline feeding programs: addressing behavioral needs to improve feline health and wellbeing",
@@ -455,13 +439,10 @@
     "doi": "10.1177/1098612X18791877",
     "pmcid": "PMC11343346",
     "cited_by": [
-      "cat-environment-enrichment-taiwan",
       "cat-food-by-life-stage",
-      "cat-food-selection-taiwan",
       "cat-hepatic-lipidosis",
-      "cat-life-stages-care-taiwan",
       "cat-obesity-weight-management",
-      "cat-zoomies-night-activity",
+      "cat-life-stages-care-taiwan",
       "kitten-care-complete-taiwan"
     ]
   },
@@ -520,15 +501,9 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-anxiety-stress-management",
-      "cat-cognitive-dysfunction",
       "cat-inappropriate-elimination",
       "cat-litter-box-guide",
-      "cat-neutering-aftercare-taiwan",
-      "cat-pheromone-products-guide",
-      "male-cat-urethral-obstruction",
-      "multi-cat-household-taiwan",
-      "renting-with-cats-taiwan"
+      "male-cat-urethral-obstruction"
     ]
   },
   "AAFP-HOSPICE-2023": {
@@ -590,13 +565,7 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-ckd-complete-guide",
-      "cat-cognitive-dysfunction",
-      "cat-diabetes-care",
-      "cat-end-of-life-care-taiwan",
-      "cat-food-by-life-stage",
-      "cat-hyperthyroidism-senior",
-      "cat-life-stages-care-taiwan"
+      "cat-ckd-complete-guide"
     ]
   },
   "CORNELL-DIABETES": {
@@ -623,14 +592,8 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-cancer-tumors-guide",
-      "cat-cognitive-dysfunction",
       "cat-diabetes-care",
-      "cat-food-selection-taiwan",
-      "cat-ibd-intestinal-disease",
-      "cat-inappropriate-elimination",
-      "cat-life-stages-care-taiwan",
-      "cat-obesity-weight-management"
+      "cat-inappropriate-elimination"
     ]
   },
   "CORNELL-FLUTD": {
@@ -658,15 +621,9 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-anxiety-stress-management",
-      "cat-cognitive-dysfunction",
-      "cat-environment-enrichment-taiwan",
-      "cat-food-selection-taiwan",
       "cat-inappropriate-elimination",
       "cat-litter-box-guide",
-      "cat-neutering-aftercare-taiwan",
-      "male-cat-urethral-obstruction",
-      "new-cat-first-week-guide"
+      "male-cat-urethral-obstruction"
     ]
   },
   "CORNELL-HYPERTHYROIDISM": {
@@ -694,10 +651,7 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-cognitive-dysfunction",
-      "cat-hyperthyroidism-senior",
-      "cat-life-stages-care-taiwan",
-      "cat-zoomies-night-activity"
+      "cat-hyperthyroidism-senior"
     ]
   },
   "CORNELL-HCM": {
@@ -724,11 +678,7 @@
       "hcm"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-hyperthyroidism-senior",
-      "mixed-breed-cats-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
-    ]
+    "cited_by": []
   },
   "WSAVA-VACCINATION-2024": {
     "title": "WSAVA Guidelines for the Vaccination of Dogs and Cats (2024 Update)",
@@ -762,7 +712,6 @@
       "cat-cancer-tumors-guide",
       "cat-leaving-home-taiwan",
       "cat-life-stages-care-taiwan",
-      "fiv-felv-management-taiwan",
       "kitten-care-complete-taiwan"
     ]
   },
@@ -796,10 +745,8 @@
     "pmid": "21649660",
     "cited_by": [
       "cat-food-by-life-stage",
-      "cat-food-selection-taiwan",
-      "cat-leaving-home-taiwan",
-      "cat-life-stages-care-taiwan",
-      "cat-obesity-weight-management"
+      "cat-obesity-weight-management",
+      "cat-leaving-home-taiwan"
     ]
   },
   "ASPCA-TOXIC-PLANTS": {
@@ -826,9 +773,7 @@
       "toxicology"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ],
+    "cited_by": [],
     "home_only": "ASPCA"
   },
   "ASPCA-TOXIC-FOODS": {
@@ -855,7 +800,9 @@
       "toxicology"
     ],
     "url_verified": true,
-    "cited_by": [],
+    "cited_by": [
+      "barf-raw-food-taiwan"
+    ],
     "home_only": "ASPCA"
   },
   "SNOWDON-CAT-MUSIC-2015": {
@@ -910,9 +857,7 @@
       "vet_visit"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "AAFP-CAT-FRIENDLY-VETERINARY-INTERACTION-GUID-2020": {
     "title": "Cat Friendly Veterinary Interaction Guidelines: Approach and Handling Techniques",
@@ -930,7 +875,10 @@
     "keywords": [],
     "disease_tags": [],
     "url_verified": false,
-    "cited_by": []
+    "cited_by": [
+      "cat-pheromone-products-guide",
+      "cat-leaving-home-taiwan"
+    ]
   },
   "AAFP-2022-AAFP-ISFM-CAT-FRIENDLY-VETERINARY-I-2022": {
     "title": "2022 AAFP/ISFM Cat Friendly Veterinary Interaction Guidelines: Approach and Handling Techniques",
@@ -948,10 +896,7 @@
     "keywords": [],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": [
-      "cat-anxiety-stress-management",
-      "cat-pheromone-products-guide"
-    ]
+    "cited_by": []
   },
   "AAFP-2022-ISFM-AAFP-CAT-FRIENDLY-VETERINARY-E-2022": {
     "title": "2022 ISFM/AAFP Cat Friendly Veterinary Environment Guidelines",
@@ -973,10 +918,7 @@
     "doi": "10.1177/1098612X221128763",
     "pmid": "36259498",
     "pmcid": "PMC10845436",
-    "cited_by": [
-      "cat-leaving-home-taiwan",
-      "cat-pheromone-products-guide"
-    ]
+    "cited_by": []
   },
   "AAFP-2022-AAFP-AAHA-ANTIMICROBIAL-STEWARDSHIP-2022": {
     "title": "2022 AAFP/AAHA Antimicrobial Stewardship Guidelines",
@@ -1032,17 +974,11 @@
     "disease_tags": [],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-cancer-tumors-guide",
-      "cat-ckd-complete-guide",
       "cat-food-by-life-stage",
+      "cat-cancer-tumors-guide",
+      "cat-adoption-guide-taiwan",
       "cat-life-stages-care-taiwan",
-      "cat-neutering-aftercare-taiwan",
-      "cat-obesity-weight-management",
-      "kitten-care-complete-taiwan",
-      "new-cat-first-week-guide",
-      "rehoming-cat-responsibly-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
+      "kitten-care-complete-taiwan"
     ]
   },
   "AAFP-2019-ZOONOSES-2019": {
@@ -1123,7 +1059,9 @@
     "keywords": [],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": []
+    "cited_by": [
+      "cat-anxiety-stress-management"
+    ]
   },
   "AAFP-2013-ENVIRONMENTAL-NEEDS-2013": {
     "title": "2013 Environmental Needs",
@@ -1143,22 +1081,18 @@
     "disease_tags": [],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
       "cat-aggression-causes-treatment",
       "cat-anxiety-stress-management",
-      "cat-cognitive-dysfunction",
-      "cat-environment-enrichment-taiwan",
-      "cat-hepatic-lipidosis",
       "cat-inappropriate-elimination",
-      "cat-indoor-vs-outdoor-taiwan",
-      "cat-leaving-home-taiwan",
       "cat-litter-box-guide",
-      "cat-obesity-weight-management",
-      "cat-pheromone-products-guide",
       "cat-zoomies-night-activity",
       "male-cat-urethral-obstruction",
       "new-cat-first-week-guide",
-      "should-i-adopt-cat-decision-taiwan"
+      "cat-hepatic-lipidosis",
+      "cat-indoor-vs-outdoor-taiwan",
+      "cat-adoption-guide-taiwan",
+      "cat-environment-enrichment-taiwan",
+      "cat-leaving-home-taiwan"
     ]
   },
   "AAFP-2012-FELINE-FRIENDLY-NURSING-CARE-2012": {
@@ -1182,8 +1116,7 @@
     "pmid": "22511476",
     "pmcid": "PMC11132257",
     "cited_by": [
-      "cat-leaving-home-taiwan",
-      "cat-pheromone-products-guide"
+      "cat-leaving-home-taiwan"
     ]
   },
   "AAFP-2006-BARTONELLA-SPP-2006": {
@@ -1222,15 +1155,9 @@
     "disease_tags": [],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-cognitive-dysfunction",
-      "cat-environment-enrichment-taiwan",
       "cat-inappropriate-elimination",
-      "cat-zoomies-night-activity",
-      "kitten-care-complete-taiwan",
       "kitten-socialization",
-      "mixed-breed-cats-taiwan",
-      "renting-with-cats-taiwan",
+      "cat-adoption-guide-taiwan",
       "should-i-adopt-cat-decision-taiwan"
     ]
   },
@@ -1304,11 +1231,7 @@
     "keywords": [],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": [
-      "cat-indoor-vs-outdoor-taiwan",
-      "cat-life-stages-care-taiwan",
-      "new-cat-first-week-guide"
-    ]
+    "cited_by": []
   },
   "CORNELL-CORNELL-VETERINARY-EXPERTS-ADDRESS-FELIN-2024": {
     "title": "Cornell Veterinary Experts Address Feline Nutrition",
@@ -1382,9 +1305,7 @@
     "keywords": [],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": [
-      "cat-indoor-vs-outdoor-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-WARNING-SIGNS-OF-CANCER-2024": {
     "title": "Warning signs of cancer",
@@ -1404,7 +1325,6 @@
     "url_verified": true,
     "cited_by": [
       "cat-cancer-tumors-guide",
-      "cat-end-of-life-care-taiwan",
       "cat-hepatic-lipidosis",
       "cat-ibd-intestinal-disease",
       "cat-life-stages-care-taiwan"
@@ -1464,11 +1384,7 @@
     "keywords": [],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": [
-      "cat-end-of-life-care-taiwan",
-      "cat-food-selection-taiwan",
-      "male-cat-urethral-obstruction"
-    ]
+    "cited_by": []
   },
   "CORNELL-RESPIRATORY-INFECTIONS-2024": {
     "title": "Respiratory Infections",
@@ -1487,11 +1403,9 @@
     "disease_tags": [],
     "url_verified": true,
     "cited_by": [
-      "cat-cancer-tumors-guide",
-      "cat-eye-ear-problems-taiwan",
-      "cat-leaving-home-taiwan",
       "mixed-breed-cats-taiwan",
-      "new-cat-first-week-guide"
+      "cat-eye-ear-problems-taiwan",
+      "cat-leaving-home-taiwan"
     ]
   },
   "CORNELL-SAFE-TOYS-AND-GIFTS-2024": {
@@ -1510,9 +1424,7 @@
     "keywords": [],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": [
-      "kitten-care-complete-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-SK-ELIZABETH-CAN-I-CATCH-FIV-FROM-MY-CAT-2024": {
     "title": "Ask Elizabeth: Can I catch FIV from my cat?",
@@ -1652,7 +1564,8 @@
     "doi": "10.1111/j.1939-1676.2009.0443.x",
     "pmid": "20391635",
     "cited_by": [
-      "cat-ibd-intestinal-disease"
+      "cat-ibd-intestinal-disease",
+      "cat-treats-supplements-taiwan"
     ]
   },
   "WSAVA-HEREDITARY-DISEASE-GUIDELINES-2022": {
@@ -1738,9 +1651,7 @@
     "disease_tags": [],
     "url_verified": true,
     "doi": "10.1111/jsap.13566",
-    "cited_by": [
-      "cat-zoomies-night-activity"
-    ]
+    "cited_by": []
   },
   "WSAVA-PROFESSIONAL-WELLNESS-GUIDELIN-2022": {
     "title": "WSAVA professional wellness guidelines",
@@ -1934,8 +1845,6 @@
     "cited_by": [
       "cat-ckd-complete-guide",
       "cat-end-of-life-care-taiwan",
-      "cat-food-by-life-stage",
-      "cat-food-selection-taiwan",
       "cat-life-stages-care-taiwan"
     ]
   },
@@ -2006,8 +1915,7 @@
     "doi": "10.5326/JAAHA-MS-6822",
     "pmid": "29314873",
     "cited_by": [
-      "cat-diabetes-care",
-      "cat-obesity-weight-management"
+      "cat-diabetes-care"
     ]
   },
   "OVERLEY-2005-FELINE-MAMMARY": {
@@ -2039,8 +1947,8 @@
     "doi": "10.1111/j.1939-1676.2005.tb02727.x",
     "pmid": "16095174",
     "cited_by": [
-      "cat-adoption-guide-taiwan",
       "cat-cancer-tumors-guide",
+      "cat-adoption-guide-taiwan",
       "cat-neutering-aftercare-taiwan",
       "kitten-care-complete-taiwan"
     ]
@@ -2069,19 +1977,7 @@
       "taiwan"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-food-by-life-stage",
-      "cat-food-selection-taiwan",
-      "cat-laws-taiwan",
-      "cat-leaving-home-taiwan",
-      "cat-neutering-aftercare-taiwan",
-      "mixed-breed-cats-taiwan",
-      "rehoming-cat-responsibly-taiwan",
-      "renting-with-cats-taiwan",
-      "scottish-fold-breed-guide-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
-    ]
+    "cited_by": []
   },
   "MOA-PET-POPULATION-2021": {
     "title": "110年度全國家犬貓數量調查",
@@ -2105,9 +2001,7 @@
       "statistics"
     ],
     "url_verified": true,
-    "cited_by": [
-      "mixed-breed-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "LY-PET-HOUSING-2017": {
     "title": "公寓大廈不得禁止飼養寵物議題之研析",
@@ -2133,9 +2027,9 @@
     ],
     "url_verified": true,
     "cited_by": [
+      "renting-with-cats-taiwan",
       "cat-adoption-guide-taiwan",
-      "cat-laws-taiwan",
-      "renting-with-cats-taiwan"
+      "cat-laws-taiwan"
     ]
   },
   "MOA-CAT-REGISTRATION-2024": {
@@ -2162,16 +2056,7 @@
       "taiwan"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-laws-taiwan",
-      "cat-neutering-aftercare-taiwan",
-      "kitten-care-complete-taiwan",
-      "kitten-socialization",
-      "mixed-breed-cats-taiwan",
-      "rehoming-cat-responsibly-taiwan",
-      "renting-with-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "APHIA-CAT-RABIES-2025": {
     "title": "貓狂犬病防疫措施 Q&A",
@@ -2200,15 +2085,12 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
       "cat-aggression-causes-treatment",
-      "cat-indoor-vs-outdoor-taiwan",
+      "cat-adoption-guide-taiwan",
       "cat-laws-taiwan",
       "cat-leaving-home-taiwan",
       "cat-life-stages-care-taiwan",
-      "cat-neutering-aftercare-taiwan",
-      "kitten-care-complete-taiwan",
-      "rehoming-cat-responsibly-taiwan"
+      "kitten-care-complete-taiwan"
     ]
   },
   "GANDOLFI-2016-TRPV4": {
@@ -2284,9 +2166,7 @@
     "status": "approved",
     "url": "https://www.aspca.org/",
     "url_verified": true,
-    "cited_by": [
-      "barf-raw-food-taiwan"
-    ],
+    "cited_by": [],
     "home_only": "ASPCA"
   },
   "AAHA-FLUID-2024": {
@@ -2310,7 +2190,6 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-ckd-complete-guide",
       "cat-hepatic-lipidosis"
     ]
   },
@@ -2336,9 +2215,7 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "barf-raw-food-taiwan",
-      "cat-food-selection-taiwan",
-      "cat-toxoplasma-pregnancy"
+      "barf-raw-food-taiwan"
     ]
   },
   "FREDRIKSSON-AHOMAA-2017-RMBD": {
@@ -2388,9 +2265,7 @@
     ],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": [
-      "cat-food-selection-taiwan"
-    ]
+    "cited_by": []
   },
   "MILLS-2011-SPRAYING-META": {
     "title": "A meta-analysis of studies of treatments for feline urine spraying",
@@ -2413,11 +2288,7 @@
     "url_verified": true,
     "doi": "10.1371/journal.pone.0018448",
     "pmid": "21525994",
-    "cited_by": [
-      "cat-anxiety-stress-management",
-      "cat-inappropriate-elimination",
-      "cat-pheromone-products-guide"
-    ]
+    "cited_by": []
   },
   "VITALE-2018-PHEROMONES": {
     "title": "Tools for managing feline problem behaviors: Pheromone therapy",
@@ -2440,13 +2311,7 @@
     "url_verified": true,
     "doi": "10.1177/1098612X18806759",
     "pmid": "30375946",
-    "cited_by": [
-      "cat-aggression-causes-treatment",
-      "cat-anxiety-stress-management",
-      "cat-inappropriate-elimination",
-      "cat-pheromone-products-guide",
-      "multi-cat-household-taiwan"
-    ]
+    "cited_by": []
   },
   "STELLA-2011-SICKNESS-BEHAVIOR": {
     "title": "Sickness behaviors in response to unusual external events in healthy cats and cats with feline interstitial cystitis",
@@ -2495,11 +2360,9 @@
     "cited_by": [
       "cat-aggression-causes-treatment",
       "cat-anxiety-stress-management",
-      "cat-environment-enrichment-taiwan",
-      "cat-pheromone-products-guide",
       "kitten-socialization",
-      "multi-cat-household-taiwan",
-      "new-cat-first-week-guide"
+      "new-cat-first-week-guide",
+      "cat-environment-enrichment-taiwan"
     ]
   },
   "IRIS-CKD-2026": {
@@ -2529,10 +2392,7 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-ckd-complete-guide",
-      "cat-end-of-life-care-taiwan",
-      "cat-eye-ear-problems-taiwan",
-      "cat-life-stages-care-taiwan"
+      "cat-ckd-complete-guide"
     ]
   },
   "IRIS-CKD-TREATMENT-2026": {
@@ -2563,10 +2423,8 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-ckd-complete-guide",
-      "cat-end-of-life-care-taiwan",
       "cat-food-by-life-stage",
-      "cat-food-selection-taiwan",
+      "cat-end-of-life-care-taiwan",
       "cat-life-stages-care-taiwan"
     ]
   },
@@ -2591,7 +2449,6 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-anxiety-stress-management",
       "cat-inappropriate-elimination",
       "cat-litter-box-guide"
     ]
@@ -2619,11 +2476,7 @@
       "statistics"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-laws-taiwan",
-      "mixed-breed-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "MOA-PET-POPULATION-2025": {
     "title": "全國家犬貓飼養數量最新推估結果（114年調查）",
@@ -2647,11 +2500,7 @@
       "statistics"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-laws-taiwan",
-      "mixed-breed-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "TW-PET-BUSINESS-RULES": {
     "title": "特定寵物業管理辦法",
@@ -2677,14 +2526,10 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-laws-taiwan",
-      "cat-leaving-home-taiwan",
       "kitten-socialization",
-      "mixed-breed-cats-taiwan",
-      "rehoming-cat-responsibly-taiwan",
       "scottish-fold-breed-guide-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
+      "cat-laws-taiwan",
+      "cat-leaving-home-taiwan"
     ]
   },
   "ONEILL-2015-CAT-LONGEVITY": {
@@ -2715,8 +2560,8 @@
     "pmid": "24925771",
     "pmcid": "PMC10816413",
     "cited_by": [
-      "cat-indoor-vs-outdoor-taiwan",
       "mixed-breed-cats-taiwan",
+      "cat-indoor-vs-outdoor-taiwan",
       "should-i-adopt-cat-decision-taiwan"
     ]
   },
@@ -2975,10 +2820,7 @@
       "statistics"
     ],
     "url_verified": true,
-    "cited_by": [
-      "mixed-breed-cats-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-TOXOPLASMOSIS": {
     "title": "Toxoplasmosis in Cats — Cornell Feline Health Center",
@@ -3005,11 +2847,7 @@
       "zoonosis"
     ],
     "url_verified": true,
-    "cited_by": [
-      "barf-raw-food-taiwan",
-      "cat-indoor-vs-outdoor-taiwan",
-      "cat-toxoplasma-pregnancy"
-    ]
+    "cited_by": []
   },
   "TW-CDC-TOXOPLASMOSIS-2026": {
     "title": "國內新增弓形蟲感染症確定病例 籲請民眾避免生食及落實手部衛生",
@@ -3034,10 +2872,7 @@
       "taiwan"
     ],
     "url_verified": true,
-    "cited_by": [
-      "barf-raw-food-taiwan",
-      "cat-toxoplasma-pregnancy"
-    ]
+    "cited_by": []
   },
   "TW-HPA-PRENATAL-CARE": {
     "title": "孕婦產前檢查項目及補助金額",
@@ -3090,17 +2925,7 @@
       "law"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-aggression-causes-treatment",
-      "cat-indoor-vs-outdoor-taiwan",
-      "cat-laws-taiwan",
-      "cat-leaving-home-taiwan",
-      "cat-life-stages-care-taiwan",
-      "kitten-care-complete-taiwan",
-      "rehoming-cat-responsibly-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-PANLEUKOPENIA": {
     "title": "Feline Panleukopenia Virus — Cornell Feline Health Center",
@@ -3126,9 +2951,7 @@
       "vaccination"
     ],
     "url_verified": true,
-    "cited_by": [
-      "kitten-care-complete-taiwan"
-    ]
+    "cited_by": []
   },
   "WSAVA-SELECTING-PET-FOODS-2021": {
     "title": "WSAVA Global Nutrition Committee: Guidelines on Selecting Pet Foods",
@@ -3182,8 +3005,7 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-food-selection-taiwan",
-      "cat-obesity-weight-management"
+      "cat-food-selection-taiwan"
     ]
   },
   "AAFCO-PFLM-TRIFOLD-2023": {
@@ -3209,9 +3031,7 @@
       "nutrition"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-food-selection-taiwan"
-    ]
+    "cited_by": []
   },
   "WSAVA-TREATS-CAT-2024": {
     "title": "Feeding treats to your cat",
@@ -3236,7 +3056,6 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-obesity-weight-management",
       "cat-treats-supplements-taiwan"
     ]
   },
@@ -3264,9 +3083,9 @@
     "url_verified": true,
     "cited_by": [
       "barf-raw-food-taiwan",
-      "cat-food-by-life-stage",
-      "cat-food-selection-taiwan",
       "cat-obesity-weight-management",
+      "cat-food-selection-taiwan",
+      "cat-life-stages-care-taiwan",
       "cat-treats-supplements-taiwan"
     ]
   },
@@ -3294,10 +3113,9 @@
     "url_verified": true,
     "cited_by": [
       "cat-food-by-life-stage",
-      "cat-food-selection-taiwan",
       "cat-obesity-weight-management",
-      "cat-treats-supplements-taiwan",
-      "kitten-care-complete-taiwan"
+      "cat-food-selection-taiwan",
+      "cat-treats-supplements-taiwan"
     ]
   },
   "CORNELL-HAIRBALLS": {
@@ -3324,7 +3142,6 @@
     "url_verified": true,
     "cited_by": [
       "cat-home-grooming-guide",
-      "cat-ibd-intestinal-disease",
       "cat-treats-supplements-taiwan"
     ]
   },
@@ -3355,8 +3172,7 @@
     "pmid": "38055304",
     "pmcid": "PMC10811760",
     "cited_by": [
-      "scottish-fold-breed-guide-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
+      "scottish-fold-breed-guide-taiwan"
     ]
   },
   "VELIE-2023-SCOTTISH-FOLD-PREVALENCE": {
@@ -3386,8 +3202,7 @@
     "pmid": "38031079",
     "pmcid": "PMC10685627",
     "cited_by": [
-      "scottish-fold-breed-guide-taiwan",
-      "should-i-adopt-cat-decision-taiwan"
+      "scottish-fold-breed-guide-taiwan"
     ]
   },
   "CORNELL-EAR-DISORDERS": {
@@ -3410,10 +3225,7 @@
       "ear"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan",
-      "cat-home-grooming-guide"
-    ]
+    "cited_by": []
   },
   "CORNELL-DENTAL-DISEASE": {
     "title": "Feline Dental Disease",
@@ -3436,11 +3248,7 @@
       "dental"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-dental-health-taiwan",
-      "cat-home-grooming-guide",
-      "cat-life-stages-care-taiwan"
-    ]
+    "cited_by": []
   },
   "TW-PET-REGISTRATION-RULES": {
     "title": "寵物登記管理辦法",
@@ -3466,12 +3274,10 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
-      "cat-laws-taiwan",
-      "kitten-care-complete-taiwan",
-      "mixed-breed-cats-taiwan",
       "rehoming-cat-responsibly-taiwan",
-      "renting-with-cats-taiwan"
+      "renting-with-cats-taiwan",
+      "cat-laws-taiwan",
+      "kitten-care-complete-taiwan"
     ]
   },
   "ASPCA-PET-PLANNING": {
@@ -3523,7 +3329,6 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-adoption-guide-taiwan",
       "renting-with-cats-taiwan",
       "should-i-adopt-cat-decision-taiwan"
     ]
@@ -3550,9 +3355,7 @@
       "taiwan"
     ],
     "url_verified": true,
-    "cited_by": [
-      "renting-with-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "TW-RENTAL-HOUSING-ACT": {
     "title": "租賃住宅市場發展及管理條例（第 7、10 條）",
@@ -3602,9 +3405,7 @@
       "taiwan"
     ],
     "url_verified": true,
-    "cited_by": [
-      "renting-with-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "NLIA-PET-INSURANCE-REF": {
     "title": "寵物綜合保險參考條款（一般獸醫院版）",
@@ -3705,9 +3506,7 @@
     "doi": "10.1016/S1098-612X(03)00052-4",
     "pmid": "14623204",
     "pmcid": "PMC10822557",
-    "cited_by": [
-      "cat-ckd-complete-guide"
-    ]
+    "cited_by": []
   },
   "VOLTA-2010-CHARTREUX-PKD": {
     "title": "Polycystic kidney disease in a Chartreux cat",
@@ -4553,11 +4352,7 @@
       "obesity"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-food-by-life-stage",
-      "cat-life-stages-care-taiwan",
-      "cat-obesity-weight-management"
-    ]
+    "cited_by": []
   },
   "TW-MOHW-1925-HOTLINE": {
     "title": "安心專線108年12月20日正式單軌使用1925 號碼改變 關心不變",
@@ -4579,9 +4374,7 @@
     ],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": [
-      "cat-end-of-life-care-taiwan"
-    ]
+    "cited_by": []
   },
   "WSAVA-MCS-CAT": {
     "title": "Muscle Condition Score — Cat (WSAVA Global Nutrition Toolkit)",
@@ -4607,7 +4400,6 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-food-by-life-stage",
       "cat-obesity-weight-management"
     ]
   },
@@ -4634,8 +4426,7 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-food-by-life-stage",
-      "cat-obesity-weight-management"
+      "cat-food-by-life-stage"
     ]
   },
   "WSAVA-SAVVY-CAT-OWNER-2013": {
@@ -4717,9 +4508,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/conjunctivitis",
     "url_verified": true,
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-VISION-PROBLEMS": {
     "title": "Feline Vision Problems: A Host of Possible Causes",
@@ -4734,11 +4523,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-vision-problems-host-possible-causes",
     "url_verified": true,
-    "cited_by": [
-      "cat-cognitive-dysfunction",
-      "cat-eye-ear-problems-taiwan",
-      "cat-life-stages-care-taiwan"
-    ]
+    "cited_by": []
   },
   "HERRON-2010-INDOOR-ENRICHMENT": {
     "title": "Environmental Enrichment for Indoor Cats",
@@ -4753,12 +4538,7 @@
     "status": "approved",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3922041/",
     "url_verified": true,
-    "cited_by": [
-      "cat-anxiety-stress-management",
-      "cat-environment-enrichment-taiwan",
-      "cat-zoomies-night-activity",
-      "renting-with-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "BOL-2017-CAT-OLFACTORY-PLANTS": {
     "title": "Responsiveness of cats (Felidae) to silver vine (Actinidia polygama), Tatarian honeysuckle (Lonicera tatarica), valerian (Valeriana officinalis) and catnip (Nepeta cataria)",
@@ -4773,9 +4553,7 @@
     "status": "approved",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5356310/",
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "KOGAN-2017-CLICKER-SHELTER": {
     "title": "Assessment of Clicker Training for Shelter Cats",
@@ -4790,9 +4568,7 @@
     "status": "approved",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5664032/",
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-EAR-MITES": {
     "title": "Ear Mites: Tiny Critters Can Pose Major Threat",
@@ -4807,10 +4583,7 @@
     "status": "approved",
     "url": "https://vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/ear-mites-tiny-critters-can-pose-major-threat",
     "url_verified": true,
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan",
-      "mixed-breed-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "BEUGNET-2014-EAR-MITE-PREVENTION": {
     "title": "Preventive efficacy of a topical combination of fipronil – (S)-methoprene – eprinomectin – praziquantel against ear mite (Otodectes cynotis) infestation of cats through a natural infestation model",
@@ -4844,9 +4617,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7341261/",
     "url_verified": true,
     "cited_by": [
-      "cat-cognitive-dysfunction",
-      "cat-life-stages-care-taiwan",
-      "cat-zoomies-night-activity"
+      "cat-life-stages-care-taiwan"
     ]
   },
   "CORNELL-FELINE-AGGRESSION": {
@@ -4863,12 +4634,7 @@
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-behavior-problems-aggression",
     "url_verified": true,
     "cited_by": [
-      "cat-aggression-causes-treatment",
-      "cat-anxiety-stress-management",
-      "cat-environment-enrichment-taiwan",
-      "cat-zoomies-night-activity",
-      "kitten-care-complete-taiwan",
-      "new-cat-first-week-guide"
+      "cat-aggression-causes-treatment"
     ]
   },
   "CORNELL-CATS-LICK-TOO-MUCH": {
@@ -4884,10 +4650,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/cats-lick-too-much",
     "url_verified": true,
-    "cited_by": [
-      "cat-anxiety-stress-management",
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "HUMPHREY-2020-SLOW-BLINK": {
     "title": "The role of cat eye narrowing movements in cat-human communication",
@@ -4964,9 +4727,7 @@
     "status": "approved",
     "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=219379",
     "url_verified": true,
-    "cited_by": [
-      "cat-adoption-guide-taiwan"
-    ]
+    "cited_by": []
   },
   "NTPC-POLICE-ONLINE-FRAUD-2016": {
     "title": "網路購物防詐騙小秘方",
@@ -4981,9 +4742,7 @@
     "status": "approved",
     "url": "https://www.shulin.police.ntpc.gov.tw/cp-1303-21296-20.html",
     "url_verified": true,
-    "cited_by": [
-      "cat-adoption-guide-taiwan"
-    ]
+    "cited_by": []
   },
   "FONTAINE-2012-PREGNANCY-LACTATION": {
     "title": "Food Intake and Nutrition During Pregnancy, Lactation and Weaning in the Dam and Offspring",
@@ -5033,11 +4792,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/spaying-and-neutering",
     "url_verified": true,
-    "cited_by": [
-      "cat-neutering-aftercare-taiwan",
-      "kitten-care-complete-taiwan",
-      "rehoming-cat-responsibly-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-PKD": {
     "title": "Polycystic Kidney Disease",
@@ -5052,9 +4807,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/node/4059",
     "url_verified": true,
-    "cited_by": [
-      "cat-ckd-complete-guide"
-    ]
+    "cited_by": []
   },
   "CORNELL-DYSPNEA": {
     "title": "Dyspnea (Difficulty Breathing)",
@@ -5070,10 +4823,7 @@
     "url": "https://www.vet.cornell.edu/node/4087",
     "url_verified": true,
     "cited_by": [
-      "cat-cancer-tumors-guide",
-      "cat-end-of-life-care-taiwan",
-      "cat-hyperthyroidism-senior",
-      "cat-neutering-aftercare-taiwan"
+      "cat-end-of-life-care-taiwan"
     ]
   },
   "AAHA-PET-EMERGENCY-SIGNS": {
@@ -5090,10 +4840,8 @@
     "url": "https://www.aaha.org/resources/help-is-this-a-pet-emergency/",
     "url_verified": true,
     "cited_by": [
-      "cat-eye-ear-problems-taiwan",
       "cat-hepatic-lipidosis",
-      "cat-ibd-intestinal-disease",
-      "cat-neutering-aftercare-taiwan"
+      "cat-ibd-intestinal-disease"
     ]
   },
   "AAHA-COLD-SAFETY": {
@@ -5124,9 +4872,7 @@
     "status": "approved",
     "url": "https://www.aspca.org/",
     "url_verified": true,
-    "cited_by": [
-      "multi-cat-household-taiwan"
-    ],
+    "cited_by": [],
     "home_only": "ASPCA"
   },
   "ASPCA-TRIM-CLAWS": {
@@ -5160,9 +4906,7 @@
     "status": "pending_review",
     "url": "https://www.aspca.org/",
     "url_verified": true,
-    "cited_by": [
-      "cat-home-grooming-guide"
-    ],
+    "cited_by": [],
     "home_only": "ASPCA"
   },
   "CORNELL-VOMITING": {
@@ -5178,10 +4922,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/vomiting",
     "url_verified": true,
-    "cited_by": [
-      "cat-cancer-tumors-guide",
-      "cat-ibd-intestinal-disease"
-    ]
+    "cited_by": []
   },
   "CORNELL-CORNEAL-ULCERS": {
     "title": "Corneal Ulcers",
@@ -5196,9 +4937,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/corneal-ulcers",
     "url_verified": true,
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-OTITIS": {
     "title": "Otitis",
@@ -5213,9 +4952,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/otitis",
     "url_verified": true,
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-GLAUCOMA": {
     "title": "Feline Glaucoma",
@@ -5230,9 +4967,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-glaucoma",
     "url_verified": true,
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan"
-    ]
+    "cited_by": []
   },
   "NARFSTROM-1999-HEREDITARY-EYE": {
     "title": "Hereditary and Congenital Ocular Disease in the Cat",
@@ -5314,7 +5049,6 @@
     "url": "https://catvets.com/resource/2025-socialization-of-feral-kittens/",
     "url_verified": true,
     "cited_by": [
-      "kitten-care-complete-taiwan",
       "kitten-socialization"
     ]
   },
@@ -5350,12 +5084,8 @@
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis",
     "url_verified": true,
     "cited_by": [
-      "cat-anxiety-stress-management",
-      "cat-food-by-life-stage",
       "cat-hepatic-lipidosis",
-      "cat-leaving-home-taiwan",
-      "cat-obesity-weight-management",
-      "new-cat-first-week-guide"
+      "cat-obesity-weight-management"
     ]
   },
   "FDA-REGULATION-PET-FOOD-2022": {
@@ -5510,12 +5240,9 @@
     "url_verified": true,
     "cited_by": [
       "cat-cancer-tumors-guide",
-      "cat-dental-health-taiwan",
       "cat-hepatic-lipidosis",
       "cat-ibd-intestinal-disease",
-      "cat-obesity-weight-management",
-      "cat-treats-supplements-taiwan",
-      "kitten-care-complete-taiwan"
+      "cat-obesity-weight-management"
     ]
   },
   "CORNELL-IBD": {
@@ -5584,7 +5311,19 @@
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/squamous-cell-cancer-dangerous",
     "url_verified": true,
     "cited_by": [
-      "cat-cancer-tumors-guide"
+      "barf-raw-food-taiwan",
+      "cat-anxiety-stress-management",
+      "cat-ckd-complete-guide",
+      "cat-food-by-life-stage",
+      "male-cat-urethral-obstruction",
+      "cat-cognitive-dysfunction",
+      "cat-ibd-intestinal-disease",
+      "cat-indoor-vs-outdoor-taiwan",
+      "cat-obesity-weight-management",
+      "cat-toxoplasma-pregnancy",
+      "cat-environment-enrichment-taiwan",
+      "cat-food-selection-taiwan",
+      "cat-neutering-aftercare-taiwan"
     ]
   },
   "CORNELL-CANCER-HOME-CARE": {
@@ -5618,7 +5357,7 @@
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/cardiomyopathy",
     "url_verified": true,
     "cited_by": [
-      "cat-cancer-tumors-guide"
+      "cat-hyperthyroidism-senior"
     ]
   },
   "WEBB-2018-HEPATIC-LIPIDOSIS": {
@@ -5698,8 +5437,7 @@
     "doi": "10.2147/VMRR.S40869",
     "pmid": "32670850",
     "cited_by": [
-      "cat-hepatic-lipidosis",
-      "cat-obesity-weight-management"
+      "cat-hepatic-lipidosis"
     ]
   },
   "MARSILIO-2023-ACVIM-CE": {
@@ -5979,9 +5717,7 @@
     "status": "pending_review",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350904/",
     "url_verified": true,
-    "cited_by": [
-      "kitten-care-complete-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-FEEDING-YOUR-CAT": {
     "title": "Feeding Your Cat",
@@ -5996,12 +5732,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat",
     "url_verified": true,
-    "cited_by": [
-      "cat-cognitive-dysfunction",
-      "cat-neutering-aftercare-taiwan",
-      "cat-treats-supplements-taiwan",
-      "kitten-care-complete-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-HOW-OFTEN-FEED": {
     "title": "How often should you feed your cat?",
@@ -6016,9 +5747,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/how-often-should-you-feed-your-cat",
     "url_verified": true,
-    "cited_by": [
-      "kitten-care-complete-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-NEW-CAT": {
     "title": "Choosing and Caring for Your New Cat",
@@ -6034,8 +5763,7 @@
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/choosing-and-caring-your-new-cat",
     "url_verified": true,
     "cited_by": [
-      "cat-neutering-aftercare-taiwan",
-      "kitten-care-complete-taiwan"
+      "cat-neutering-aftercare-taiwan"
     ]
   },
   "FDA-FLEA-TICK-SAFE-USE": {
@@ -6068,9 +5796,7 @@
     "status": "approved",
     "url": "https://www.fda.gov/consumers/consumer-updates/ticks-and-lyme-disease-symptoms-treatment-and-prevention",
     "url_verified": true,
-    "cited_by": [
-      "kitten-care-complete-taiwan"
-    ]
+    "cited_by": []
   },
   "JOYCE-2011-EARLY-NEUTERING": {
     "title": "Help stop teenage pregnancy! Early-age neutering in cats",
@@ -6085,10 +5811,7 @@
     "status": "approved",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21215944/",
     "url_verified": true,
-    "cited_by": [
-      "cat-neutering-aftercare-taiwan",
-      "kitten-care-complete-taiwan"
-    ]
+    "cited_by": []
   },
   "FOREMAN-WORSLEY-2025-NEUTER-AGE": {
     "title": "Long-term effect of neutering age on body condition score and bodyweight in domestic cats",
@@ -6105,8 +5828,7 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180291/",
     "url_verified": true,
     "cited_by": [
-      "cat-neutering-aftercare-taiwan",
-      "kitten-care-complete-taiwan"
+      "cat-neutering-aftercare-taiwan"
     ]
   },
   "ALLAWAY-2017-NEUTER-WEIGHT": {
@@ -6123,9 +5845,7 @@
     "status": "approved",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468748/",
     "url_verified": true,
-    "cited_by": [
-      "cat-neutering-aftercare-taiwan"
-    ]
+    "cited_by": []
   },
   "AYHAN-2025-ECOLLAR-CORSET": {
     "title": "Effects of Elizabethan Collar and Wound Protection Corset on Pain and Discomfort Levels in Cats Undergoing Ovariohysterectomy",
@@ -6157,9 +5877,7 @@
     "status": "approved",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35762270/",
     "url_verified": true,
-    "cited_by": [
-      "cat-neutering-aftercare-taiwan"
-    ]
+    "cited_by": []
   },
   "TAIPEI-NEUTER-SUBSIDY-RULES": {
     "title": "臺北市動物保護處家犬貓絕育補助要點",
@@ -6175,7 +5893,6 @@
     "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL077630",
     "url_verified": true,
     "cited_by": [
-      "cat-laws-taiwan",
       "cat-neutering-aftercare-taiwan"
     ]
   },
@@ -6193,8 +5910,8 @@
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/cognitive-dysfunction",
     "url_verified": true,
     "cited_by": [
-      "cat-cognitive-dysfunction",
-      "cat-zoomies-night-activity"
+      "cat-zoomies-night-activity",
+      "cat-cognitive-dysfunction"
     ]
   },
   "BLANCHARD-2025-CDS-NUTRITION": {
@@ -6210,9 +5927,7 @@
     "status": "pending_review",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12181554/",
     "url_verified": true,
-    "cited_by": [
-      "cat-cognitive-dysfunction"
-    ]
+    "cited_by": []
   },
   "WHITNEY-1987-HIGH-RISE": {
     "title": "High-rise syndrome in cats",
@@ -6257,9 +5972,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/bad-breath-sign-illness",
     "url_verified": true,
-    "cited_by": [
-      "cat-dental-health-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-WHEN-KITTY-NEEDS-DENTIST": {
     "title": "When Kitty Needs a Dentist",
@@ -6291,9 +6004,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/gingivostomatitis",
     "url_verified": true,
-    "cited_by": [
-      "cat-dental-health-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-TOOTH-RESORPTION": {
     "title": "Tooth Resorption",
@@ -6308,9 +6019,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/tooth-resorption",
     "url_verified": true,
-    "cited_by": [
-      "cat-dental-health-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-PET-LOSS-RESOURCES": {
     "title": "Pet Loss Resources and Support",
@@ -6343,9 +6052,9 @@
     "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0060082",
     "url_verified": true,
     "cited_by": [
+      "mixed-breed-cats-taiwan",
       "cat-adoption-guide-taiwan",
       "cat-laws-taiwan",
-      "mixed-breed-cats-taiwan",
       "should-i-adopt-cat-decision-taiwan"
     ]
   },
@@ -6362,9 +6071,7 @@
     "status": "pending_review",
     "url": "https://www.pet.gov.tw/Web/FAQ.aspx",
     "url_verified": true,
-    "cited_by": [
-      "cat-laws-taiwan"
-    ]
+    "cited_by": []
   },
   "CORNELL-FLEAS": {
     "title": "Fleas",
@@ -6379,9 +6086,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/fleas",
     "url_verified": true,
-    "cited_by": [
-      "mixed-breed-cats-taiwan"
-    ]
+    "cited_by": []
   },
   "TAYLOR-2025-ISFM-LUTD": {
     "title": "2025 iCatCare consensus guidelines on the diagnosis and management of lower urinary tract diseases in cats",
@@ -6397,7 +6102,6 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11816079/",
     "url_verified": true,
     "cited_by": [
-      "cat-ckd-complete-guide",
       "male-cat-urethral-obstruction"
     ]
   },
@@ -6414,9 +6118,7 @@
     "status": "approved",
     "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/two-new-drugs-treat-diabetes-cats-one-right-your-cat",
     "url_verified": true,
-    "cited_by": [
-      "cat-diabetes-care"
-    ]
+    "cited_by": []
   },
   "CORNELL-CONSTIPATION": {
     "title": "Constipation",
@@ -6535,10 +6237,7 @@
     "status": "approved",
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertension",
     "url_verified": true,
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan",
-      "cat-hyperthyroidism-senior"
-    ]
+    "cited_by": []
   },
   "CORNELL-SUDDEN-BLINDNESS": {
     "title": "Sudden Blindness",
@@ -6571,8 +6270,7 @@
     "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/zoonotic-disease-what-can-i-catch-my-cat",
     "url_verified": true,
     "cited_by": [
-      "cat-aggression-causes-treatment",
-      "new-cat-first-week-guide"
+      "cat-aggression-causes-treatment"
     ]
   },
   "VANHAAFTEN-2017-GABAPENTIN": {
@@ -6685,9 +6383,7 @@
     "doi": "10.1111/vde.70109",
     "pmid": "42504124",
     "pmcid": "PMC13569197",
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "GOLLNICK-2023-GI-FOREIGN-BODIES": {
     "title": "Retrospective evaluation of surgical treatment of linear and discrete gastrointestinal foreign bodies in cats: 2009-2021",
@@ -6797,9 +6493,7 @@
     "doi": "10.3390/ani12030400",
     "pmid": "35158723",
     "pmcid": "PMC8833627",
-    "cited_by": [
-      "cat-end-of-life-care-taiwan"
-    ]
+    "cited_by": []
   },
   "LENOX-2013-OMEGA3-ADVERSE": {
     "title": "Potential adverse effects of omega-3 fatty acids in dogs and cats",
@@ -6839,9 +6533,7 @@
     "doi": "10.1111/jsap.13822",
     "pmid": "39800337",
     "pmcid": "PMC12000713",
-    "cited_by": [
-      "cat-treats-supplements-taiwan"
-    ]
+    "cited_by": []
   },
   "FDA-PET-FOOD-LABELS-GENERAL": {
     "title": "Pet Food Labels - General",
@@ -6884,9 +6576,7 @@
     "doi": "10.3390/ani12182440",
     "pmid": "36139300",
     "pmcid": "PMC9494968",
-    "cited_by": [
-      "cat-zoomies-night-activity"
-    ]
+    "cited_by": []
   },
   "DELGADO-2020-FEEDING-WELLBEING": {
     "title": "Feeding Cats for Optimal Mental and Behavioral Well-Being",
@@ -7130,9 +6820,7 @@
       "enrichment"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "AAHA-CAT-BEHAVIOR-PROBLEMS": {
     "title": "How Can I Fix My Cat's Behavior Problems?",
@@ -7160,7 +6848,7 @@
     ],
     "url_verified": true,
     "cited_by": [
-      "cat-environment-enrichment-taiwan"
+      "cat-zoomies-night-activity"
     ]
   },
   "CATFRIENDLY-STALKING-HUNTING": {
@@ -7216,9 +6904,7 @@
       "vet_visit"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "CATFRIENDLY-8-SIGNS": {
     "title": "8 Signs That You Should Visit the Veterinarian — Cat Friendly Homes",
@@ -7246,9 +6932,7 @@
       "senior_care"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "CATFRIENDLY-ABNORMAL-GROOMING": {
     "title": "Abnormal Grooming — Cat Friendly Homes",
@@ -7276,9 +6960,7 @@
       "behavior"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "CATFRIENDLY-HAIRBALLS": {
     "title": "Hairballs — Cat Friendly Homes",
@@ -7306,9 +6988,7 @@
       "gastrointestinal"
     ],
     "url_verified": true,
-    "cited_by": [
-      "cat-treats-supplements-taiwan"
-    ]
+    "cited_by": []
   },
   "CANNON-2013-HAIRBALLS": {
     "title": "Hair balls in cats: a normal nuisance or a sign that something is wrong?",
@@ -7339,9 +7019,7 @@
     "doi": "10.1177/1098612X12470342",
     "pmid": "23254238",
     "pmcid": "PMC10816490",
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "RAMOS-2009-HUMAN-DIRECTED-AGGRESSION": {
     "title": "Human directed aggression in Brazilian domestic cats: owner reported prevalence, contexts and risk factors",
@@ -7368,9 +7046,7 @@
     "doi": "10.1016/j.jfms.2009.04.006",
     "pmid": "19577496",
     "pmcid": "PMC11135496",
-    "cited_by": [
-      "cat-environment-enrichment-taiwan"
-    ]
+    "cited_by": []
   },
   "MCLAUGHLIN-1988-TEAR-GLANDS-CATS": {
     "title": "Effect of removal of lacrimal and third eyelid glands on Schirmer tear test results in cats",
@@ -7395,9 +7071,7 @@
     ],
     "url_verified": true,
     "pmid": "3192460",
-    "cited_by": [
-      "cat-eye-ear-problems-taiwan"
-    ]
+    "cited_by": []
   },
   "CHAHORY-2004-NICTITANS-PROLAPSE-CATS": {
     "title": "Three cases of prolapse of the nictitans gland in cats",
@@ -7476,10 +7150,7 @@
     "url_verified": true,
     "doi": "10.1177/1098612X18774437",
     "pmid": "29757071",
-    "cited_by": [
-      "cat-aggression-causes-treatment",
-      "cat-pheromone-products-guide"
-    ]
+    "cited_by": []
   },
   "CRUMP-2023-F3-CLINIC-STRESS": {
     "title": "Effectiveness of F3 feline facial pheromone analogue for acute stress reduction within clinical veterinary practice",
@@ -7503,9 +7174,7 @@
     "url_verified": true,
     "doi": "10.18849/ve.v8i4.669",
     "pmid": "42004555",
-    "cited_by": [
-      "cat-pheromone-products-guide"
-    ]
+    "cited_by": []
   },
   "DESOUSA-2026-F3-CARDIO": {
     "title": "Effects of a synthetic feline facial pheromone analogue (F3, Feliway) on stress and cardiovascular parameters during clinical examination in cats: a prospective crossover study",
@@ -7685,6 +7354,165 @@
       "breed"
     ],
     "url_verified": true,
+    "cited_by": []
+  },
+  "CORNELL-FELINE-ASTHMA": {
+    "title": "Feline Asthma: What You Need To Know",
+    "title_zh": "貓氣喘：飼主需要知道的事",
+    "authors": "Cornell University College of Veterinary Medicine",
+    "source": "Cornell",
+    "year": 2014,
+    "type": "educational",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "Cornell 貓健康中心的氣喘說明（頁面標 2014 年 7 月更新）。氣喘是肺部下呼吸道的疾病，影響約 1% 到 5% 的貓（第 1 段）；多數臨床醫師與研究者認為成因是對吸入過敏原的過敏反應（第 2 段）。再次接觸過敏原時，免疫細胞與發炎物質使呼吸道受刺激、腫脹、收縮、積黏液，空氣進出受阻（第 3 段）。平均確診年齡約 4 到 5 歲，公母沒有差別；有研究認為暹羅貓可能較易發生，但未證實（第 4 段）。症狀有呼吸困難、喘鳴、呼吸變快、咳嗽、張口呼吸、嘔吐，從急性發作到長期輕微咳嗽、呼吸偏快或費力都有；可能自發，也可能因喉嚨被輕壓引發；發作時許多貓趴低、脖子往前伸（第 5 段）。沒有單一檢查能確診，靠病史、影像、呼吸道細胞檢查，有時加血液與過敏檢查（第 6 段）；X 光常見但不一定有支氣管紋路與肺過度充氣，CT 仍偏實驗性（第 7 段）；支氣管鏡需深度鎮靜或全身麻醉（第 8 段）。慢性支氣管炎、肺蟲、其他移行寄生蟲、感染性肺炎可能很像氣喘，治療這些病的藥可能不適合氣喘貓甚至有害（第 9 段）。治療通常是類固醇，可合併支氣管擴張劑，兩者都有口服、吸入、注射劑型；支氣管擴張劑不處理發炎，一般不單獨使用（第 10 段）。減敏、omega-3、針對發炎代謝路徑的藥有潛力但未證實；空氣清淨與避開過敏原對人有幫助，在貓沒有嚴謹研究證實（第 11 段）。氣喘常會進展、很少明顯好轉，發作從輕微到危及生命；無法根治，但飼主監測呼吸用力與咳嗽、需要時用藥，貓可以開心地活好幾年（第 12 段）。",
+    "status": "pending_review",
+    "url": "https://www.vet.cornell.edu/node/4085",
+    "url_verified": true,
+    "cited_by": []
+  },
+  "CORNELL-LUNG-AILMENTS": {
+    "title": "Lung Ailments: A Widespread Source of Feline Woe",
+    "title_zh": "貓的肺部疾病",
+    "authors": "Cornell University College of Veterinary Medicine（引述 Richard Goldstein；轉載自 CatWatch）",
+    "source": "Cornell",
+    "year": 2024,
+    "type": "educational",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "Cornell 貓健康中心轉載的肺病衛教文，引述該校臨床獸醫 Richard Goldstein。肺的功能是通氣（呼吸動作，主要靠橫膈膜）與換氣（肺泡內氧氣進入血液、排出二氧化碳）（P3–P4）。多數呼吸窘迫由氣喘或胸腔積液造成，急診處理效果通常不錯；一般住院 24 到 48 小時，之後可能需要長期治療降低再發（P5–P6）。建議每年至少一次含完整呼吸系統的健康檢查、定期驗糞並視需要驅蟲，家中減少灰塵、黴菌與菸，飼主學會辨認呼吸窘迫（P7）。急性徵象有呼吸費力、昏倒、牙齦嘴唇鼻子蒼白或發紫、心律不整、腸胃不適；慢性徵象類似但較輕，數月到數年間惡化，伴隨食慾差、沒精神、變瘦（P9）。貓肺功能明顯下降時外表仍可能正常，飼主可能只注意到呼吸變快或較用力，之後一個誘因就可能突然嚴重呼吸窘迫（P11）。氣喘與支氣管炎是阻塞性的呼吸道疾病（P12）。胸腔積液是液體積在肺周圍的胸膜腔，原因包括心衰竭、腎臟病、感染、癌症、呼吸道外傷，液體壓迫肺造成喘（P13）；常見的有膿胸、FIP、乳糜胸、淋巴瘤、肥厚型心肌病（P14）。肺病也和 FIV、心絲蟲、肺蟲有關（P15）。急診時先穩定再診斷，因為壓力會讓呼吸疾病惡化：簡短檢查、給氧、視需要用藥或鎮靜，有時讓貓單獨冷靜（P16）；危機過後推定治療，氣喘用類固醇，胸腔積液抽出，穩定後用 X 光、抽血、糞便檢查排除找原因（P17）。頁面沒有標日期。",
+    "status": "pending_review",
+    "url": "https://www.vet.cornell.edu/node/3931",
+    "url_verified": true,
+    "cited_by": []
+  },
+  "SWIFT-2009-DYSPNOEA": {
+    "title": "Aetiology and outcome in 90 cats presenting with dyspnoea in a referral population",
+    "title_zh": "轉診族群中 90 隻呼吸困難貓的病因與預後",
+    "authors": "Swift S, Dukes-McEwan J, Fonfara S, Loureiro JF, Burrow R",
+    "source": "Journal of Small Animal Practice 2009;50(9):466-473. doi:10.1111/j.1748-5827.2009.00767.x",
+    "journal": "Journal of Small Animal Practice 50(9):466-473",
+    "year": 2009,
+    "type": "research_paper",
+    "language": "en",
+    "open_access": false,
+    "abstract_zh": "英國利物浦大學小動物教學醫院回顧 90 隻因呼吸困難就診的轉診貓病歷，依病因分成心臟、呼吸系統、腫瘤、創傷幾組，分析症狀持續時間、就診表現、住院時間與存活。心臟疾病（38%）、呼吸系統疾病（32%）、腫瘤（20%）是常見原因。呼吸系統原因的貓就診前症狀持續較久；腫瘤組的貓年紀明顯較大；各組呼吸次數沒有顯著差異；心跳快與聽診異常（心雜音、奔馬音）較常見於心臟組，可用來辨認心臟原因。存活比例以呼吸系統組較好，腫瘤組最差。（只讀到摘要：PMC 經 E-utilities 回覆出版社不允許下載全文 XML，Europe PMC 全文 API 也沒有回傳全文）",
+    "status": "pending_review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19769667/",
+    "keywords": [
+      "呼吸困難",
+      "心臟病",
+      "氣喘",
+      "胸腔積液",
+      "轉診病例"
+    ],
+    "disease_tags": [
+      "hcm"
+    ],
+    "url_verified": true,
+    "pmid": "19769667",
+    "pmcid": "PMC7166818",
+    "cited_by": []
+  },
+  "CORNELL-DIARRHEA": {
+    "title": "Diarrhea",
+    "title_zh": "貓拉肚子（腹瀉）",
+    "authors": "Cornell Feline Health Center",
+    "source": "Cornell University College of Veterinary Medicine, Cornell Feline Health Center",
+    "year": 2024,
+    "type": "educational",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "Cornell 貓健康中心的腹瀉衛教頁（全文很短）。腹瀉是排便次數異常變多、糞便水狀，有時顏色怪（灰或黃）、特別臭，很多貓的疾病都可能表現成腹瀉。多數情況為時不長，會自己好，或換飲食就能改善；少數是根深柢固、可能危及生命的疾病的表現。機轉：糞便通過腸道太快，養分、水分和電解質（例如鉀）吸收不足，於是排便頻繁、可能控制不住，糞便軟、水狀，可能帶黏液或血絲。短暫、無害的例子：突然換飲食可能拉幾天；長途車程、在動物醫院住一個週末這類壓力情境可能短暫軟便；幼貓在消化系統適應固體食物時風險較高。成貓排便異常若不是明顯的飲食問題，多半和腸胃道本身有關，最常是發炎、感染或腫瘤；但拉很久或反覆拉，也可能是腸道以外的嚴重問題，例如甲狀腺亢進、腎臟或肝臟疾病、神經異常、病毒感染、免疫系統異常、貓瘟（泛白血球減少症）或淋巴瘤。診斷與找原因主要看貓的年齡和症狀的強度。拉超過一兩天，而且貓同時有全身性的症狀，例如食慾差、沒精神或嘔吐，應盡早就醫。有很多藥物和療法能緩解腹瀉，但最重要的是一發現症狀就讓獸醫檢查，因為有些成藥對貓有害。頁面沒有列具體的檢查項目或治療藥物。",
+    "status": "pending_review",
+    "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/diarrhea",
+    "keywords": [
+      "腹瀉",
+      "拉肚子",
+      "就醫時機",
+      "Cornell"
+    ],
+    "disease_tags": [
+      "gastrointestinal"
+    ],
+    "url_verified": true,
+    "cited_by": []
+  },
+  "XU-2026-FELINE-CHRONIC-DIARRHEA": {
+    "title": "Feline chronic diarrhea: causes and nutritional management",
+    "title_zh": "貓的慢性腹瀉：成因與營養管理",
+    "authors": "Xu J, Wen C, Lourenço A, Chi C, Mao J, Yu D",
+    "source": "Veterinary and Animal Science",
+    "journal": "Veterinary and Animal Science (2026 Dec)",
+    "year": 2026,
+    "type": "review",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "2026 年發表於 Veterinary and Animal Science（Elsevier）的敘述性回顧，整理貓慢性腹瀉的機轉、分類、診斷與飲食管理。腹瀉依病程分急性與慢性，慢性指持續超過三週、原因常較複雜。機轉分四類：滲透性（腸道裡有吸收不了的物質把水拉進來，停掉該物質通常就停）、分泌性（腸道分泌過多液體，禁食後可能仍持續）、腸黏膜通透性增加、蠕動異常（例如壓力讓腸道蠕動加快，食物通過太快、吸收不完）。慢性腹瀉是症狀不是病名，可以來自腸胃道以外的病（甲狀腺亢進、腎功能不全、胰臟炎、胰臟外分泌不足等），也可以來自腸胃道本身（慢性腸病、感染、腫瘤等）。基本檢查包括全血球計數、血液生化與糞便檢查；再視情況驗總甲狀腺素、貓白血病病毒與貓免疫不全病毒、胰臟相關指標，以及腹部超音波。腸胃道的病要先從病史和身體檢查判斷是小腸性、大腸性或兩者都有（表 1，引自 Kollannur 2024）：大腸性常有黏液、鮮血、排便次數多（一天超過 4 次）、每次量少、一直用力、急著要拉，精神與食慾通常不受影響、通常不吐、不變瘦；小腸性排便次數正常或略多（一天 2 到 4 次）、每次量多，可能有黑便、脂肪便、脹氣，常伴隨沒精神、食慾差、嘔吐和體重下降；很多貓兩段都受影響。小腸性長期腹瀉的貓常因吸收不良變瘦；一項研究中約 66% 慢性腹瀉或嘔吐的貓以水解蛋白飲食作為第一步治療、未合併其他藥物就有改善（Kathrani 2020，觀察性研究）。壓力和貓的嘔吐、腹瀉、食量減少、在砂盆外排泄等表現有關。食物不耐的主要原因之一是乳糖不耐這類對特定食物成分的代謝缺陷；食物不良反應的金標準是排除飲食加再挑戰試驗，排除飲食至少吃 8 週，換回原本的食物後幾天到兩週內症狀變差、回到嚴格排除飲食又改善，才算確診；血清 IgE 檢測篩檢價值有限。纖維、益生菌等常見做法在慢性腹瀉貓缺少臨床試驗，效果仍不確定；收容所貓補充益生菌可減少腹瀉，但另一項研究補充益生菌沒有提高腹瀉收容所貓的存活率。結論：經驗性治療常讓腹瀉反覆，需要找出原因再針對性治療。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13400334/",
+    "keywords": [
+      "慢性腹瀉",
+      "小腸性腹瀉",
+      "大腸性腹瀉",
+      "飲食管理",
+      "慢性腸病"
+    ],
+    "disease_tags": [
+      "gastrointestinal"
+    ],
+    "url_verified": true,
+    "pmid": "42502773",
+    "pmcid": "PMC13400334",
+    "cited_by": []
+  },
+  "FORMAN-2021-ACVIM-PANCREATITIS": {
+    "title": "ACVIM consensus statement on pancreatitis in cats",
+    "title_zh": "ACVIM 貓胰臟炎共識聲明",
+    "authors": "Forman MA, Steiner JM, Armstrong PJ, Camus MS, Gaschen L, Hill SL, Mansfield CS, Steiger K",
+    "source": "Journal of Veterinary Internal Medicine",
+    "journal": "Journal of Veterinary Internal Medicine",
+    "year": 2021,
+    "type": "consensus_statement",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "美國獸醫內科學院（ACVIM）2021 年貓胰臟炎共識，JVIM 2021;35(2):703-723。8 位專家（5 位內科、放射、臨床病理、解剖病理各 1 位）整理文獻並補上專家意見；病因與治療的證據少，診斷的證據最多（Abstract）。\n前言：過去認為少見，現在認為很常見；加州大學戴維斯分校解剖 115 隻貓，組織學上 66.1% 有胰臟炎，看起來健康的貓也有 45%，小組認為可能有亞臨床病例或病理定義過寬；近二十年診斷次數增加，主因是警覺提高與非侵入檢查普及（Introduction）。\n定義：急性在去除誘因後可完全恢復，慢性留下不可逆的組織變化；差別主要在病理，臨床上未必分得出；兩者都可能輕或重，慢性多輕、急性多重（Definition）。\n病因：沒有年齡、性別、品種傾向；和體態、亂吃東西、用藥史的關聯在貓尚未確立；弓蟲等感染是少見原因；常和糖尿病、慢性腸病、脂肪肝、膽管炎、腎炎、免疫性溶血性貧血同時存在，因果不明；超過 95% 為原發性（原因不明）（Etiology）。貓的總膽管和胰管共同開口於十二指腸，可能解釋膽管炎與胰臟炎的關聯（Pathophysiology）。\n症狀（表 1）：沒精神 51–100%、食慾差或不吃 62–97%、嘔吐 35–52%、體重下降 30–47%、腹瀉 11–38%、呼吸困難 6–20%；身體檢查脫水 37–92%、低體溫 39–68%、黃疸 6–37%、看得出腹痛 10–30%；小組認為腹痛多半是沒被辨識出來（Clinical signs）。\n檢查：X 光不敏感也不專一；超音波應列為基本檢查，同時可看腸、肝、膽，急性胰臟炎的敏感度報告為 11% 到 67%，依嚴重度與操作者而定，難以判斷急慢性（Diagnostic imaging）。全血、生化、尿液不專一，用來排除其他病與找併發症（Clinical pathology）。fPLI 專一且敏感，但嚴重病例敏感度較高；一項 275 隻病貓回溯研究陽性預測值 90%、陰性預測值 76%，陽性表示很可能，陰性不能排除（Lipase）。\n急性治療：以支持與症狀治療為主，目標是輸液、止痛、控制嘔吐與噁心、營養（Management）。靜脈輸液矯正脫水與電解質；症狀到就醫的時間與死亡勝算成正比（Fluid therapy）。maropitant 最常用，可能兼有內臟止痛作用（Antiemetics）。鴉片類為主要止痛藥，多數貓 buprenorphine 足夠（Pain）。mirtazapine、capromorelin 為常用食慾刺激劑（Appetite stimulants）。不建議禁食，早期經口或餵食管營養；不吃可能引發脂肪肝並大幅提高死亡率；建議高消化率的腸胃道飲食；病重的貓易產生食物排斥，長期飲食可等好轉回家再換；貓對脂肪的耐受度比狗高；食慾刺激劑 48 小時無效或就醫前已長期不吃時放餵食管（Nutrition）。嚴重的指標包括明顯脫水、低血壓、低血糖、游離鈣偏低；呼吸變快費力是嚴重胰臟炎常見併發症（Other treatments、Respiratory complications）。抗生素不建議用於無併發症病例，懷疑或確認胰臟感染、膿瘍、敗血症時才用；膽管炎、吸入性肺炎可能有細菌感染（Antibiotics）。類固醇在急性貓胰臟炎沒有研究，證據不足以例行使用（Corticosteroids）。\n預後：4 篇研究急性死亡率 9% 到 41%；輕中度預後良好，嚴重且有併發症或共病者審慎到差；游離鈣低、低血糖、氮血症為不良指標（Prognosis）。\n慢性：研究少，多為病例報告與個人意見；常與共病並存，先處理共病；發作時可用止吐、食慾刺激劑，長期止痛可考慮 gabapentin 或 tramadol；B12 偏低時補充；飲食脂肪：沒有證據顯示脂肪對胰臟炎的貓有害，多數委員不擔心脂肪含量，部分委員認為避免高脂飲食有幫助，高脂飲食也可能讓貓用小份量吃到足夠熱量，結論是逐隻評估；細菌感染與慢性胰臟炎無關；prednisolone 等免疫抑制劑委員意見分歧，主要顧慮是胰島素阻抗與糖尿病；fPLI 可配合症狀追蹤，但輕微病例敏感度低，不能單獨判斷緩解（Management of chronic pancreatitis）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7995362/",
+    "keywords": [
+      "pancreatitis",
+      "fPLI",
+      "ACVIM"
+    ],
+    "disease_tags": [],
+    "url_verified": true,
+    "doi": "10.1111/jvim.16053",
+    "pmid": "33587762",
+    "cited_by": []
+  },
+  "FRAGKOU-2016-TRIADITIS": {
+    "title": "Prevalence and Clinicopathological Features of Triaditis in a Prospective Case Series of Symptomatic and Asymptomatic Cats",
+    "title_zh": "有症狀與無症狀貓的三體炎盛行率與臨床病理特徵：前瞻病例系列",
+    "authors": "Fragkou FC, Adamama-Moraitou KK, Poutahidis T, Prassinos NN, Kritsepi-Konstantinou M, Xenoulis PG, Steiner JM, Lidbury JA, Suchodolski JS, Rallis TS",
+    "source": "Journal of Veterinary Internal Medicine",
+    "journal": "Journal of Veterinary Internal Medicine",
+    "year": 2016,
+    "type": "journal",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "JVIM 2016;30(4):1031-1045，希臘塞薩洛尼基亞里斯多德大學 2008 到 2011 年的前瞻研究。三體炎（triaditis）指貓同時有原發性發炎性腸道疾病、膽管炎與胰臟炎（Abstract）。這個名詞仍有爭議，三種病各自的機轉、臨床與病理表現都還不清楚，生前診斷要靠肝、胰、腸的切片（Introduction）。方法：有慢性症狀（反覆沒精神、食慾改變、嘔吐、糞便異常、黃疸、體重下降）的貓，與來結紮、沒有症狀的貓，都在開腹時取肝、胰、十二指腸、空腸、迴腸切片，並做血液、fPLI、fTLI 與影像檢查（Methods）。結果：47 隻有發炎病變（27 隻有症狀、20 隻沒有症狀）；單獨 IBD 13 隻（27.7%）、單獨膽管炎 6 隻（12.8%）、單獨胰臟炎 1 隻（2.1%），超過一個器官發炎 27 隻（57.4%）；IBD 合併膽管炎 16 隻（34.0%）、IBD 合併胰臟炎 3 隻（6.4%）、三體炎 8 隻（17%）；三體炎只出現在有症狀的貓（8/27，29.6%）；IBD 病變越嚴重，共病數越多（輕度正相關）。結論：有症狀與無症狀的貓都可能在切片看到 IBD 或 IBD 合併其他器官發炎；症狀明顯、IBD 嚴重的貓要考慮三體炎（Abstract、Results）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5089651/",
+    "keywords": [
+      "triaditis",
+      "pancreatitis",
+      "cholangitis",
+      "IBD"
+    ],
+    "disease_tags": [],
+    "url_verified": true,
+    "doi": "10.1111/jvim.14356",
+    "pmid": "27296565",
     "cited_by": []
   }
 }
