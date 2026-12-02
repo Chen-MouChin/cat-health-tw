@@ -26,6 +26,10 @@ html.head-scrolled .site-head::before { filter: drop-shadow(0 6px 12px rgba(47, 
 .er-pill { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px 0 10px; border-radius: 999px; background: var(--primary); color: var(--accent-on); font-size: 16px; font-weight: 700; text-decoration: none; white-space: nowrap; box-shadow: 0 2px 0 var(--primary-deep); }
 .er-pill:hover { background: var(--primary-deep); color: var(--accent-on); }
 .er-pill .i { width: 20px; height: 20px; }
+/* 搜尋圖示（261202 頁首整理：搜尋從分頁移到這裡） */
+.search-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; color: var(--text); }
+.search-btn .i { width: 22px; height: 22px; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; fill: none; }
+.search-btn:hover, .search-btn[aria-current] { background: var(--primary-pale); color: var(--primary-deep); }
 .nav-toggle {
   display: inline-flex; align-items: center; gap: 6px;
   min-height: 44px; padding: 0 12px;
@@ -54,9 +58,23 @@ html.head-scrolled .site-head::before { filter: drop-shadow(0 6px 12px rgba(47, 
   .main-nav a[aria-current] { background: var(--primary-pale); color: var(--primary-deep); font-weight: 700; }
   html.head-hidden .site-head { transform: translateY(-100%); }   /* 往下讀時讓出畫面，往上滑就回來 */
 }
+/* 261202 頁首多了搜尋圖示：手機上「選單」只留圖示（字給螢幕閱讀器），按鈕靠緊一點 */
+@media (max-width: 479px) {
+  .head-tools { gap: 4px; }
+  .search-btn { width: 40px; }
+  .nav-toggle { padding: 0 11px; }
+  .nav-toggle .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 @media (max-width: 379px) {
   .brand svg { height: 30px; }
-  .nav-toggle .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .er-pill { padding: 0 11px 0 8px; font-size: 15px; }
+}
+@media (max-width: 339px) {
+  .brand svg { height: 25px; }
+  .search-btn { width: 34px; }
+  .er-pill { gap: 4px; padding: 0 9px 0 6px; font-size: 14px; }
+  .er-pill .i { width: 18px; height: 18px; }
+  .nav-toggle { padding: 0 9px; }
 }
 
 /* 桌機：分頁排在右邊，目前所在頁有淺綠底和一小段底線 */
