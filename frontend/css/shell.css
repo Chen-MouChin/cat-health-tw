@@ -65,16 +65,14 @@ html.head-scrolled .site-head::before { filter: drop-shadow(0 6px 12px rgba(47, 
   .nav-toggle { padding: 0 11px; }
   .nav-toggle .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
+/* 261202 負責人：手機版夜間急診只留圖示（字給螢幕閱讀器） */
+@media (max-width: 879px) {
+  .er-pill { justify-content: center; width: 44px; padding: 0; }
+  .er-pill .i { width: 24px; height: 24px; }
+  .er-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 @media (max-width: 379px) {
   .brand svg { height: 30px; }
-  .er-pill { padding: 0 11px 0 8px; font-size: 15px; }
-}
-@media (max-width: 339px) {
-  .brand svg { height: 25px; }
-  .search-btn { width: 34px; }
-  .er-pill { gap: 4px; padding: 0 9px 0 6px; font-size: 14px; }
-  .er-pill .i { width: 18px; height: 18px; }
-  .nav-toggle { padding: 0 9px; }
 }
 
 /* 桌機：分頁排在右邊，目前所在頁有淺綠底和一小段底線 */
