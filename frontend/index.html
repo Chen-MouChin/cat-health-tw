@@ -8,7 +8,7 @@
   <link rel="apple-touch-icon" href="favicon-180.png">
   <meta property="og:image" content="https://cathealthtw.com/images/og-default.png">
   <title>貓健康站 — 台灣貓健康知識庫</title>
-  <meta name="description" content="台灣貓健康知識庫：42 篇深度文章、2,063 家動物醫院、68 種品種圖鑑、437 筆學術引用。每個數字都有出處，回溯專業機構與研究的原始資料。">
+  <meta name="description" content="台灣貓健康知識庫：42 篇深度文章、2,055 家動物醫院、68 種品種圖鑑、438 筆學術引用。每個數字都有出處，回溯專業機構與研究的原始資料。">
   <meta property="og:title" content="貓健康站 — 台灣貓健康知識庫">
   <meta property="og:description" content="找獸醫、查症狀、學品種、看文獻 — 一站搞定，引用回溯原文。">
   <meta property="og:type" content="website">
@@ -24,7 +24,7 @@
     "name": "貓健康站",
     "alternateName": "貓咪大全",
     "url": "https://cathealthtw.com/",
-    "description": "台灣貓健康知識庫：42 篇深度文章、2,063 家動物醫院、68 種品種圖鑑、437 筆學術引用。",
+    "description": "台灣貓健康知識庫：42 篇深度文章、2,055 家動物醫院、68 種品種圖鑑、438 筆學術引用。",
     "inLanguage": "zh-TW",
     "potentialAction": {
       "@type": "SearchAction",
@@ -97,6 +97,16 @@
     .btn:focus-visible { background: var(--focus); color: var(--text); box-shadow: 0 3px 0 var(--text); }
 
     /* 急診入口：只放狀況與找醫院的按鈕，白卡苔綠邊，不用紅色、不加任何動畫（2026-10-09 全站改建議語氣） */
+    .rc-home { margin-top: 20px; padding: 18px 20px; border: 1px solid var(--border-strong); border-radius: var(--r-card); background: var(--bg-card); }
+    .rc-home h2 { margin: 0 0 10px; font-size: 20px; color: var(--primary-deep); }
+    .rc-home ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+    .rc-home li a { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 12px; align-items: baseline; padding: 8px 0; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
+    .rc-home li a:hover .rc-n { text-decoration: underline; }
+    .rc-home .rc-src { margin: -4px 0 6px; font-size: 14px; color: var(--text-muted); }
+    .rc-home .rc-d { color: var(--text-muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+    .rc-home .rc-n { min-width: 0; font-weight: 600; }
+    .rc-home .rc-kk { font-size: 13px; padding: 1px 8px; border-radius: 999px; background: var(--gold-pale); color: var(--text-2); white-space: nowrap; }
+    .rc-home .rc-all { display: inline-flex; align-items: center; min-height: 40px; margin-top: 8px; color: var(--primary-deep); font-weight: 600; }
     .er { margin-top: 20px; padding: 20px; border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: var(--r-card); background: var(--bg-card); color: var(--text); }
     .er h2 { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; font-size: 22px; color: var(--primary-deep); }
     .btn-er { width: 100%; }
@@ -248,13 +258,15 @@
     <a class="btn btn-er" href="vets.html?only24h=1&amp;near=1"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>找附近的夜間急診</a>
   </section>
 
+  <!-- recalls-latest --><!-- /recalls-latest -->
+
   <section class="stats" aria-label="網站收錄">
-    <p class="vh">全台 22 縣市、2,063 家動物醫院、42 篇文章、437 筆文獻、68 種品種。</p>
+    <p class="vh">全台 22 縣市、2,055 家動物醫院、42 篇文章、438 筆文獻、68 種品種。</p>
     <ul class="stats-grid" aria-hidden="true">
       <li><b class="num" data-to="22">22</b><span>縣市</span></li>
-      <li><b class="num" data-stat="vets" data-to="2063">2,063</b><span>家動物醫院</span></li>
+      <li><b class="num" data-stat="vets" data-to="2055">2,055</b><span>家動物醫院</span></li>
       <li><b class="num" data-stat="articles" data-to="42">42</b><span>篇文章</span></li>
-      <li><b class="num" data-stat="citations" data-to="437">437</b><span>筆文獻</span></li>
+      <li><b class="num" data-stat="citations" data-to="438">438</b><span>筆文獻</span></li>
       <li><b class="num" data-stat="breeds" data-to="68">68</b><span>種品種</span></li>
     </ul>
   </section>

@@ -1,6 +1,6 @@
 # 貓健康站
 
-> 台灣的貓健康知識庫：全台 2,063 家動物醫院（農業部與縣市政府公開資料）、437 筆獸醫學術文獻（437 筆有中文摘要）。文章引用國際獸醫指引，經人工審核才公開。
+> 台灣的貓健康知識庫：全台 2,055 家動物醫院（農業部與縣市政府公開資料）、438 筆獸醫學術文獻（438 筆有中文摘要）。文章引用國際獸醫指引，經人工審核才公開。
 
 本站內容僅供參考，診斷與治療由獸醫師負責。編輯流程、引用來源與更正方式見編輯方針。
 
@@ -19,11 +19,11 @@
 - [台北市（268 家）](https://cathealthtw.com/vets/taipei.html)
 - [新北市（281 家）](https://cathealthtw.com/vets/new-taipei.html)
 - [基隆市（20 家）](https://cathealthtw.com/vets/counties.html#keelung)
-- [桃園市（173 家）](https://cathealthtw.com/vets/taoyuan.html)
-- [新竹市（37 家）](https://cathealthtw.com/vets/counties.html#hsinchu-city)
-- [新竹縣（41 家）](https://cathealthtw.com/vets/counties.html#hsinchu-county)
+- [桃園市（171 家）](https://cathealthtw.com/vets/taoyuan.html)
+- [新竹市（36 家）](https://cathealthtw.com/vets/counties.html#hsinchu-city)
+- [新竹縣（39 家）](https://cathealthtw.com/vets/counties.html#hsinchu-county)
 - [苗栗縣（38 家）](https://cathealthtw.com/vets/counties.html#miaoli)
-- [台中市（296 家）](https://cathealthtw.com/vets/taichung.html)
+- [台中市（294 家）](https://cathealthtw.com/vets/taichung.html)
 - [彰化縣（90 家）](https://cathealthtw.com/vets/counties.html#changhua)
 - [南投縣（26 家）](https://cathealthtw.com/vets/counties.html#nantou)
 - [雲林縣（73 家）](https://cathealthtw.com/vets/counties.html#yunlin)
@@ -34,7 +34,7 @@
 - [屏東縣（76 家）](https://cathealthtw.com/vets/counties.html#pingtung)
 - [宜蘭縣（32 家）](https://cathealthtw.com/vets/counties.html#yilan)
 - [花蓮縣（28 家）](https://cathealthtw.com/vets/counties.html#hualien)
-- [台東縣（18 家）](https://cathealthtw.com/vets/counties.html#taitung)
+- [台東縣（17 家）](https://cathealthtw.com/vets/counties.html#taitung)
 - [澎湖縣（4 家）](https://cathealthtw.com/vets/counties.html#penghu)
 - [金門縣（5 家）](https://cathealthtw.com/vets/counties.html#kinmen)
 

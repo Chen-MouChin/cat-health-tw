@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "貓健康站 literature database",
-    "total": 337
+    "total": 338
   },
   "WILHELMY-2016-BREED-COAT-BEHAVIOR": {
     "title": "Behavioral associations with breed, coat type, and eye color in single-breed cats",
@@ -7514,5 +7514,34 @@
     "doi": "10.1111/jvim.14356",
     "pmid": "27296565",
     "cited_by": []
+  },
+  "TW-PETFOOD-SAFETY-STD": {
+    "title": "寵物食品病原微生物與有害健康物質種類及安全容許量標準",
+    "title_zh": "寵物食品病原微生物與有害健康物質種類及安全容許量標準（民國 114 年 4 月 24 日修正）",
+    "authors": "中華民國農業部",
+    "source": "全國法規資料庫",
+    "year": 2025,
+    "type": "law",
+    "language": "zh",
+    "open_access": true,
+    "abstract_zh": "依動物保護法第 22 條之 4 第 2 項訂定。第 3 條：寵物食品不得含有沙門氏菌、李斯特菌、致病性大腸桿菌、產氣莢膜梭菌。第 4 條黴菌毒素限量（黃麴毒素、嘔吐毒素、伏馬毒素、玉米赤霉烯酮、赭麴毒素、T2 毒素）。第 5 條重金屬：含水產動物或藻類及其產品者，以含水率 12% 計，無機砷 2 ppm、總砷 10 ppm；不含者總砷 2 ppm；鎘 2 ppm、鉛 5 ppm、汞 0.3 ppm。第 6 條農藥殘留。第 7 條衣索金、BHT、BHA 合計 150 ppm（衣索金不超過 75 ppm），亞硝酸鈉 100 ppm。第 8 條三聚氰胺 2.5 ppm，貓用寵物食品不得檢出丙二醇。第 8-1 條銫-134 與銫-137 合計 600 Bq/kg。第 8-2 條：第 4 條、第 5 條適用於民國 114 年 4 月 26 日以後產製的寵物食品。ppm 指每公斤所含毫克數（第 2 條）。",
+    "status": "pending_review",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0060081",
+    "keywords": [
+      "寵物食品",
+      "重金屬",
+      "沙門氏菌",
+      "安全容許量",
+      "台灣"
+    ],
+    "disease_tags": [
+      "law",
+      "taiwan",
+      "nutrition"
+    ],
+    "url_verified": true,
+    "cited_by": [
+      "cat-food-selection-taiwan"
+    ]
   }
 }

@@ -1201,7 +1201,7 @@ window.ARTICLES_INDEX = [
     ],
     "quality": "reviewed",
     "last_reviewed": "2026-10-22",
-    "read_min": 7,
+    "read_min": 8,
     "citations": [
       "WSAVA-SELECTING-PET-FOODS-2021",
       "CORNELL-HYDRATION-2024",
@@ -1219,6 +1219,7 @@ window.ARTICLES_INDEX = [
       "CORNELL-DIABETES",
       "AAHA-NUTRITION-2021",
       "WSAVA-RAW-MEAT-2020",
+      "TW-PETFOOD-SAFETY-STD",
       "WSAVA-NUTRITION-2011",
       "AAFP-DENTAL-2025"
     ],
