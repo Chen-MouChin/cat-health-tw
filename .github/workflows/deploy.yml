@@ -2,6 +2,8 @@ name: Deploy to GitHub Pages
 
 # 發佈 frontend/ 到 GitHub Pages。
 # 本 repo 只放網站成品，由 Chen-MouChin/cat-health-tw-src 的 scripts/publish_site.py 推送；部署手動觸發。
+# 261204 拆成上傳、部署兩個 job：同一個 job 上傳完馬上部署，GitHub 常回「No artifacts named github-pages」
+# （actions/deploy-pages issue #451、#458，261202 起很多人遇到），分開跑在不同機器上就正常。
 on:
   workflow_dispatch:
 
@@ -16,10 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  upload:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,5 +28,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./frontend
+
+  deploy:
+    needs: upload
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
