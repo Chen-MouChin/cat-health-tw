@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "貓健康站 literature database",
-    "total": 338
+    "total": 335
   },
   "WILHELMY-2016-BREED-COAT-BEHAVIOR": {
     "title": "Behavioral associations with breed, coat type, and eye color in single-breed cats",
@@ -501,9 +501,15 @@
     ],
     "url_verified": true,
     "cited_by": [
+      "cat-anxiety-stress-management",
+      "cat-cognitive-dysfunction",
       "cat-inappropriate-elimination",
       "cat-litter-box-guide",
-      "male-cat-urethral-obstruction"
+      "cat-neutering-aftercare-taiwan",
+      "cat-pheromone-products-guide",
+      "male-cat-urethral-obstruction",
+      "multi-cat-household-taiwan",
+      "renting-with-cats-taiwan"
     ]
   },
   "AAFP-HOSPICE-2023": {
@@ -776,35 +782,6 @@
     "cited_by": [],
     "home_only": "ASPCA"
   },
-  "ASPCA-TOXIC-FOODS": {
-    "title": "People Foods to Avoid Feeding Your Pets — ASPCA",
-    "title_zh": "不能餵貓的人類食物 — ASPCA",
-    "authors": "ASPCA Animal Poison Control Center",
-    "source": "ASPCA",
-    "journal": null,
-    "year": 2024,
-    "type": "educational",
-    "language": "en",
-    "open_access": true,
-    "abstract_zh": "ASPCA 動物毒物控制中心「不要餵寵物的人類食物」。蔥屬（洋蔥、大蒜、細香蔥）會刺激腸胃、傷害紅血球，貓比狗更敏感；巧克力、咖啡、咖啡因的毒性來自甲基黃嘌呤；木糖醇可能造成低血糖、依攝取量可能傷肝；酒精造成嘔吐、腹瀉、協調變差等；生麵團的酵母會在消化道膨脹產氣；鹽分過多造成口渴、多尿。葡萄、夏威夷豆的段落只寫狗；酪梨主要對鳥、兔、驢、馬和反芻動物有害。生肉、生蛋可能帶沙門氏菌、大腸桿菌，骨頭可能造成腸胃道受傷或阻塞。頁面沒有提到解毒劑或安全劑量。\n\n■ 全文核對補充（2026-10-18）\n巧克力、咖啡、咖啡因的毒性來自甲基黃嘌呤，可能造成吐、拉、喘、多喝多尿、過動、心律異常、顫抖、抽搐甚至死亡，顏色越深越危險（Chocolate, Coffee and Caffeine）。蔥屬（洋蔥、大蒜、細香蔥）會傷紅血球造成貧血，貓比狗更敏感（Onions, Garlic, Chives）。木糖醇見於口香糖、糖果、烘焙食品、牙膏，會造成低血糖與肝損傷（Xylitol）。葡萄、葡萄乾段落只寫狗會腎損傷，沒提貓（Grapes & Raisins）。\n\n■ 全文核對補充（2026-10-19）\n白巧克力的甲基黃嘌呤含量最低，烘焙用巧克力和可可粉最高；咖啡因含量越高風險越大（Chocolate, Coffee and Caffeine）。含酒精的飲料與食物可能造成嘔吐、腹瀉、協調變差、沉鬱、呼吸困難、顫抖、血液酸鹼改變、昏迷甚至死亡，酒精吸收很快（Alcohol and Yeast Dough）。葡萄、葡萄乾段落：酒石酸被推測是有毒成分，狗吃了可能腎損傷（Grapes and Raisins，只寫狗）。",
-    "status": "pending_review",
-    "url": "https://www.aspca.org/",
-    "keywords": [
-      "中毒",
-      "食物",
-      "巧克力",
-      "洋蔥",
-      "ASPCA"
-    ],
-    "disease_tags": [
-      "toxicology"
-    ],
-    "url_verified": true,
-    "cited_by": [
-      "barf-raw-food-taiwan"
-    ],
-    "home_only": "ASPCA"
-  },
   "SNOWDON-CAT-MUSIC-2015": {
     "title": "Cats Prefer Species-Appropriate Music",
     "title_zh": "貓偏好物種專屬音樂",
@@ -860,29 +837,8 @@
     "cited_by": []
   },
   "AAFP-CAT-FRIENDLY-VETERINARY-INTERACTION-GUID-2020": {
-    "title": "Cat Friendly Veterinary Interaction Guidelines: Approach and Handling Techniques",
-    "title_zh": "",
-    "authors": "AAFP",
-    "source": "AAFP",
-    "journal": null,
-    "year": 2020,
-    "type": "guideline",
-    "language": "en",
-    "open_access": true,
-    "abstract_zh": "AAFP/ISFM 貓友善獸醫互動指引。聚焦降低貓於就診與居家處置時的恐懼與壓力：低壓力保定技巧、環境調整、費洛蒙運用與正向互動原則。",
-    "status": "pending_review",
-    "url": "https://catvets.com/resource/aafp-isfm-cat-friendly-veterinary-interaction-guidelines/",
-    "keywords": [],
-    "disease_tags": [],
-    "url_verified": false,
-    "cited_by": [
-      "cat-pheromone-products-guide",
-      "cat-leaving-home-taiwan"
-    ]
-  },
-  "AAFP-2022-AAFP-ISFM-CAT-FRIENDLY-VETERINARY-I-2022": {
     "title": "2022 AAFP/ISFM Cat Friendly Veterinary Interaction Guidelines: Approach and Handling Techniques",
-    "title_zh": "",
+    "title_zh": "貓友善獸醫互動指引：接觸與保定技巧",
     "authors": "AAFP",
     "source": "AAFP",
     "journal": null,
@@ -890,13 +846,17 @@
     "type": "guideline",
     "language": "en",
     "open_access": true,
-    "abstract_zh": "■ 全文核對補充（2026-10-18）\n2022 AAFP/ISFM 貓友善獸醫互動指引（JFMS 2022，PMC10845437）。沒有做外出籠正向訓練的飼主，可以在出發前 15 分鐘先在外出籠和車內噴合成費洛蒙（Preparation prior to visiting > Caregiver role）；診間可準備噴過合成費洛蒙的毛巾蓋住外出籠，有些貓也喜歡被噴過的溫暖毛巾蓋住（Examination room preparation；Feline preferred locations）。",
-    "status": "pending_review",
+    "abstract_zh": "AAFP/ISFM 貓友善獸醫互動指引：旨在降低貓咪於就診及居家照護時的恐懼與壓力。核心包含辨識貓咪情緒訊號、環境減壓調整、費洛蒙應用、正向互動原則，以及無強迫的低壓力保定技巧。\n\n■ 合併自重複條目（261203）\n■ 全文核對補充（2026-10-18）\n2022 AAFP/ISFM 貓友善獸醫互動指引（JFMS 2022，PMC10845437）。沒有做外出籠正向訓練的飼主，可以在出發前 15 分鐘先在外出籠和車內噴合成費洛蒙（Preparation prior to visiting > Caregiver role）；診間可準備噴過合成費洛蒙的毛巾蓋住外出籠，有些貓也喜歡被噴過的溫暖毛巾蓋住（Examination room preparation；Feline preferred locations）。",
+    "status": "approved",
     "url": "https://catvets.com/resource/cat-friendly-veterinary-interaction-guidelines/",
     "keywords": [],
     "disease_tags": [],
     "url_verified": true,
-    "cited_by": []
+    "pmcid": "PMC10845437",
+    "cited_by": [
+      "cat-anxiety-stress-management",
+      "cat-pheromone-products-guide"
+    ]
   },
   "AAFP-2022-ISFM-AAFP-CAT-FRIENDLY-VETERINARY-E-2022": {
     "title": "2022 ISFM/AAFP Cat Friendly Veterinary Environment Guidelines",
@@ -1042,26 +1002,6 @@
     "disease_tags": [],
     "url_verified": true,
     "cited_by": []
-  },
-  "AAFP-2014-DIAGNOSING-AND-SOLVING-HOUSE-SOILIN-2014": {
-    "title": "2014 Diagnosing and Solving House-Soiling Behavior in Cats",
-    "title_zh": "",
-    "authors": "AAFP",
-    "source": "AAFP",
-    "journal": null,
-    "year": 2014,
-    "type": "guideline",
-    "language": "en",
-    "open_access": true,
-    "abstract_zh": "2014 AAFP House-Soiling 行為診斷與處理指引（Carney 等）。系統性區分「亂尿/亂便」屬醫療問題（如 FLUTD）、貓砂盆管理問題、或地盤標記（噴尿），並提供逐步排查流程與行為處置原則。",
-    "status": "pending_review",
-    "url": "https://catvets.com/resource/guidelines-practice-guidelines-house-soiling-house-soiling-guidelines/",
-    "keywords": [],
-    "disease_tags": [],
-    "url_verified": true,
-    "cited_by": [
-      "cat-anxiety-stress-management"
-    ]
   },
   "AAFP-2013-ENVIRONMENTAL-NEEDS-2013": {
     "title": "2013 Environmental Needs",
@@ -2158,15 +2098,28 @@
     "title_zh": "不該餵寵物吃的人類食物",
     "authors": "ASPCA",
     "source": "ASPCA",
-    "year": null,
+    "journal": null,
+    "year": 2024,
     "type": "educational",
     "language": "en",
     "open_access": true,
-    "abstract_zh": "ASPCA 動物毒物控制中心的衛教頁。生肉與生蛋可能帶沙門氏菌與大腸桿菌，對寵物和人都有害；生蛋另含干擾維生素吸收的酵素，可能造成皮毛問題；餵生骨頭看似自然，但可能造成腸胃道受傷或阻塞，嚴重時需要手術。頁面未標日期，未提李斯特菌，也沒有處理生肉的衛生建議。",
+    "abstract_zh": "ASPCA 動物毒物控制中心的衛教頁。生肉與生蛋可能帶沙門氏菌與大腸桿菌，對寵物和人都有害；生蛋另含干擾維生素吸收的酵素，可能造成皮毛問題；餵生骨頭看似自然，但可能造成腸胃道受傷或阻塞，嚴重時需要手術。頁面未標日期，未提李斯特菌，也沒有處理生肉的衛生建議。\n\n■ 合併自重複條目（261203）\nASPCA 動物毒物控制中心「不要餵寵物的人類食物」。蔥屬（洋蔥、大蒜、細香蔥）會刺激腸胃、傷害紅血球，貓比狗更敏感；巧克力、咖啡、咖啡因的毒性來自甲基黃嘌呤；木糖醇可能造成低血糖、依攝取量可能傷肝；酒精造成嘔吐、腹瀉、協調變差等；生麵團的酵母會在消化道膨脹產氣；鹽分過多造成口渴、多尿。葡萄、夏威夷豆的段落只寫狗；酪梨主要對鳥、兔、驢、馬和反芻動物有害。生肉、生蛋可能帶沙門氏菌、大腸桿菌，骨頭可能造成腸胃道受傷或阻塞。頁面沒有提到解毒劑或安全劑量。\n\n■ 全文核對補充（2026-10-18）\n巧克力、咖啡、咖啡因的毒性來自甲基黃嘌呤，可能造成吐、拉、喘、多喝多尿、過動、心律異常、顫抖、抽搐甚至死亡，顏色越深越危險（Chocolate, Coffee and Caffeine）。蔥屬（洋蔥、大蒜、細香蔥）會傷紅血球造成貧血，貓比狗更敏感（Onions, Garlic, Chives）。木糖醇見於口香糖、糖果、烘焙食品、牙膏，會造成低血糖與肝損傷（Xylitol）。葡萄、葡萄乾段落只寫狗會腎損傷，沒提貓（Grapes & Raisins）。\n\n■ 全文核對補充（2026-10-19）\n白巧克力的甲基黃嘌呤含量最低，烘焙用巧克力和可可粉最高；咖啡因含量越高風險越大（Chocolate, Coffee and Caffeine）。含酒精的飲料與食物可能造成嘔吐、腹瀉、協調變差、沉鬱、呼吸困難、顫抖、血液酸鹼改變、昏迷甚至死亡，酒精吸收很快（Alcohol and Yeast Dough）。葡萄、葡萄乾段落：酒石酸被推測是有毒成分，狗吃了可能腎損傷（Grapes and Raisins，只寫狗）。",
     "status": "approved",
     "url": "https://www.aspca.org/",
+    "keywords": [
+      "中毒",
+      "食物",
+      "巧克力",
+      "洋蔥",
+      "ASPCA"
+    ],
+    "disease_tags": [
+      "toxicology"
+    ],
     "url_verified": true,
-    "cited_by": [],
+    "cited_by": [
+      "barf-raw-food-taiwan"
+    ],
     "home_only": "ASPCA"
   },
   "AAHA-FLUID-2024": {
