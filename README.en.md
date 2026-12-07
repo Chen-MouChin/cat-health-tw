@@ -11,18 +11,20 @@ The site is written in Traditional Chinese.
 
 ## What's on the site
 
-- **Medical articles**: diseases, care, nutrition and home environment. Each article goes through two rounds of human review before publication. Articles are still under review and not yet public.
-- **Vet clinic finder**: about 2,000 veterinary clinics in 22 cities and counties across Taiwan. Filter by 24-hour clinics, or find clinics near your current location. Your location is used only in the browser to calculate distances and is never sent to a server.
+- **Medical articles**: diseases, care, nutrition and home environment. Each article shows when it was last updated, and articles that have been reviewed by people also show the review date.
+- **Vet clinic finder**: about 2,000 veterinary clinics in 22 cities and counties across Taiwan. Find clinics near your current location or filter by specialty; a list of night emergency clinics is also available. Your location is used only in the browser to calculate distances and is never sent to a server.
 - **Breed guide**: 68 breeds with inherited-disease notes. Every note cites its sources.
 - **Reference library**: the guidelines and papers cited in articles, each with a link to the original and, for most entries, a Chinese summary.
+- **Pet food recalls**: recalls and failed inspections of cat food announced by Taiwan government agencies and the US FDA, updated weekly.
+- **Tools**: a feeding calculator and the neutering subsidies of each city and county.
 
 ## Content principles
 
 - **Academic and educational sources**: only ISFM, iCatCare, WSAVA, IRIS, AAFP (FelineVMA), AAHA, Cornell Feline Health Center, VCA, ASPCA, FDA, the AVMA journals (JAVMA, AJVR) and pet owner pages, and open-access papers on PubMed. Frontiers journals are not cited.
 - **Taiwan sources**: laws, statistics and announcements cite original government pages (Laws & Regulations Database of the ROC, Ministry of Agriculture, Ministry of Health and Welfare, and city or county animal protection offices).
-- **Review**: drafts are written with AI assistance, then reviewed and approved by people before publication. The process is described in the [editorial policy](https://cathealthtw.com/editorial.html) (Chinese).
+- **Review**: drafts are written with AI assistance, then reviewed and approved by people. The process is described in the [editorial policy](https://cathealthtw.com/editorial.html) (Chinese).
 - **Tone**: medical content is advisory and explains when it is a good idea to see a veterinarian.
-- **No commercial content**: no brand recommendations and no price lists.
+- **Commercial content**: no brand recommendations and no price lists. The site is run independently by one person, and some pages show Google ads.
 
 Content on the site is for reference only. Please follow your veterinarian's diagnosis for your cat's health.
 
