@@ -115,7 +115,8 @@
     .stats { margin-top: 28px; padding: 20px 12px; border-radius: var(--r-card); background: var(--primary-pale); }
     .stats-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px 4px; text-align: center; }
     .stats-grid li { grid-column: span 2; display: flex; flex-direction: column; }
-    .stats-grid li:nth-child(-n+2) { grid-column: span 3; }
+    /* 手機：上面 3 個、下面 2 個放在上排的空隙下，左右對稱（261209 負責人：原本 2＋3 看起來歪） */
+    .stats-grid:not(.stats-4) li:nth-child(4) { grid-column: 2 / span 2; }
     .stats-4 li { grid-column: span 3; } /* 文章還沒上線、只有四項時排成 2×2 */
     .num { font-size: 32px; font-weight: 800; line-height: 1.15; color: var(--primary-deep); font-variant-numeric: tabular-nums; }
     .stats-grid span { font-size: 15px; font-weight: 600; }
@@ -187,7 +188,7 @@
       .er h2 { grid-area: h; margin-bottom: 0; }
       .btn-er { grid-area: btn; width: auto; padding: 0 28px; }
       .stats-grid { grid-template-columns: repeat(5, 1fr); }
-      .stats-grid li, .stats-grid li:nth-child(-n+2) { grid-column: auto; }
+      .stats-grid li, .stats-grid:not(.stats-4) li:nth-child(4) { grid-column: auto; }
       .stats-4 { grid-template-columns: repeat(4, 1fr); }
       .cards { grid-template-columns: repeat(4, 1fr); }
       .posts { grid-template-columns: repeat(3, 1fr); }
