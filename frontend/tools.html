@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="favicon-180.png">
 <title>工具 — 貓健康站</title>
-<meta name="description" content="貓健康站的實用工具：貓咪每天餵食量計算、各縣市貓結紮補助整理。">
+<meta name="description" content="貓健康站的實用工具：貓咪每天餵食量計算、各縣市貓結紮補助整理，以及開發中的貓健康站 App。">
 <link rel="canonical" href="https://cathealthtw.com/tools.html">
 <link rel="stylesheet" href="css/theme.css?v=20261018">
 <link rel="stylesheet" href="css/shell.css?v=20261202b">
@@ -24,6 +24,17 @@
 .tool-name { font-size: 19px; font-weight: 700; color: var(--primary-deep); }
 .tool-desc { color: var(--text-2); line-height: 1.7; }
 @media (min-width: 880px) { .tl-col h1 { margin-top: 36px; font-size: 36px; } .tool-list { grid-template-columns: 1fr 1fr; } }
+/* App 預告（261208 負責人：讓讀者知道有在做 App，可以寫信報名試用） */
+.app-card { margin: 0 0 40px; padding: 20px; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--primary-pale); }
+.app-card h2 { margin: 0 0 4px; font-size: 21px; color: var(--primary-deep); }
+.app-tag { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 999px; background: var(--bg-card); font-size: 13px; font-weight: 600; vertical-align: middle; }
+.app-card p { margin: 6px 0; line-height: 1.7; color: var(--text); }
+.app-card ul { margin: 10px 0; padding-left: 1.2em; line-height: 1.8; }
+.app-shots { display: flex; gap: 12px; margin: 14px 0 6px; }
+.app-shots img { width: calc(50% - 6px); max-width: 220px; height: auto; border-radius: 14px; border: 1px solid var(--border-strong); background: var(--bg-card); }
+.app-card .app-note { font-size: 14px; color: var(--text-2); }
+.app-mail { font-weight: 700; white-space: nowrap; }
+@media (min-width: 880px) { .app-card { display: grid; grid-template-columns: 1fr 300px; gap: 0 24px; align-items: start; } .app-shots { grid-column: 2; grid-row: 1 / span 6; margin: 0; } }
 </style>
 </head>
 <body>
@@ -47,11 +58,27 @@
 </header>
 <main id="main" class="tl-col">
   <h1>工具</h1>
-  <p class="lede">算餵食量、查結紮補助。</p>
+  <p class="lede">算餵食量、查結紮補助，還有正在開發的貓健康站 App。</p>
   <ul class="tool-list">
     <li><a class="tool-card" href="feeding-calculator.html"><span class="tool-name">餵食量計算</span><span class="tool-desc">輸入體重、年齡與狀態，算每天大約要吃多少熱量，換算成乾糧與罐頭的份量。</span></a></li>
     <li><a class="tool-card" href="neuter-subsidy.html"><span class="tool-name">結紮補助</span><span class="tool-desc">各縣市貓結紮補助的金額、資格與申請方式，依縣市政府公告整理。</span></a></li>
   </ul>
+  <section class="app-card" aria-labelledby="app-title">
+    <h2 id="app-title">貓健康站 App<span class="app-tag">開發中</span></h2>
+    <p>每天花一點點時間記下貓的狀況，回診時給醫生看一段時間的變化。裝在手機主畫面就能用，不用到 App 商店下載。</p>
+    <ul>
+      <li>記體重、食量、喝水、嘔吐、便便、精神，看趨勢圖</li>
+      <li>看診前整理成一頁摘要，帶去給醫生看</li>
+      <li>依體重算每天大約要吃多少熱量，換算你家飼料要餵幾公克</li>
+      <li>驅蟲、疫苗快到期時提醒</li>
+    </ul>
+    <p class="app-note">目前小範圍試用中，正式版部分功能可能收費。</p>
+    <p>想參加試用，寫信到 <a class="app-mail" href="mailto:contact@cathealthtw.com?subject=%E6%83%B3%E5%8F%83%E5%8A%A0%E8%B2%93%E5%81%A5%E5%BA%B7%E7%AB%99%20App%20%E8%A9%A6%E7%94%A8">contact@cathealthtw.com</a>，告訴我們你用來登入的 Email。</p>
+    <div class="app-shots">
+      <img src="images/app/app-today.webp" width="390" height="760" alt="App 的今天頁：體重、食量、喝水格子與嘔吐、便便紀錄" loading="lazy">
+      <img src="images/app/app-trend.webp" width="390" height="760" alt="App 的趨勢頁：體重折線圖" loading="lazy">
+    </div>
+  </section>
 </main>
 <footer class="foot">
   <div class="foot-grid">
