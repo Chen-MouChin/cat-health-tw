@@ -51,6 +51,8 @@
 .sp-row .lbl { font-size: 15px; font-weight: 700; color: var(--text-2); margin-right: 2px; }
 .vet-sp { font-size: 14px; color: var(--text-2); }
 .vet-sp b { font-weight: 700; color: var(--primary-deep); }
+/* 疾病搜尋的說明（261214） */
+.disease-hint { margin: -4px 0 14px; font-size: 15px; line-height: 1.7; }
 
 .hint { margin: 4px 0 10px; font-size: 15px; color: var(--text-2); }
 .vet-list { display: grid; gap: 10px; }
@@ -168,9 +170,10 @@
   <p class="note-box notice">本清單來自政府公開登記資料。營業狀態、專長與夜間值班，以各醫院公告為準。</p>
 
   <div class="toolbar">
-    <label class="vh" for="q">搜尋院名、地址或區名</label>
-    <input class="field" id="q" type="search" placeholder="搜尋院名、地址或區名" autocomplete="off" enterkeyhint="search">
+    <label class="vh" for="q">搜尋院名、地址、區名或疾病</label>
+    <input class="field" id="q" type="search" placeholder="搜尋院名、地址、區名或疾病，例：腎、牙齒、腫瘤" autocomplete="off" enterkeyhint="search">
   </div>
+  <p class="note-box disease-hint" id="diseaseHint" role="status" hidden></p>
 
   <div class="toolbar2">
     <button id="btnLoc" class="btn" type="button" onclick="requestLocation()"><svg class="i" aria-hidden="true"><use href="#i-locate"/></svg>找我附近的動物醫院</button>
@@ -251,6 +254,30 @@ const RADII = [1, 3, 5, 10, 20, 0];  // km；0 = 不限
 
 let filters = { city: '', district: '', q: '', only24h: false, onlyCat: false, sp: '' };
 const SP_LIST = ['腫瘤', '心臟', '腎臟泌尿', '牙科'];
+// 疾病搜尋（261214）：搜尋框打病名或症狀，對到科別就連同有這一科的醫院一起列出；對不到科別的常見病只附文章
+// 「心」單字不算（院名常有，例如順心），要打心臟、心肌、心雜音這類詞
+const DISEASE_SP = [
+  [/牙|口腔|口炎|齒|口臭|吸收病灶|洗牙/, '牙科'],
+  [/腎|尿|膀胱|泌尿|結石|洗腎|ckd/i, '腎臟泌尿'],
+  [/心臟|心肌|心雜音|心衰|心律|心絲蟲|hcm/i, '心臟'],
+  [/腫瘤|癌|瘤|腫塊|硬塊|化療/, '腫瘤'],
+];
+const DISEASE_ART = {
+  '牙科': ['cat-dental-health-taiwan', '貓的牙周病與牙吸收症'],
+  '腎臟泌尿': ['cat-ckd-complete-guide', '貓咪慢性腎病（CKD）'],
+  '腫瘤': ['cat-cancer-tumors-guide', '貓咪常見腫瘤與癌症'],
+};
+const DISEASE_OTHER = [   // 沒有可篩選的科別，只附文章
+  [/糖尿/, 'cat-diabetes-care', '貓糖尿病'],
+  [/甲狀腺|甲亢/, 'cat-hyperthyroidism-senior', '甲狀腺亢進'],
+  [/fip|腹膜炎/i, 'cat-fip-guide-taiwan', '貓傳染性腹膜炎（FIP）'],
+];
+/** 搜尋字對到的科別（牙結石算牙科，不算泌尿） */
+function diseaseSp(q) {
+  if (!q || DISEASE_OTHER.some(([re]) => re.test(q))) return '';   // 糖尿病有「尿」字，不算泌尿
+  for (const [re, sp] of DISEASE_SP) if (re.test(q)) return sp;
+  return '';
+}
 let myLoc = null;   // {lat, lng, acc} 定位成功才填
 let radiusKm = 5;
 let autoLocate = false;
@@ -513,15 +540,17 @@ function buildCityChips() {
 
 function compute() {
   const q = filters.q.trim().toLowerCase();
+  const dsp = diseaseSp(q);   // 打病名時，有這一科的醫院也列出來
+  const other = !dsp && DISEASE_OTHER.some(([re]) => re.test(q));   // 糖尿病、甲亢、FIP：沒有科別可篩，照常列全部醫院
   const list = DATA.filter(v => {
     if (filters.city && v.c !== filters.city) return false;
     if (filters.district && v.d !== filters.district) return false;
     if (filters.only24h && v.e !== 1) return false;
     if (filters.onlyCat && v.cat !== 1) return false;
     if (filters.sp && !(v.sp || []).includes(filters.sp)) return false;
-    if (q) {
+    if (q && !other) {
       const hay = (v.n + ' ' + v.a + ' ' + (v.d||'')).toLowerCase();
-      if (!hay.includes(q)) return false;
+      if (!hay.includes(q) && !(dsp && (v.sp || []).includes(dsp))) return false;
     }
     return true;
   });
@@ -609,7 +638,7 @@ function renderCard(v) {
       <div class="vet-name">${escapeHtml(v.n)}${badge24}${badgeCat}${badgeCf}${pos}${dist}</div>
       <div class="vet-meta">${telLink}${addr}</div>
       ${hours}
-      ${(v.sp || []).length ? `<div class="vet-sp">門診：${v.sp.map(s => s === filters.sp ? `<b>${escapeHtml(s)}</b>` : escapeHtml(s)).join('、')}</div>` : ''}
+      ${(v.sp || []).length ? `<div class="vet-sp">門診：${v.sp.map(s => (s === filters.sp || s === diseaseSp(filters.q.trim())) ? `<b>${escapeHtml(s)}</b>` : escapeHtml(s)).join('、')}</div>` : ''}
       <div class="vet-actions">${nav}${main}<details class="vet-more"><summary>更多</summary><div class="vet-more-list">${more}</div></details></div>
     </div>
   `;
@@ -631,8 +660,27 @@ document.getElementById('totalCount').textContent = DATA.length.toLocaleString()
 let qTimer = null;
 document.getElementById('q').addEventListener('input', (e) => {
   clearTimeout(qTimer);
-  qTimer = setTimeout(() => { filters.q = e.target.value; shown = pageSize(); render(); }, 200);
+  qTimer = setTimeout(() => { filters.q = e.target.value; shown = pageSize(); updateDiseaseHint(); render(); }, 200);
 });
+
+// 疾病搜尋的說明：列出的是哪一科、資料怎麼來、相關文章；文章連結只給已公開的
+function updateDiseaseHint() {
+  const el = document.getElementById('diseaseHint');
+  const q = filters.q.trim();
+  const sp = diseaseSp(q);
+  let html = '';
+  if (sp) {
+    const n = DATA.filter(v => (v.sp || []).includes(sp)).length;
+    const art = DISEASE_ART[sp];
+    html = `<strong>「${escapeHtml(q)}」</strong>：連同全台 ${n} 家寫了<b>${sp}</b>門診的醫院一起列出（依醫院官網或社群寫的科別、門診或檢查治療項目，經人工核對；沒有列出的醫院不代表沒有這一科，以各醫院公告為準）。`
+         + (art ? `相關文章：<a href="articles/${art[0]}.html">${art[1]}</a>` : '');
+  } else {
+    const o = DISEASE_OTHER.find(([re]) => re.test(q));
+    if (o) html = `<strong>「${escapeHtml(q)}」</strong>：本站整理的科別只有腫瘤、心臟、腎臟泌尿、牙科，這個病沒有可以篩選的科別，下面照常列出醫院。相關文章：<a href="articles/${o[1]}.html">${o[2]}</a>`;
+  }
+  el.innerHTML = html;
+  el.hidden = !html;
+}
 
 // 同步 URL 參數 → 按鈕 active 狀態
 if (filters.only24h) document.getElementById('btn24h').classList.add('active');
