@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "貓健康站 literature database",
-    "total": 321
+    "total": 329
   },
   "WILHELMY-2016-BREED-COAT-BEHAVIOR": {
     "title": "Behavioral associations with breed, coat type, and eye color in single-breed cats",
@@ -7531,5 +7531,241 @@
     "cited_by": [
       "cat-food-selection-taiwan"
     ]
+  },
+  "UKAWA-2026-PKD-JAPAN": {
+    "title": "Widespread genetic testing controls inherited polycystic kidney disease while avoiding inbreeding in cats",
+    "title_zh": "普及的基因檢測讓貓的遺傳性多囊腎減少，同時避免近親繁殖",
+    "authors": "Ukawa H, Kida A, Ataka K, Horie R, Matsumoto Y",
+    "source": "PubMed OA",
+    "journal": "BMC Genomics 2026;27(1):716（doi:10.1186/s12864-026-13048-4）",
+    "year": 2026,
+    "type": "study",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "用日本一家寵物保險公司 110,325 隻投保貓的理賠資料，加上 14 個品種 61,968 隻做過 PKD1 基因檢測的貓（2019 到 2022 年出生，貓舍、飼主、寵物店從全日本送驗），看多囊腎基因變異隨年份與品種的變化（Abstract；Materials and methods；Table 1）。日本從 2019 年開始全面替幼貓做基因檢測；比較 2019 和 2022 年出生的貓，14 個品種合計帶基因的比例少了 42.6%（Abstract；Results）。每年超過 100 隻的 8 個品種裡，蘇格蘭折耳、波斯、Ragamuffin 下降有統計顯著（分別少 49.5%、38.8%、57.7%），美國短毛與異國短毛有下降趨勢，曼赤肯、英國短毛、Minuet 沒有明顯變化（Abstract；Results）。這份資料裡波斯貓帶基因的比例在 4.11% 到 6.72% 之間，比日本過去大學醫院的研究（46%、10.81%）低很多，作者認為過去的樣本偏向生病的貓（Discussion）。喜馬拉雅是比例最高的品種，2019 年 14.07%、2022 年 9.30%（Results）；布偶、緬因、孟加拉、俄羅斯藍貓都沒有驗到。在蘇格蘭折耳與波斯貓，基因檢測普及前後的近親程度沒有變，作者認為貓舍是避開帶基因的貓配種、同時避免近親（Results；Discussion）。保險理賠資料在研究期間還看不出多囊腎病例變少，作者預期要到 2020 年代後期才看得出來；有 22.2% 確診囊腫腎的貓沒有這個常見變異（Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520345/",
+    "keywords": [
+      "polycystic kidney disease",
+      "PKD1",
+      "genetic testing",
+      "Persian",
+      "Japan"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.1186/s12864-026-13048-4",
+    "pmid": "42316006",
+    "pmcid": "PMC13520345",
+    "cited_by": []
+  },
+  "ANDERSON-2022-PKD": {
+    "title": "Genetic epidemiology of blood type, disease and trait variants, and genome-wide genetic diversity in over 11,000 domestic cats",
+    "title_zh": "一萬一千多隻家貓的血型、疾病與外觀基因變異流行病學及全基因體遺傳多樣性",
+    "authors": "Anderson H, Davison S, Lytle KM, Honkanen L, Freyer J, Mathlin J, Kyöstilä K, Inman L, Louviere A, Chodroff Foran R, Forman OP, Lohi H, Donner J",
+    "source": "PubMed OA",
+    "journal": "PLoS Genetics 2022;18(6):e1009804（doi:10.1371/journal.pgen.1009804）",
+    "year": 2022,
+    "type": "study",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "分析 2016 到 2021 年 Wisdom Panel 商業基因檢測的 11,036 隻貓（10,419 隻純種、617 隻非純種），樣本以美國（54.9%）、芬蘭（17.4%）為主，其次是加拿大、英國、挪威、瑞典、俄羅斯、法國（Materials and methods）。多囊腎的 PKD1 變異在全部貓中只有 0.1%（11 隻帶一份）（Table 1）；波斯貓 118 隻都沒有驗到，異國短毛 68 隻中 1 隻（1.5%），另在蘇格蘭折耳、蘇格蘭直耳、西伯利亞、布偶與緬因貓各驗到少數（Table 2）。作者拿這個結果和發現時全世界波斯貓將近 40% 帶基因相比，認為比例已明顯下降，推測是基因檢測加上選種的結果；緬因貓帶基因的個案經超音波確認有多囊腎，作者建議任何品種都要把這個變異列入考慮（Results；Discussion）。作者也提醒，樣本偏向有在做基因檢測的貓舍種貓，有些變異可能比隨機抽樣少見（Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9202916/",
+    "keywords": [
+      "genetic testing",
+      "PKD1",
+      "Persian",
+      "allele frequency",
+      "pedigreed cats"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.1371/journal.pgen.1009804",
+    "pmid": "35709088",
+    "pmcid": "PMC9202916",
+    "cited_by": []
+  },
+  "GUERRA-2021-PKD-BRAZIL": {
+    "title": "Prevalence of autosomal dominant polycystic kidney disease in Persian and Persian-related cats in Brazil",
+    "title_zh": "巴西波斯貓與相關品種的體染色體顯性多囊腎盛行率",
+    "authors": "Guerra JM, Cardoso NC, Daniel AGT, Onuchic LF, Cogliati B",
+    "source": "PubMed（SciELO OA，不在 PMC）",
+    "journal": "Brazilian Journal of Biology 2021;81(2):392–397（doi:10.1590/1519-6984.227131）",
+    "year": 2021,
+    "type": "study",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "用血液或口腔拭子驗 PKD1 第 29 外顯子的變異，616 隻貓中波斯貓 537 隻有 27 隻、喜馬拉雅 17 隻有 1 隻帶基因，全部都是帶一份（Abstract）。波斯貓盛行率 5.03%、相關品種 1.6%，和品種、性別、年齡沒有顯著關聯（Abstract）。作者指出巴西的比例比世界其他地方的報告低，推測可能和遺傳諮詢、選沒有帶病的貓繁殖有關（Abstract）。",
+    "status": "pending_review",
+    "url": "https://doi.org/10.1590/1519-6984.227131",
+    "keywords": [
+      "polycystic kidney disease",
+      "PKD1",
+      "Persian",
+      "Brazil"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.1590/1519-6984.227131",
+    "pmid": "32491055",
+    "cited_by": []
+  },
+  "SCHIRRER-2021-PKD": {
+    "title": "Feline Polycystic Kidney Disease: An Update",
+    "title_zh": "貓多囊腎的最新整理",
+    "authors": "Schirrer L, Marín-García PJ, Llobat L",
+    "source": "PubMed OA",
+    "journal": "Veterinary Sciences（MDPI）2021;8(11):269（doi:10.3390/vetsci8110269）",
+    "year": 2021,
+    "type": "review",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "貓多囊腎的回顧。流行病學段整理各國波斯貓的盛行率：美國最早的研究約 38%，之後澳洲 50%、英國 49.2%、法國 40.45%、義大利 41%、斯洛維尼亞 36%、台灣 15.7%、伊朗 36.38%、日本 46%、巴西 5%（2. Epidemiology of Feline PKD）。同段提到英國貓福利團體 2001 年開始篩檢與登錄計畫，讓貓舍選健康的貓繁殖；並說巴西最近一篇顯示盛行率明顯下降（波斯貓 5%），可能是遺傳諮詢開始見效，但需要更多研究確認（2. Epidemiology of Feline PKD）。其他段落整理 PKD1 第 29 外顯子的變異、可能還有其他基因參與、超音波與基因檢測的診斷方式（3、5 節；Conclusions）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8625840/",
+    "keywords": [
+      "polycystic kidney disease",
+      "review",
+      "PKD1",
+      "prevalence"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.3390/vetsci8110269",
+    "pmid": "34822642",
+    "pmcid": "PMC8625840",
+    "cited_by": []
+  },
+  "SHITAMORI-2023-PKD-JAPAN": {
+    "title": "Large-scale epidemiological study on feline autosomal dominant polycystic kidney disease and identification of novel PKD1 gene variants",
+    "title_zh": "日本貓多囊腎的大規模流行病學研究與新的 PKD1 變異",
+    "authors": "Shitamori F, Nonogaki A, Motegi T, Matsumoto Y, Sakamoto M, Tanizawa Y, Nakamura Y, Yonezawa T, Momoi Y, Maeda S",
+    "source": "PubMed OA",
+    "journal": "Journal of Feline Medicine and Surgery 2023;25(7):1098612X231185393（doi:10.1177/1098612X231185393）",
+    "year": 2023,
+    "type": "study",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "2015 年 4 月到 2018 年 3 月到東京大學動物醫療中心看診的 1,281 隻貓，不分病因與品種都驗 PKD1 常見變異，23 隻（1.8%）帶基因（Abstract；Materials and methods）。異國短毛 6 隻中 2 隻（33.3%）、波斯貓 37 隻中 4 隻（10.8%）、曼赤肯 7.14%、蘇格蘭折耳 6.90%、美國短毛 2.97%；波斯、蘇格蘭折耳、異國短毛帶基因的機會顯著較高，但各品種隻數都少（Results；Table 2）。另有 6 隻超音波確認囊腫腎卻沒有這個常見變異，定序找到 4 個只出現在囊腫腎貓的第 15 外顯子變異（Abstract；Results）。作者認為 2019 年日本另一篇 40% 的研究只收懷疑多囊腎的貓，日本貓整體的比例應該比較接近 1.8%（Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10812055/",
+    "keywords": [
+      "polycystic kidney disease",
+      "PKD1",
+      "Japan",
+      "prevalence"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.1177/1098612X231185393",
+    "pmid": "37489504",
+    "pmcid": "PMC10812055",
+    "cited_by": []
+  },
+  "MOAZEZI-GHAVIHELM-2022-PKD-IRAN": {
+    "title": "Molecular detection of polycystic kidney disease in Persian and Persian-related breeds in Iran",
+    "title_zh": "伊朗波斯貓與相關品種多囊腎的分子檢測",
+    "authors": "Moazezi Ghavihelm A, Jamshidi S, Ashrafi Tamai I, Zangisheh M",
+    "source": "PubMed OA",
+    "journal": "JFMS Open Reports 2022;8(1):20551169211070991（doi:10.1177/20551169211070991）",
+    "year": 2022,
+    "type": "study",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "從德黑蘭大學動物醫院隨機選 47 隻臨床健康的波斯貓與相關品種（2 個月到 7 歲），用口腔拭子做 touchdown PCR，22 隻（46.8%）帶一份 PKD1 變異（Abstract；Materials and methods）。作者拿英國 49%、德國 43%、澳洲 43%、法國 42%、斯洛維尼亞 36%、義大利 41%、日本 40% 比較，認為伊朗的比例高，可能是貓舍繁殖前沒有固定篩檢；也承認樣本數少（Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808032/",
+    "keywords": [
+      "polycystic kidney disease",
+      "PKD1",
+      "Persian",
+      "Iran"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.1177/20551169211070991",
+    "pmid": "35127116",
+    "pmcid": "PMC8808032",
+    "cited_by": []
+  },
+  "JATURANRATSAMEE-2023-PKD-THAILAND": {
+    "title": "PKD1 gene mutation and ultrasonographic characterization in cats with renal cysts",
+    "title_zh": "腎囊腫貓的 PKD1 基因變異與超音波特徵（泰國）",
+    "authors": "Jaturanratsamee K, Jiwaganont P, Sukumolanan P, Petchdee S",
+    "source": "PubMed OA",
+    "journal": "F1000Research 2023;12:760（第 3 版 2024-02-23，doi:10.12688/f1000research.134906.3）",
+    "year": 2023,
+    "type": "study",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "2022 年 9 月到 2023 年 4 月在泰國農業大學動物醫院收 108 隻貓（波斯 18、波斯相關品種 49、家貓短毛 22、孟加拉 19），做血液、生化、腎臟超音波與 PKD1 定序（Methods）。全部貓 19.44% 帶 PKD1 變異；波斯貓 18 隻中 5 隻、波斯相關品種 49 隻中 12 隻、家貓短毛 22 隻中 4 隻帶基因且有囊腫，孟加拉都沒有（Abstract；Table 3）。4 到 36 月齡的貓超音波沒有看到囊腫，作者建議 9 月齡以上再用超音波篩檢（Results；Conclusions）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11301141/",
+    "keywords": [
+      "polycystic kidney disease",
+      "PKD1",
+      "Persian",
+      "Thailand",
+      "ultrasonography"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.12688/f1000research.134906.3",
+    "pmid": "39108347",
+    "pmcid": "PMC11301141",
+    "cited_by": []
+  },
+  "AAFP-BREEDING-2024": {
+    "title": "2024 AAFP responsible breeding in feline medicine position statement",
+    "title_zh": "2024 AAFP 貓科醫療中的負責任繁殖立場聲明",
+    "authors": "American Association of Feline Practitioners (AAFP；現名 Feline Veterinary Medical Association, FelineVMA)",
+    "source": "AAFP",
+    "journal": "Journal of Feline Medicine and Surgery 26(2):1098612X241227826",
+    "year": 2024,
+    "type": "position_statement",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "美國貓科獸醫師協會（AAFP，現名 FelineVMA）2024 年對貓繁殖的立場聲明，全文四段，沒有小標題，2024 年 2 月刊在 JFMS。\n第一段：協會把每一隻貓的整體福祉放在獸醫照護的第一位；談到繁殖，獸醫在倫理上有責任替貓的福利與舒適發聲，不受繁殖者或飼主對品種標準、特定外型的偏好左右；照顧時要一併考量貓的健康、行為與環境需求。\n第二段：為了外型或其他被認為討喜的特徵做選育，讓某些品種較容易生病、福祉較差；福利因此受損的貓，協會不支持繁殖。獸醫應把預防性的基因檢測與健康篩檢納入診斷，聲明舉的例子是用心臟超音波篩檢肥厚型心肌病（HCM）。不少疾病、毛長、毛色等特徵在多個品種已有基因檢測；聲明認為靠基因與其他健康篩檢，許多遺傳病可以預防甚至根除，也有助於個別化的醫療。\n第三段：只看外型、沒有把健康與福利放在優先的繁殖，協會不支持。獸醫仍會照顧每一隻貓；但協會不贊成繁殖先天就有畸形的貓，聲明點名蘇格蘭折耳與曼島貓（Manx），也包括短頭顱程度嚴重或其他身體結構有缺陷的品種。協會鼓勵大眾多認識、學界多研究這些品種的健康問題，以了解牠們的福利受到什麼影響。\n第四段：協會支持瀕臨絕種野生動植物國際貿易公約（CITES），譴責非法輸入野生貓科動物；反對讓非家貓的野生貓科與家貓雜交，基於動物福利與公共安全，不鼓勵飼養早期世代的雜交貓。\n聲明沒有提到骨軟骨發育不全、TRPV4 基因、疼痛、症狀、治療或居家照顧，也沒有針對蘇格蘭折耳的基因檢測或配種方式給建議；catvets.com 頁面另列的延伸閱讀（折耳骨軟骨發育不全的病例報告、曼島貓症候群等）是附加連結，聲明本文沒有引用。",
+    "status": "pending_review",
+    "url": "https://catvets.com/resource/responsible-breeding-in-feline-medicine-position-statement/",
+    "keywords": [
+      "繁殖",
+      "蘇格蘭折耳",
+      "曼島貓",
+      "短頭顱",
+      "基因檢測",
+      "立場聲明"
+    ],
+    "disease_tags": [
+      "genetics",
+      "breed"
+    ],
+    "url_verified": true,
+    "doi": "10.1177/1098612X241227826",
+    "pmid": "38384202",
+    "pmcid": "PMC10911311",
+    "cited_by": []
   }
 }
