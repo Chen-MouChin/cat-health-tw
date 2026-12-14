@@ -148,15 +148,15 @@ document.addEventListener("DOMContentLoaded", function () {
 (function () {
   var me = document.currentScript, src = me && me.src;
   var SKIP = /vets|night-er|neuter-subsidy|recalls/;    // 醫院、夜間急診、結紮補助、召回頁不出現（和 pixelcat.js 的 data-skip 一致）
-  var can = !!src && window.top === window             // 被放進框框（iframe）時不出現；本機展示頁 sandbox/pixel-cat 自己載入
-    && !SKIP.test(location.pathname) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var can = !!src && !SKIP.test(location.pathname) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var framed = window.top !== window;                  // 被放進框框（iframe）時不自動載入（本機展示頁 sandbox/pixel-cat 自己載入），按鈕照樣能開關
   function isOn() { try { return localStorage.getItem("cat_pxc") !== "0"; } catch (e) { return true; } }
   var loaded = false;
   function load(first) {
     if (loaded) return;
     loaded = true;
     var s = document.createElement("script");
-    s.src = src.replace(/theme\.js(\?.*)?$/, "pixelcat.js?v=2026121402");
+    s.src = src.replace(/theme\.js(\?.*)?$/, "pixelcat.js?v=2026121403");
     s.dataset.first = first;
     s.dataset.gap = "40,120";
     s.dataset.skip = "vets,night-er,neuter-subsidy,recalls";
@@ -165,7 +165,12 @@ document.addEventListener("DOMContentLoaded", function () {
   document.addEventListener("DOMContentLoaded", function () {
     var btns = document.querySelectorAll(".pxc-toggle");
     function sync(on) {
-      btns.forEach(function (b) { b.setAttribute("aria-pressed", on ? "true" : "false"); b.title = on ? "小黑貓：開（點一下關掉）" : "小黑貓：關（點一下打開）"; });
+      btns.forEach(function (b) {
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.title = on ? "網頁上偶爾會出現一隻小黑貓，點一下關掉" : "點一下讓小黑貓回來";
+        var l = b.querySelector(".pxc-lbl");
+        if (l) l.textContent = on ? "小黑貓：開" : "小黑貓：關";
+      });
     }
     btns.forEach(function (b) {
       if (!can) { b.hidden = true; return; }
@@ -180,5 +185,5 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     if (can) sync(isOn());
   });
-  if (can) window.addEventListener("load", function () { if (isOn()) load("20"); });
+  if (can && !framed) window.addEventListener("load", function () { if (isOn()) load("20"); });
 })();

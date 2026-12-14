@@ -312,6 +312,7 @@
   // 打斷：點貓、版面變了時 gen 加一，進行中的動作在下一個等待點丟出 ABORT 停下，改走新的流程
   let gen = 0, anim = null, jumping = false, curPose = "", pokes = 0, pokeT = 0;
   let stopped = false, timer = 0;                      // 讀者在頁首關掉小黑貓（window.PixelCat.off）
+  try { stopped = localStorage.getItem("cat_pxc") === "0"; } catch (e) {}   // 之前關掉的，載入了也不出來（本機展示頁直接載入時用得到）
   const ABORT = { abort: true };
   let mouse = null;
   if (CAN_CHASE) addEventListener("pointermove", (e) => { mouse = { x: e.pageX, y: e.pageY, t: performance.now() }; }, { passive: true });
