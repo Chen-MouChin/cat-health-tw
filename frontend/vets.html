@@ -681,8 +681,7 @@ function updateDiseaseHint() {
     const nSp = DATA.filter(v => (v.sp || []).includes(sp)).length;
     html = `<strong>你可能想找：</strong>`
          + `<button type="button" class="city-chip${qNameOnly ? ' active' : ''}" aria-pressed="${qNameOnly}" onclick="pickAmbig('name')">院名有「${escapeHtml(q)}」的醫院<span class="cnt">${nName}</span></button>`
-         + `<button type="button" class="city-chip" onclick="pickAmbig('sp')">有${sp}門診的醫院<span class="cnt">${nSp}</span></button>`
-         + `<br>${qNameOnly ? `只列院名有「${escapeHtml(q)}」的醫院，再點一次兩種一起列。` : `目前兩種一起列出。`}`;
+         + `<button type="button" class="city-chip" onclick="pickAmbig('sp')">有${sp}門診的醫院<span class="cnt">${nSp}</span></button>`;
   } else if (sp) {
     const n = DATA.filter(v => (v.sp || []).includes(sp)).length;
     const art = DISEASE_ART[sp];
