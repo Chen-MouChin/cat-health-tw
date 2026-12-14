@@ -543,6 +543,8 @@ function render() {
   const container = document.getElementById('list');
   const hint = document.getElementById('hint');
   const moreBtn = document.getElementById('loadMore');
+  // 261214：找夜間急診時不放廣告，名單下面的廣告位收起來
+  document.querySelectorAll('main .ad-slot').forEach(a => { a.hidden = filters.only24h; });
   updateNearNote();
 
   if (!list.length) {
