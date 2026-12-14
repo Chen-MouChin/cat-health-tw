@@ -99,6 +99,10 @@ html[data-fs="2"] main .ad-slot { zoom: .8; }
 .fs-ctl button:hover { background: var(--primary-pale); color: var(--primary-deep); }
 .fs-ctl button:disabled { opacity: .4; cursor: default; background: var(--bg-card); color: var(--text); }
 .fs-lbl { font-size: 14px; color: var(--text-2); }
+/* 小黑貓彩蛋開關（261214）：開著是貓頭，關掉變淡；不能出現的頁面由 theme.js 藏起來 */
+.fs-ctl .pxc-toggle { display: inline-flex; align-items: center; justify-content: center; margin-left: 4px; }
+.pxc-ico { width: 21px; height: 21px; image-rendering: pixelated; }
+.pxc-toggle[aria-pressed="false"] .pxc-ico { opacity: .3; filter: grayscale(1); }
 @media (max-width: 1023px) { .fs-ctl { padding: 10px 14px 0; margin-top: 6px; border-top: 1px solid var(--border-strong); } .fs-lbl { margin-right: auto; font-size: 16px; } }
 @media (min-width: 1024px) { .fs-ctl { margin-left: 6px; } .fs-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 

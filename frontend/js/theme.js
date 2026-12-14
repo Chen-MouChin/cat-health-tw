@@ -51,7 +51,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   // 字級按鈕：A− A＋ 在 0 到 2 之間調，到頭就停用那顆
-  var fsBtns = document.querySelectorAll(".fs-ctl button");
+  var fsBtns = document.querySelectorAll(".fs-ctl button[data-fs]");
   function fsGet() { var v = Number(root.getAttribute("data-fs") || 0); return v === 1 || v === 2 ? v : 0; }
   function fsSync() { var v = fsGet(); fsBtns.forEach(function (b) { b.disabled = Number(b.dataset.fs) < 0 ? v === 0 : v === 2; }); }
   fsBtns.forEach(function (b) {
@@ -142,3 +142,43 @@ document.addEventListener("DOMContentLoaded", function () {
     window.addEventListener(type, function () { if (running) { target = current = window.scrollY; } }, { passive: true });
   });
 });
+
+// 像素小黑貓（261214 上線）：頁面載入完才載入，不拖慢開頁；程式在 js/pixelcat.js，畫格與設計稿見 scripts/pixelcat_frames.py
+// 頁首的貓頭按鈕讓讀者自己開關（預設開，記在瀏覽器 cat_pxc）；關掉時貓從原地跳走，之後不再出現
+(function () {
+  var me = document.currentScript, src = me && me.src;
+  var SKIP = /vets|night-er|neuter-subsidy|recalls/;    // 醫院、夜間急診、結紮補助、召回頁不出現（和 pixelcat.js 的 data-skip 一致）
+  var can = !!src && window.top === window             // 被放進框框（iframe）時不出現；本機展示頁 sandbox/pixel-cat 自己載入
+    && !SKIP.test(location.pathname) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function isOn() { try { return localStorage.getItem("cat_pxc") !== "0"; } catch (e) { return true; } }
+  var loaded = false;
+  function load(first) {
+    if (loaded) return;
+    loaded = true;
+    var s = document.createElement("script");
+    s.src = src.replace(/theme\.js(\?.*)?$/, "pixelcat.js?v=2026121402");
+    s.dataset.first = first;
+    s.dataset.gap = "40,120";
+    s.dataset.skip = "vets,night-er,neuter-subsidy,recalls";
+    document.body.appendChild(s);
+  }
+  document.addEventListener("DOMContentLoaded", function () {
+    var btns = document.querySelectorAll(".pxc-toggle");
+    function sync(on) {
+      btns.forEach(function (b) { b.setAttribute("aria-pressed", on ? "true" : "false"); b.title = on ? "小黑貓：開（點一下關掉）" : "小黑貓：關（點一下打開）"; });
+    }
+    btns.forEach(function (b) {
+      if (!can) { b.hidden = true; return; }
+      b.addEventListener("click", function (e) {
+        e.stopPropagation();                             // 手機選單裡按，不要把選單收起來
+        var on = b.getAttribute("aria-pressed") !== "true";
+        try { localStorage.setItem("cat_pxc", on ? "1" : "0"); } catch (err) {}
+        sync(on);
+        if (on) { if (window.PixelCat) window.PixelCat.on(); else load("2"); }   // 打開後 2 秒就出來，讓人知道有作用
+        else if (window.PixelCat) window.PixelCat.off();
+      });
+    });
+    if (can) sync(isOn());
+  });
+  if (can) window.addEventListener("load", function () { if (isOn()) load("20"); });
+})();
