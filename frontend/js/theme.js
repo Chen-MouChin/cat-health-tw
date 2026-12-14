@@ -6,6 +6,8 @@
 (function () {
   document.documentElement.setAttribute("data-theme", "light");
   try { localStorage.removeItem("neko_theme"); } catch (e) {}
+  // 字級（261214）：0 標準、1 大、2 特大，記在瀏覽器
+  try { var fs = localStorage.getItem("cat_fs"); if (fs === "1" || fs === "2") document.documentElement.setAttribute("data-fs", fs); } catch (e) {}
 })();
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -45,8 +47,23 @@ document.addEventListener("DOMContentLoaded", function () {
   var head = document.querySelector(".site-head");
   var nav = document.getElementById("mainNav");
   var toggle = document.querySelector(".nav-toggle");
-  var small = window.matchMedia("(max-width: 879px)");
+  var small = window.matchMedia("(max-width: 1023px)");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  // 字級按鈕：A− A＋ 在 0 到 2 之間調，到頭就停用那顆
+  var fsBtns = document.querySelectorAll(".fs-ctl button");
+  function fsGet() { var v = Number(root.getAttribute("data-fs") || 0); return v === 1 || v === 2 ? v : 0; }
+  function fsSync() { var v = fsGet(); fsBtns.forEach(function (b) { b.disabled = Number(b.dataset.fs) < 0 ? v === 0 : v === 2; }); }
+  fsBtns.forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var v = Math.max(0, Math.min(2, fsGet() + Number(b.dataset.fs)));
+      if (v) root.setAttribute("data-fs", String(v)); else root.removeAttribute("data-fs");
+      try { if (v) localStorage.setItem("cat_fs", String(v)); else localStorage.removeItem("cat_fs"); } catch (err) {}
+      fsSync();
+    });
+  });
+  fsSync();
 
   // 手機選單：點按鈕開關；點連結、點外面、按 Esc、轉成桌機寬度都會收起來
   function setMenu(open) {

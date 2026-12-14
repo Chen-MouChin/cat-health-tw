@@ -41,8 +41,8 @@ html.head-scrolled .site-head::before { filter: drop-shadow(0 6px 12px rgba(47, 
 .nav-toggle[aria-expanded="true"] { background: var(--primary-pale); border-color: var(--primary); color: var(--primary-deep); }
 .main-nav a { color: var(--text); text-decoration: none; white-space: nowrap; }
 
-/* 手機、平板直放：分頁收進「選單」 */
-@media (max-width: 879px) {
+/* 手機、平板：分頁收進「選單」（261214 負責人：頁首加了文獻庫，1024 以下就收，不擠成兩行） */
+@media (max-width: 1023px) {
   .main-nav { display: none; }
   .main-nav.open {
     display: flex; flex-direction: column; gap: 2px;
@@ -66,7 +66,7 @@ html.head-scrolled .site-head::before { filter: drop-shadow(0 6px 12px rgba(47, 
   .nav-toggle .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 /* 261202 負責人：手機版夜間急診只留圖示（字給螢幕閱讀器） */
-@media (max-width: 879px) {
+@media (max-width: 1023px) {
   .er-pill { justify-content: center; width: 44px; padding: 0; }
   .er-pill .i { width: 24px; height: 24px; }
   .er-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -76,7 +76,7 @@ html.head-scrolled .site-head::before { filter: drop-shadow(0 6px 12px rgba(47, 
 }
 
 /* 桌機：分頁排在右邊，目前所在頁有淺綠底和一小段底線 */
-@media (min-width: 880px) {
+@media (min-width: 1024px) {
   .site-head { min-height: 76px; padding: 12px 0; gap: 16px; }
   .brand svg { height: 38px; }
   .main-nav { display: flex; gap: 4px; margin-left: auto; }
@@ -88,6 +88,19 @@ html.head-scrolled .site-head::before { filter: drop-shadow(0 6px 12px rgba(47, 
   .nav-toggle { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .site-head, .site-head::before, .main-nav a { transition: none; } }
+
+/* 字級（261214 負責人）：放大 main 整塊，頁首頁尾不動；廣告位維持原尺寸。設定記在瀏覽器（theme.js） */
+html[data-fs="1"] main { zoom: 1.125; }
+html[data-fs="2"] main { zoom: 1.25; }
+html[data-fs="1"] main .ad-slot { zoom: .8889; }
+html[data-fs="2"] main .ad-slot { zoom: .8; }
+.fs-ctl { display: flex; align-items: center; gap: 4px; }
+.fs-ctl button { min-width: 44px; min-height: 44px; padding: 0 8px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--bg-card); color: var(--text); font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.fs-ctl button:hover { background: var(--primary-pale); color: var(--primary-deep); }
+.fs-ctl button:disabled { opacity: .4; cursor: default; background: var(--bg-card); color: var(--text); }
+.fs-lbl { font-size: 14px; color: var(--text-2); }
+@media (max-width: 1023px) { .fs-ctl { padding: 10px 14px 0; margin-top: 6px; border-top: 1px solid var(--border-strong); } .fs-lbl { margin-right: auto; font-size: 16px; } }
+@media (min-width: 1024px) { .fs-ctl { margin-left: 6px; } .fs-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 
 /* ── 頁尾 ── */
 .foot { position: relative; isolation: isolate; margin-top: 56px; padding: 36px 0 24px; font-size: 15px; line-height: 1.7; color: var(--text-2); }
