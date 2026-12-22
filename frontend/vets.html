@@ -381,7 +381,7 @@ function noPermissionMsg() {
   if (/iPhone|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
     // iPhone 的 Chrome 自己也有一個「設定」，要講明是主畫面那個（261222 負責人實測找不到）
     const app = /CriOS/.test(ua) ? 'Chrome' : /EdgiOS/.test(ua) ? 'Edge' : /FxiOS/.test(ua) ? 'Firefox' : 'Safari 網站';
-    return '瀏覽器沒有定位權限。回到 iPhone 主畫面，打開灰色齒輪的「設定」→「隱私權與安全性」→「定位服務」→「' + app + '」，選「使用 App 期間」，再回來按一次。';
+    return '定位沒有被允許。先重新整理這一頁，再按一次，跳出詢問時點「允許」。沒有跳出詢問的話，到 iPhone 主畫面灰色齒輪的「設定」→「隱私權與安全性」→「定位服務」→「' + app + '」，選「使用 App 期間」。';
   }
   if (/Android/.test(ua)) {
     return '瀏覽器沒有定位權限。點網址列左邊的圖示 → 權限 → 打開「位置」，再按一次。還是不行，到手機的「設定 → 應用程式 → 你用的瀏覽器 → 權限」打開位置。';
