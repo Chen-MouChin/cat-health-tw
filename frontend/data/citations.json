@@ -563,6 +563,7 @@
     "pmcid": "PMC10812026",
     "cited_by": [
       "cat-cancer-tumors-guide",
+      "cat-ckd-complete-guide",
       "cat-end-of-life-care-taiwan",
       "cat-life-stages-care-taiwan"
     ]
@@ -2347,7 +2348,7 @@
     "type": "guideline",
     "language": "en",
     "open_access": true,
-    "abstract_zh": "IRIS 依分期列出貓慢性腎病的治療建議。第 2 期可以考慮開始吃腎臟處方飲食，趁食慾還好時比較容易轉換；第 3、4 期建議吃腎臟處方飲食。血磷目標：第 2 期 2.7 到 4.5 mg/dL，第 3 期低於 5.0，第 4 期低於 6.0；FGF23 偏高時即使血磷在目標內也建議限磷。收縮壓持續高於 160 mmHg，或已有器官損傷時治療，用鈣離子通道阻斷劑 amlodipine 或血管收縮素受體阻斷劑 telmisartan，目標降到 160 以下、避免低於 120。尿蛋白肌酸酐比高於 0.4 時，使用 RAAS 抑制劑（ACE 抑制劑或血管收縮素受體阻斷劑）並搭配腎臟處方飲食；脫水的貓不可使用。貧血可用 darbepoetin、HIF-PH 抑制劑或輸血；低血鉀時補充鉀。第 3、4 期部分貓需要定期輸液維持水分。\n\n■ 全文核對補充（2026-10-18）\n到第四期，改善生活品質的治療比延緩惡化更重要（導言、Stage 4）。任何一期貓脫水時，用等張多離子輸液（如乳酸林格氏液）從靜脈或皮下補回（各期 Management of dehydration）。嘔吐、噁心、食慾差可用 maropitant、ondansetron、mirtazapine 或 capromorelin；研究中 maropitant 減少嘔吐但沒有改善食慾或體重，mirtazapine 兩者都有改善（Stage 3、4 第 4 點）。磷結合劑每餐拌入食物；第 3、4 期的血磷目標（5.0、6.0 mg/dL 以下）原文稱為較實際的治療後目標（Reduction of phosphate intake）。肌肉流失明顯時改用 SDMA 分期與決定治療，因為它不受肌肉流失影響（Stage 2 第 4 點）。收縮壓持續高於 160 mmHg 或已有靶器官損傷時要治療（Systemic hypertension）。第 1 期沒有列處方飲食。\n\n■ 全文核對補充（2026-10-19）\n第 1、2 期腎臟以外的症狀少，治療重點是延緩惡化；從第 3 期起腎臟以外的症狀更常見也更嚴重，改善生活品質的治療越來越重要（導言）。第 2 期就列了用止吐、促進食慾、抗噁心藥物（maropitant、ondansetron、mirtazapine、capromorelin）處理嘔吐、食慾差、噁心與體重或肌肉流失（Stage 2 第 2 點）；第 3 期改善生活品質的治療包括處理脫水、噁心嘔吐、貧血與酸中毒（Stage 3 導言）。\n\n■ 全文核對補充（2026-10-19）\n導言註明：分期是在確診 CKD 之後才做，只有血中肌酸酐或 SDMA 偏高不足以診斷 CKD（Note that staging of disease is undertaken following diagnosis of CKD）。",
+    "abstract_zh": "IRIS 依分期列出貓慢性腎病的治療建議。第 2 期可以考慮開始吃腎臟處方飲食，趁食慾還好時比較容易轉換；第 3、4 期建議吃腎臟處方飲食。血磷目標：第 2 期 2.7 到 4.5 mg/dL，第 3 期低於 5.0，第 4 期低於 6.0；FGF23 偏高時即使血磷在目標內也建議限磷。收縮壓持續高於 160 mmHg，或已有器官損傷時治療，用鈣離子通道阻斷劑 amlodipine 或血管收縮素受體阻斷劑 telmisartan，目標降到 160 以下、避免低於 120。尿蛋白肌酸酐比高於 0.4 時，使用 RAAS 抑制劑（ACE 抑制劑或血管收縮素受體阻斷劑）並搭配腎臟處方飲食；脫水的貓不可使用。貧血可用 darbepoetin、HIF-PH 抑制劑或輸血；低血鉀時補充鉀。第 3、4 期部分貓需要定期輸液維持水分。\n\n■ 全文核對補充（2026-10-18）\n到第四期，改善生活品質的治療比延緩惡化更重要（導言、Stage 4）。任何一期貓脫水時，用等張多離子輸液（如乳酸林格氏液）從靜脈或皮下補回（各期 Management of dehydration）。嘔吐、噁心、食慾差可用 maropitant、ondansetron、mirtazapine 或 capromorelin；研究中 maropitant 減少嘔吐但沒有改善食慾或體重，mirtazapine 兩者都有改善（Stage 3、4 第 4 點）。磷結合劑每餐拌入食物；第 3、4 期的血磷目標（5.0、6.0 mg/dL 以下）原文稱為較實際的治療後目標（Reduction of phosphate intake）。肌肉流失明顯時改用 SDMA 分期與決定治療，因為它不受肌肉流失影響（Stage 2 第 4 點）。收縮壓持續高於 160 mmHg 或已有靶器官損傷時要治療（Systemic hypertension）。第 1 期沒有列處方飲食。\n\n■ 全文核對補充（2026-10-19）\n第 1、2 期腎臟以外的症狀少，治療重點是延緩惡化；從第 3 期起腎臟以外的症狀更常見也更嚴重，改善生活品質的治療越來越重要（導言）。第 2 期就列了用止吐、促進食慾、抗噁心藥物（maropitant、ondansetron、mirtazapine、capromorelin）處理嘔吐、食慾差、噁心與體重或肌肉流失（Stage 2 第 2 點）；第 3 期改善生活品質的治療包括處理脫水、噁心嘔吐、貧血與酸中毒（Stage 3 導言）。\n\n■ 全文核對補充（2026-10-19）\n導言註明：分期是在確診 CKD 之後才做，只有血中肌酸酐或 SDMA 偏高不足以診斷 CKD（Note that staging of disease is undertaken following diagnosis of CKD）。\n\n■ 全文核對補充（2026-12-22）\n高血壓的貓通常要終身治療，可能需要調整，穩定後至少每 3 個月追蹤；收縮壓低於 120 mmHg，或出現虛弱、心跳過快，表示低血壓，要避免。降低血壓可能讓肌酸酐（少於 0.5 mg/dL）或 SDMA（少於 2.0 µg/dL）小幅而持續上升；明顯上升暗示藥物不良反應，持續往上代表腎臟損傷或疾病在進展（Monitoring response to antihypertensive treatment）。",
     "status": "approved",
     "url": "https://www.iris-kidney.com/iris-guidelines-1",
     "pdf_url": "https://www.iris-kidney.com/s/IRIS_CAT_Treatment_Recommendations_-2026.pdf",
@@ -5402,6 +5403,7 @@
     "doi": "10.1177/1098612X221106353",
     "pmid": "35775307",
     "cited_by": [
+      "cat-ckd-complete-guide",
       "cat-hepatic-lipidosis"
     ]
   },
