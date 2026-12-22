@@ -375,10 +375,24 @@ function onLocated(pos) {
   }
 }
 
+// 沒有定位權限時，只寫讀者自己這種裝置的步驟（261222：原本三種擠在一起，電腦也沒寫）
+function noPermissionMsg() {
+  const ua = navigator.userAgent;
+  if (/iPhone|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+    // iPhone 的 Chrome 自己也有一個「設定」，要講明是主畫面那個（261222 負責人實測找不到）
+    const app = /CriOS/.test(ua) ? 'Chrome' : /EdgiOS/.test(ua) ? 'Edge' : /FxiOS/.test(ua) ? 'Firefox' : 'Safari 網站';
+    return '瀏覽器沒有定位權限。回到 iPhone 主畫面，打開灰色齒輪的「設定」→「隱私權與安全性」→「定位服務」→「' + app + '」，選「使用 App 期間」，再回來按一次。';
+  }
+  if (/Android/.test(ua)) {
+    return '瀏覽器沒有定位權限。點網址列左邊的圖示 → 權限 → 打開「位置」，再按一次。還是不行，到手機的「設定 → 應用程式 → 你用的瀏覽器 → 權限」打開位置。';
+  }
+  return '瀏覽器沒有定位權限。點網址列左邊的圖示，把「位置」改成允許，重新整理後再按一次。';
+}
+
 function onLocateError(err) {
   setLocButton();
   const MSG = {
-    1: '沒有定位權限。iPhone：設定 → 隱私權與安全性 → 定位服務 → Safari 網站，改成「使用 App 期間」；Android：點網址列左邊的圖示 → 權限 → 位置。',
+    1: noPermissionMsg(),
     2: '暫時抓不到位置（室內或訊號弱），稍後再試一次。',
     3: '定位逾時，稍後再試一次。',
   };
