@@ -19,14 +19,15 @@
 <script src="js/theme.js?v=2026121403"></script>
 <!-- ads-head --><style>.ad-slot{text-align:center}.cat-ad{display:inline-block;width:320px;height:100px}@media(min-width:768px){.cat-ad{width:468px;height:60px}}@media(min-width:1024px){.cat-ad-wide{width:728px;height:90px}}.cat-ad.cat-ad-rect{width:300px;height:250px}.ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none}.ad-preview{vertical-align:top;display:inline-flex;align-items:center;justify-content:center;color:#888;font-size:14px;border-radius:8px;background:repeating-linear-gradient(45deg,#f3f3f3,#f3f3f3 10px,#e9e9e9 10px,#e9e9e9 20px)}</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1355123799257252" crossorigin="anonymous"></script><!-- /ads-head -->
 <style>
-/* 各縣市貓絕育補助：資料在 data/subsidy/neuter_2026.json，外殼在 site.css */
+/* 各縣市貓絕育補助：資料在 data/subsidy/neuter.json，外殼在 site.css */
 .sub-col { max-width: 760px; margin: 0 auto; }
 .sub-col h1 { margin: 26px 0 8px; font-size: 28px; line-height: 1.3; }
 .sub-col .lede { margin: 0 0 16px; color: var(--text-2); line-height: 1.7; }
 .sum { width: 100%; border-collapse: collapse; font-size: 15px; }
 .sum th, .sum td { padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; line-height: 1.5; }
 .sum th { font-size: 14px; color: var(--text-muted); }
-.sum td:nth-child(-n+3) { white-space: nowrap; }
+.sum td:first-child { white-space: nowrap; }
+.sum th:nth-child(4), .sum td:nth-child(4) { min-width: 8.5em; }   /* 手機上期限欄要看得到（261222：原本被擠出畫面） */
 .sum td:last-child { font-size: 14px; color: var(--text-2); }
 .city { margin: 34px 0 0; scroll-margin-top: 80px; }
 .city h2 { margin: 0 0 6px; font-size: 22px; }
@@ -63,31 +64,32 @@
 <main id="main" class="sub-col" data-pagefind-body>
   <h1>各縣市貓結紮補助</h1>
   <p class="lede">依 22 個縣市政府的公告整理（20 個找得到），查詢日期 2026-10-19。多數補助經費用完就提前截止，金額與期限以各縣市當年公告為準；申請條件常要求先完成寵物登記與晶片，建議手術前先確認。</p>
+  <p class="status" data-closes="2026-12-31" hidden>這頁多數是 2026 年度的資料，新年度的補助等各縣市公告後更新，申請前先看縣市政府的最新公告。</p>
   <div style="overflow-x:auto">
   <table class="sum">
     <thead><tr><th>縣市</th><th>公貓</th><th>母貓</th><th>期限</th></tr></thead>
     <tbody>
-        <tr><td><a href="#taipei">台北市</a></td><td>1,000 元</td><td>2,000 元</td><td>12/20（預估 11 月底額滿）</td></tr>
-    <tr><td><a href="#new-taipei">新北市</a></td><td>600 元</td><td>1,200 元</td><td>11/1</td></tr>
+        <tr><td><a href="#taipei">台北市</a></td><td>1,000 元</td><td>2,000 元</td><td data-closes="2026-12-20" data-closed="已截止（2026/12/20）">已截止（2026/12/20）</td></tr>
+    <tr><td><a href="#new-taipei">新北市</a></td><td>600 元</td><td>1,200 元</td><td data-closes="2026-11-01" data-closed="已截止（2026/11/1）">已截止（2026/11/1）</td></tr>
     <tr><td><a href="#keelung">基隆市</a></td><td>800 元</td><td>1,500 元</td><td>已截止</td></tr>
-    <tr><td><a href="#taoyuan">桃園市</a></td><td>800 元</td><td>1,500 元</td><td>12/10</td></tr>
+    <tr><td><a href="#taoyuan">桃園市</a></td><td>800 元</td><td>1,500 元</td><td data-closes="2026-12-10" data-closed="已截止（2026/12/10）">已截止（2026/12/10）</td></tr>
     <tr><td><a href="#hsinchu-city">新竹市</a></td><td>1,000 元</td><td>1,500 元</td><td>各醫院額滿為止</td></tr>
-    <tr><td><a href="#hsinchu-county">新竹縣</a></td><td>800 元</td><td>1,500 元</td><td>12/5</td></tr>
-    <tr><td><a href="#miaoli">苗栗縣</a></td><td>800 元</td><td>1,500 元</td><td>10/31</td></tr>
+    <tr><td><a href="#hsinchu-county">新竹縣</a></td><td>800 元</td><td>1,500 元</td><td data-closes="2026-12-05" data-closed="已截止（2026/12/5）">已截止（2026/12/5）</td></tr>
+    <tr><td><a href="#miaoli">苗栗縣</a></td><td>800 元</td><td>1,500 元</td><td data-closes="2026-10-31" data-closed="已截止（2026/10/31）">已截止（2026/10/31）</td></tr>
     <tr><td><a href="#taichung">台中市</a></td><td>800 元</td><td>1,400 元</td><td>已在 10/15 截止</td></tr>
-    <tr><td><a href="#changhua">彰化縣</a></td><td>800 元</td><td>1,500 元</td><td>12/15</td></tr>
+    <tr><td><a href="#changhua">彰化縣</a></td><td>800 元</td><td>1,500 元</td><td data-closes="2026-12-15" data-closed="已截止（2026/12/15）">已截止（2026/12/15）</td></tr>
     <tr><td><a href="#nantou">南投縣</a></td><td>1,000 元</td><td>1,700 元</td><td>已在 5/31 結束</td></tr>
-    <tr><td><a href="#yunlin">雲林縣</a></td><td>800 元</td><td>1,500 元</td><td>11/30</td></tr>
-    <tr><td><a href="#chiayi-city">嘉義市</a></td><td>800 元</td><td>1,500 元</td><td>手術 10/31、送件 11/10</td></tr>
+    <tr><td><a href="#yunlin">雲林縣</a></td><td>800 元</td><td>1,500 元</td><td data-closes="2026-11-30" data-closed="已截止（2026/11/30）">已截止（2026/11/30）</td></tr>
+    <tr><td><a href="#chiayi-city">嘉義市</a></td><td>800 元</td><td>1,500 元</td><td data-closes="2026-11-10" data-closed="已截止（2026/11/10）">已截止（2026/11/10）</td></tr>
     <tr><td><a href="#chiayi-county">嘉義縣</a></td><td>—</td><td>—</td><td>沒有找到公告</td></tr>
     <tr><td><a href="#tainan">台南市</a></td><td>免費</td><td>免費</td><td>沒寫截止日，13/24 家已額滿</td></tr>
-    <tr><td><a href="#kaohsiung">高雄市</a></td><td>800 元</td><td>1,500 元</td><td>12/10</td></tr>
-    <tr><td><a href="#pingtung">屏東縣</a></td><td>500 元</td><td>2,000 元</td><td>12/1</td></tr>
+    <tr><td><a href="#kaohsiung">高雄市</a></td><td>800 元</td><td>1,500 元</td><td data-closes="2026-12-10" data-closed="已截止（2026/12/10）">已截止（2026/12/10）</td></tr>
+    <tr><td><a href="#pingtung">屏東縣</a></td><td>500 元</td><td>2,000 元</td><td data-closes="2026-12-01" data-closed="已截止（2026/12/1）">已截止（2026/12/1）</td></tr>
     <tr><td><a href="#yilan">宜蘭縣</a></td><td>免費（部分醫院有自費項目）</td><td>免費（部分醫院有自費項目）</td><td>2024 年活動，期限未公告</td></tr>
-    <tr><td><a href="#hualien">花蓮縣</a></td><td>500 元</td><td>1,000 元</td><td>12/10</td></tr>
-    <tr><td><a href="#taitung">台東縣</a></td><td>600 元</td><td>1,200 元</td><td>11/30</td></tr>
+    <tr><td><a href="#hualien">花蓮縣</a></td><td>500 元</td><td>1,000 元</td><td data-closes="2026-12-10" data-closed="已截止（2026/12/10）">已截止（2026/12/10）</td></tr>
+    <tr><td><a href="#taitung">台東縣</a></td><td>600 元</td><td>1,200 元</td><td data-closes="2026-11-30" data-closed="已截止（2026/11/30）">已截止（2026/11/30）</td></tr>
     <tr><td><a href="#penghu">澎湖縣</a></td><td>500 元</td><td>1,000 元</td><td>合約到 12/31，申請方式要電話問</td></tr>
-    <tr><td><a href="#kinmen">金門縣</a></td><td>1,000 元</td><td>1,800 元</td><td>11/30</td></tr>
+    <tr><td><a href="#kinmen">金門縣</a></td><td>1,000 元</td><td>1,800 元</td><td data-closes="2026-11-30" data-closed="已截止（2026/11/30）">已截止（2026/11/30）</td></tr>
     <tr><td><a href="#lienchiang">連江縣</a></td><td>—</td><td>—</td><td>沒有找到公告</td></tr>
     </tbody>
   </table>
@@ -95,6 +97,7 @@
   <p class="agency">多數縣市另寫「或經費用罄為止」，點縣市名看完整條件與出處。</p>
   <section class="city" id="taipei">
   <h2>台北市（2026 年）</h2>
+  <p class="status" data-closes="2026-12-20">2026 年度的補助到 12 月 20 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：臺北市動物保護處</p>
   <h3>補助金額</h3>
   <ul><li>家犬貓（一般飼主）：公貓 1,000 元、母貓 2,000 元</li><li>民間認養照護臺北市動物之家犬貓（依補助民間認養照護收容犬貓要點，限核准之團體或個人）：公貓 800 元、母貓 1,500 元</li></ul>
@@ -110,6 +113,7 @@
   </section>
   <section class="city" id="new-taipei">
   <h2>新北市（2026 年）</h2>
+  <p class="status" data-closes="2026-11-01">2026 年度的補助到 11 月 1 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：新北市政府動物保護防疫處</p>
   <h3>補助金額</h3>
   <ul><li>家犬貓：公貓 600 元、母貓 1,200 元</li><li>新北市公立動物之家認養的犬貓（不限設籍）：公貓 1,000 元、母貓 2,000 元</li><li>愛心民眾幫新北市轄內流浪犬貓絕育（含剪耳）：公貓 1,000 元、母貓 2,000 元</li></ul>
@@ -141,6 +145,7 @@
   </section>
   <section class="city" id="taoyuan">
   <h2>桃園市（2026 年）</h2>
+  <p class="status" data-closes="2026-12-10">2026 年度的補助到 12 月 10 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：桃園市政府動物保護處</p>
   <h3>申請條件</h3>
   <ul><li>設籍桃園市（外縣市民眾在桃園市動物保護教育園區認養的也可以）</li><li>要在委託動物醫院一次做完寵物登記、狂犬病預防注射、絕育（三合一）</li><li>申請人要和寵物登記飼主同一人，帶國民身分證</li><li>同一隻不可重複申請其他單位的絕育補助</li></ul>
@@ -168,6 +173,7 @@
   <!-- ad:tools --><aside class="ad-slot" aria-label="廣告" style="margin:24px 0;padding:10px 0;border-top:1px solid var(--border, #ddd);border-bottom:1px solid var(--border, #ddd);"><ins class="adsbygoogle cat-ad cat-ad-wide" data-ad-client="ca-pub-1355123799257252" data-ad-slot="1840569270"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside><!-- /ad -->
   <section class="city" id="hsinchu-county">
   <h2>新竹縣（2026 年）</h2>
+  <p class="status" data-closes="2026-12-05">2026 年度的補助到 12 月 5 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：新竹縣動物保護防疫所（公告機關：新竹縣政府）</p>
   <h3>補助金額</h3>
   <ul><li>家犬貓（配合動物醫院）：公貓 800 元、母貓 1,500 元</li><li>重點區域犬貓絕育計畫（補助給執行的獸醫師、醫院、團體；混種犬貓，飼主不用付手術費）：公貓 800 元、母貓 1,500 元</li></ul>
@@ -183,6 +189,7 @@
   </section>
   <section class="city" id="miaoli">
   <h2>苗栗縣（2026 年）</h2>
+  <p class="status" data-closes="2026-10-31">2026 年度的補助到 10 月 31 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：苗栗縣動物保護防疫所</p>
   <h3>申請條件</h3>
   <ul><li>設籍或居留證地址在苗栗縣</li><li>申請人是晶片登記人，資料要和寵物登記管理資訊網相符</li><li>已植入晶片並登記</li><li>一年內打過狂犬病疫苗（室內貓也要打）</li><li>在動保所簽約的動物醫院做絕育，並拍手術彩色照片；要先設籍本縣再做手術</li><li>收款帳戶要是晶片登記人本人</li><li>同一隻不得重複申請其他單位的絕育補助</li></ul>
@@ -212,6 +219,7 @@
   </section>
   <section class="city" id="changhua">
   <h2>彰化縣（2026 年）</h2>
+  <p class="status" data-closes="2026-12-15">2026 年度的補助到 12 月 15 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：彰化縣動物防疫所</p>
   <h3>申請條件</h3>
   <ul><li>設籍彰化縣、年滿18歲</li><li>已完成寵物登記（手術時一併登記也可），並完成狂犬病預防注射且登錄系統</li><li>申請人要和寵物登記飼主同一人</li><li>在彰化縣合法立案的獸醫診療機構做絕育</li><li>品種貓也可以申請</li></ul>
@@ -240,6 +248,7 @@
   <!-- ad:tools --><aside class="ad-slot" aria-label="廣告" style="margin:24px 0;padding:10px 0;border-top:1px solid var(--border, #ddd);border-bottom:1px solid var(--border, #ddd);"><ins class="adsbygoogle cat-ad cat-ad-wide" data-ad-client="ca-pub-1355123799257252" data-ad-slot="1840569270"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside><!-- /ad -->
   <section class="city" id="yunlin">
   <h2>雲林縣（2026 年）</h2>
+  <p class="status" data-closes="2026-11-30">2026 年度的補助到 11 月 30 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：雲林縣動植物防疫所</p>
   <h3>申請條件</h3>
   <ul><li>飼主年滿18歲、設籍雲林縣</li><li>到縣府今年配合的合約動物醫院辦理</li><li>三合一：絕育時同步完成植入晶片、寵物登記與狂犬病疫苗</li><li>室內飼養的貓可不打狂犬病疫苗，但要簽切結書</li></ul>
@@ -253,6 +262,7 @@
   </section>
   <section class="city" id="chiayi-city">
   <h2>嘉義市（2026 年）</h2>
+  <p class="status" data-closes="2026-11-10">2026 年度的補助到 11 月 10 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：嘉義市政府建設處（農林畜牧科）</p>
   <h3>申請條件</h3>
   <ul><li>年滿18歲、設籍嘉義市</li><li>已完成寵物登記，且有1年內狂犬病預防注射證明</li><li>每位飼主最多補助2隻</li><li>在活動期間到市府配合動物醫院（24家）做絕育</li></ul>
@@ -289,6 +299,7 @@
   </section>
   <section class="city" id="kaohsiung">
   <h2>高雄市（2026 年）</h2>
+  <p class="status" data-closes="2026-12-10">2026 年度的補助到 12 月 10 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：高雄市政府動物保護處</p>
   <h3>補助金額</h3>
   <ul><li>市民犬貓絕育補助：公貓 800 元、母貓 1,500 元</li><li>公立收容所（壽山、燕巢動保園區）認養犬貓：公貓 免費、母貓 免費（到指定配合醫院施術全額補助，要帶寵物登記證；認養犬要在寵物登記後 1 年內完成，貓沒有這個期限）</li></ul>
@@ -305,6 +316,7 @@
   <!-- ad:tools --><aside class="ad-slot" aria-label="廣告" style="margin:24px 0;padding:10px 0;border-top:1px solid var(--border, #ddd);border-bottom:1px solid var(--border, #ddd);"><ins class="adsbygoogle cat-ad cat-ad-wide" data-ad-client="ca-pub-1355123799257252" data-ad-slot="1840569270"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside><!-- /ad -->
   <section class="city" id="pingtung">
   <h2>屏東縣（2026 年）</h2>
+  <p class="status" data-closes="2026-12-01">2026 年度的補助到 12 月 1 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：屏東縣政府農業處動物保護及保育科</p>
   <h3>補助金額</h3>
   <ul><li>家犬家貓絕育補助：公貓 500 元、母貓 2,000 元</li><li>家貓植入晶片登記補助計畫（送禮券）：公貓 500 元禮券、母貓 500 元禮券（家貓在 2026-05-01 後完成登記及絕育（至少一項在這天之後），每位飼主限 1 隻，限額 1,072 隻；可以和絕育補助同時申請）</li></ul>
@@ -336,6 +348,7 @@
   </section>
   <section class="city" id="hualien">
   <h2>花蓮縣（2026 年）</h2>
+  <p class="status" data-closes="2026-12-10">2026 年度的補助到 12 月 10 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：花蓮縣動植物防疫所（花蓮縣政府公告）</p>
   <h3>補助金額</h3>
   <ul><li>從花蓮縣狗貓躍動園區認養的流浪犬貓：公貓 600 元、母貓 1,500 元（需附『本縣流浪犬領養切結書』影本）</li></ul>
@@ -351,6 +364,7 @@
   </section>
   <section class="city" id="taitung">
   <h2>台東縣（2026 年）</h2>
+  <p class="status" data-closes="2026-11-30">2026 年度的補助到 11 月 30 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：臺東縣動物防疫所</p>
   <h3>申請條件</h3>
   <ul><li>飼主年滿 18 歲、設籍臺東縣</li><li>只補助混種犬貓；從本縣流浪動物收容中心認養的不限品種，要附領養證明</li><li>要完成寵物登記，狂犬病疫苗在有效期限內</li><li>同一申請人當年最多補助 4 隻</li><li>在本縣核准的動物醫院或核准的跨區施術單位做；配合醫院有中華、心語、懷恩、福康、崇仁（臺東市）、谷米（關山）</li><li>申請人要和寵物登記的飼主是同一人；同一隻不能重複申請其他單位的絕育補助</li></ul>
@@ -379,6 +393,7 @@
   <!-- ad:tools --><aside class="ad-slot" aria-label="廣告" style="margin:24px 0;padding:10px 0;border-top:1px solid var(--border, #ddd);border-bottom:1px solid var(--border, #ddd);"><ins class="adsbygoogle cat-ad cat-ad-wide" data-ad-client="ca-pub-1355123799257252" data-ad-slot="1840569270"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside><!-- /ad -->
   <section class="city" id="kinmen">
   <h2>金門縣（2026 年）</h2>
+  <p class="status" data-closes="2026-11-30">2026 年度的補助到 11 月 30 日，已經截止。新年度公告後會更新，以下是 2026 年度的內容。</p>
   <p class="agency">主管機關：金門縣動植物防疫所</p>
   <h3>申請條件</h3>
   <ul><li>寵物登記的飼主本人身分證設籍金門縣</li><li>在公告期間內到本縣有開業執照的動物醫院完成絕育</li><li>要完成寵物登記，狂犬病疫苗在有效期限（一年）內；資料要和全國寵物登記資訊網相符（變更登記收費 100 元）</li><li>每人每年補助上限 2 萬元</li><li>有其他專案計畫已領補助的，不再補差額</li><li>申請人要和寵物登記的飼主是同一人；每份申請書限 1 隻</li></ul>
@@ -424,6 +439,7 @@
   </div>
 </footer>
 <!-- Cloudflare Web Analytics --><script>if (location.hostname === "cathealthtw.com") { var s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", '{"token": "8bb92e6ce2274ca3ade14f5ed0eafd08"}'); document.head.appendChild(s); }</script>
+<script src="js/closes.js?v=20261222" defer></script>
 </div>
 </body>
 </html>
