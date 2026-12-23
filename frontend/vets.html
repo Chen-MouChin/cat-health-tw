@@ -274,6 +274,13 @@ const DISEASE_OTHER = [   // 沒有可篩選的科別，只附文章
   [/甲狀腺|甲亢/, 'cat-hyperthyroidism-senior', '甲狀腺亢進'],
   [/fip|腹膜炎/i, 'cat-fip-guide-taiwan', '貓傳染性腹膜炎（FIP）'],
 ];
+// 沒有整理的門診或服務：照常列醫院並說明，不要顯示「沒有符合」（261224）
+const NOT_LISTED = /外科|開刀|手術|骨科|骨折|神經科|皮膚|眼科|眼睛|耳朵|耳鼻喉|內科|行為|復健|中獸醫|針灸|健檢|健康檢查|抽血|超音波|x光|斷層|內視鏡|mri|疫苗|預防針|結紮|絕育|驅蟲|住院|輸血|安樂死/i;
+const NIGHT_Q = /急診|24小時|24h|夜間|半夜|晚上/i;   // 連同夜間急診名單一起列
+const CAT_Q = /^(貓專科|貓科|貓醫院|貓專門|只看貓)$/;   // 只列貓專科；院名寫「犬貓專科」的不算
+/** 臺＝台、大小寫、空格統一 */
+const norm = s => (s || '').toLowerCase().replace(/臺/g, '台');
+const words = q => norm(q).split(/\s+/).filter(Boolean);
 /** 搜尋字對到的科別（牙結石算牙科，不算泌尿） */
 // 單一個字、院名常有又可能是在找病的（261214 負責人：只打「心」時，院名有心的和心臟門診都列，再給「你可能想找」）
 const AMBIG = { '心': '心臟' };
@@ -559,20 +566,26 @@ function buildCityChips() {
 // districtSel 已砍 — 區的篩選改靠搜尋框輸入區名
 
 function compute() {
-  const q = filters.q.trim().toLowerCase();
-  const dsp = qNameOnly ? '' : diseaseSp(q);   // 打病名時，有這一科的醫院也列出來
-  const other = !dsp && DISEASE_OTHER.some(([re]) => re.test(q));   // 糖尿病、甲亢、FIP：沒有科別可篩，照常列全部醫院
+  // 每個詞都要符合，「板橋 牙」列板橋的牙科
+  const ws = words(filters.q).map(q => {
+    const dsp = qNameOnly ? '' : diseaseSp(q);   // 打病名時，有這一科的醫院也列出來
+    return { q, dsp,
+      other: !dsp && (DISEASE_OTHER.some(([re]) => re.test(q)) || NOT_LISTED.test(q)),   // 沒有科別可篩，照常列全部醫院
+      night: NIGHT_Q.test(q), cat: CAT_Q.test(q), tel: /^[\d()#-]{4,}$/.test(q) ? q.replace(/\D/g, '') : '' };
+  });
   const list = DATA.filter(v => {
     if (filters.city && v.c !== filters.city) return false;
     if (filters.district && v.d !== filters.district) return false;
     if (filters.only24h && v.e !== 1) return false;
     if (filters.onlyCat && v.cat !== 1) return false;
     if (filters.sp && !(v.sp || []).includes(filters.sp)) return false;
-    if (q && !other) {
-      const hay = (qNameOnly ? (v.n || '') : v.n + ' ' + v.a + ' ' + (v.d||'')).toLowerCase();   // 選了只看院名就不比對地址
-      if (!hay.includes(q) && !(dsp && (v.sp || []).includes(dsp))) return false;
-    }
-    return true;
+    if (!ws.length) return true;
+    const hay = norm(qNameOnly ? v.n : v.n + ' ' + v.a + ' ' + (v.d||''));   // 選了只看院名就不比對地址
+    return ws.every(w => w.other
+      || (w.cat ? v.cat === 1 : hay.includes(w.q))
+      || (w.dsp && (v.sp || []).includes(w.dsp))
+      || (w.night && v.e === 1)
+      || (w.tel && (v.t || '').replace(/\D/g, '').includes(w.tel)));
   });
   if (!myLoc) return { list };
 
@@ -686,7 +699,9 @@ document.getElementById('q').addEventListener('input', (e) => {
 function updateDiseaseHint() {
   const el = document.getElementById('diseaseHint');
   const q = filters.q.trim();
-  const sp = diseaseSp(q);
+  const ws = words(q);
+  const sp = ws.map(diseaseSp).find(Boolean) || '';
+  const spWord = ws.find(w => diseaseSp(w)) || q;
   let html = '';
   if (AMBIG[q]) {
     // 只打一個字（例如「心」）：院名有這個字的和這一科的醫院一起列，讓讀者選要看哪一種
@@ -698,11 +713,16 @@ function updateDiseaseHint() {
   } else if (sp) {
     const n = DATA.filter(v => (v.sp || []).includes(sp)).length;
     const art = DISEASE_ART[sp];
-    html = `<strong>「${escapeHtml(q)}」</strong>：連同全台 ${n} 家寫了<b>${sp}</b>門診的醫院一起列出（依醫院官網或社群寫的科別、門診或檢查治療項目，經人工核對；沒有列出的醫院不代表沒有這一科，以各醫院公告為準）。`
+    html = `<strong>「${escapeHtml(spWord)}」</strong>：連同全台 ${n} 家寫了<b>${sp}</b>門診的醫院一起列出（依醫院官網或社群寫的科別、門診或檢查治療項目，經人工核對；沒有列出的醫院不代表沒有這一科，以各醫院公告為準）。`
          + (art ? `相關文章：<a href="articles/${art[0]}.html">${art[1]}</a>` : '');
   } else {
     const o = DISEASE_OTHER.find(([re]) => re.test(q));
     if (o) html = `<strong>「${escapeHtml(q)}」</strong>：本站整理的科別只有腫瘤、心臟、腎臟泌尿、牙科，這個病沒有可以篩選的科別，下面照常列出醫院。相關文章：<a href="articles/${o[1]}.html">${o[2]}</a>`;
+    else if (ws.some(w => NIGHT_Q.test(w))) html = `<strong>「${escapeHtml(ws.find(w => NIGHT_Q.test(w)))}」</strong>：連同夜間急診名單上的 ${DATA.filter(v => v.e === 1).length} 家一起列出，目前有台北市、台中市、高雄市與彰化縣 1 家。`;
+    else {
+      const s = ws.find(w => NOT_LISTED.test(w));
+      if (s) html = `<strong>「${escapeHtml(s)}」</strong>：本站目前只整理了腫瘤、心臟、腎臟泌尿、牙科，下面照常列出醫院，有沒有這一項請看醫院官網或打電話問。`;
+    }
   }
   el.innerHTML = html;
   el.hidden = !html;

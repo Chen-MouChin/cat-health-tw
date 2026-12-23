@@ -8,6 +8,10 @@
   <link rel="apple-touch-icon" href="favicon-180.png">
   <meta property="og:image" content="https://cathealthtw.com/images/og-default.png">
   <title>貓咪一天吃多少？每日餵食量計算 — 貓健康站</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="貓咪一天吃多少？每日餵食量計算 — 貓健康站">
+  <meta property="og:description" content="填體重和包裝上的熱量，算出一天大約幾大卡、乾糧幾克、罐頭幾罐。每個數字都附出處。">
+  <meta property="og:url" content="https://cathealthtw.com/feeding-calculator.html">
   <meta name="description" content="輸入貓的體重、生活階段和包裝上的熱量，算出一天大約幾大卡、乾糧幾克、罐頭幾罐。公式來自 FEDIAF、WSAVA、AAHA 的公開指引，每個數字都附出處。">
   <link rel="canonical" href="https://cathealthtw.com/feeding-calculator.html">
   <link rel="stylesheet" href="css/theme.css?v=20261018">
@@ -645,6 +649,7 @@ if (typeof module !== "undefined") module.exports = Calc;
     let rows = e.ok ? e.rows : [];
     const lossRow = rows.find((r) => r.key === "aaha-loss");
     if (loss) rows = lossRow ? [lossRow] : [];   // 減重時只列減重量；維持量用目前體重算，不列出，免得被當成減重的份量
+    if ((s.dk && !(Number(s.dk) > 0)) || (s.wk && !(Number(s.wk) > 0))) out.push(`<p class="msg">包裝上的熱量要大於 0。</p>`);
     if (!s.dk && !s.wk && rows.length) out.push(`<p class="msg">填上包裝的熱量，就能換成克數或罐數。</p>`);
     const food = { dryPer100, wetPer100, wetPerCan, wetShare: Number(s.mix) / 100, treat: s.treat };
     const meals = Number(s.meals) || 3;

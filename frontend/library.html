@@ -964,7 +964,7 @@ Cornell 貓健康中心衛教頁。蛔蟲是貓最常見的腸道寄生蟲，感
   3. 支配（Dominance）— 具攻擊性/欺負其他貓
   4. 衝動（Impulsiveness）— 不規律/突發行為
   5. 隨和（Agreeableness）— 親人/溫柔
-■ 重點：此為**個體差異**研究，不比較品種
+■ 重點：此為個體差異研究，不比較品種
 ■ 應用：飼主辨識個別貓個性、改善環境設計、提早發現行為改變可能代表的健康問題
 ■ 限制：作者列出問卷太長、填答者以女性為主、沒有問飼主和貓相處多久；樣本全部來自南澳與紐西蘭；個體層級而非品種層級
 
@@ -2112,7 +2112,9 @@ function mkBtn(label, active) {
 // Render
 // ─────────────────────────────────────────────────────────────
 function render() {
-  const q = document.getElementById('q').value.trim().toLowerCase();
+  const norm = s => s.toLowerCase().replace(/臺/g, '台');
+  const q = norm(document.getElementById('q').value.trim());
+  const ws = q.split(/\s+/).filter(Boolean);   // 每個詞都要有，「AAFP 2024」也找得到
   let filtered = Object.entries(citations);
 
   if (filters.status !== 'all') {
@@ -2135,8 +2137,8 @@ function render() {
   }
   if (q) {
     filtered = filtered.filter(([cid, e]) => {
-      const text = (cid + ' ' + (e.title||'') + ' ' + (e.title_zh||'') + ' ' + (e.abstract_zh||'') + ' ' + (e.keywords||[]).join(' ')).toLowerCase();
-      return text.includes(q);
+      const text = norm(cid + ' ' + (e.source||'') + ' ' + (e.year||'') + ' ' + (e.authors||'') + ' ' + (e.title||'') + ' ' + (e.title_zh||'') + ' ' + (e.abstract_zh||'') + ' ' + (e.keywords||[]).join(' '));
+      return ws.every(w => text.includes(w));
     });
   }
 

@@ -87,7 +87,10 @@
 <script src="pagefind/pagefind-ui.js"></script>
 <script>
 window.addEventListener('DOMContentLoaded', () => {
+  // 台灣常見的異體字先統一；「貓癬」會被切成「貓」而列出所有文章，改用「癬」找
+  const fixTerm = s => s.replace(/臺/g, '台').replace(/便祕/g, '便秘').replace(/貓癬/g, '癬').replace(/^(貓咪?)?口炎$/, '"口炎"');
   const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false, resetStyles: false,
+    processTerm: fixTerm,
     translations: { placeholder: '症狀、疾病、品種或醫院名稱', zero_results: '找不到「[SEARCH_TERM]」，換個說法試試' } });
   const q = new URLSearchParams(location.search).get('q');
   if (q) ui.triggerSearch(q);
