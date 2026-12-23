@@ -40,7 +40,7 @@
 
 ## 協作
 
-由 [Chen-MouChin](https://github.com/Chen-MouChin) 維護。Claude（Anthropic）協助程式開發與內容起草，內容由人工審稿後才上線。
+由 [Chen-MouChin](https://github.com/Chen-MouChin) 維護。Claude（Anthropic）協助程式開發與內容起草，每篇都附出處，人工審核完成的文章會標審核日期。
 
 ## 技術
 
