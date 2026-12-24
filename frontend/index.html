@@ -15,8 +15,8 @@
   <meta property="og:url" content="https://cathealthtw.com/">
   <link rel="canonical" href="https://cathealthtw.com/">
   <link rel="preload" href="fonts/huninn-home.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/theme.css?v=20261018">
-  <link rel="stylesheet" href="css/shell.css?v=2026121403">
+  <link rel="stylesheet" href="css/theme.css?v=20261224">
+  <link rel="stylesheet" href="css/shell.css?v=20261224">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,6 +38,7 @@
     }
   }
   </script>
+  <link rel="stylesheet" href="css/site-search.css?v=20261224">
   <script src="js/theme.js?v=2026121403"></script>
   <style>
     /* 首頁｜主調：溫暖插畫 × 公共服務（設計需求書第二版 5-1），原型在 docs/design/home-prototype.html
@@ -63,7 +64,7 @@
     h1, h2, h3 { margin: 0; line-height: 1.3; text-wrap: balance; }
     p, ul { margin: 0; }
     ul { padding: 0; list-style: none; }
-    a { font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+    a { font-weight: 500; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
     a:hover { color: var(--primary-deep); text-decoration-thickness: 2px; }
     .vh { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
     .i { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -74,7 +75,7 @@
 
     /* 主視覺：主標在左、小貓在右；副標跨兩欄。手機上主標字級跟著螢幕寬度縮，第一行 7 個字不斷行（160px = 左右邊距 32 + 小貓 116 + 間距 12） */
     .hero { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "title cat" "sub sub"; align-items: center; column-gap: 12px; padding: 24px 0 20px; }
-    .hero h1 { grid-area: title; font-family: var(--brand); font-weight: 700; font-synthesis: none; font-size: clamp(20px, calc((100vw - 160px) / 7.3), 34px); line-height: 1.22; letter-spacing: 0.02em; }
+    .hero h1 { grid-area: title; font-family: var(--brand); font-weight: 400; font-synthesis: none; font-size: clamp(20px, calc((100vw - 160px) / 7.3), 34px); line-height: 1.22; letter-spacing: 0.02em; }
     .hero h1 span { display: block; }
     .hero-sub { grid-area: sub; margin-top: 12px; color: var(--text-2); font-size: 16px; line-height: 1.65; }
     .hero-cat { grid-area: cat; width: 116px; aspect-ratio: 1; max-width: 100%; display: grid; place-items: center; border-radius: 50%; background: var(--primary-pale); color: var(--primary); cursor: pointer; -webkit-tap-highlight-color: transparent; }
@@ -91,7 +92,7 @@
     /* 原生搜尋框樣式與清除鈕會吃掉右側空間；清除鈕只在有字時才需要 */
     .search input { -webkit-appearance: none; appearance: none; }
     .search input:placeholder-shown::-webkit-search-cancel-button { display: none; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 22px; border: 0; border-radius: var(--r-pill); background: var(--primary); color: var(--accent-on); font: 700 17px/1.2 var(--ui); text-decoration: none; cursor: pointer; box-shadow: 0 3px 0 var(--primary-deep); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 22px; border: 0; border-radius: var(--r-pill); background: var(--primary); color: var(--accent-on); font: 500 17px/1.2 var(--ui); text-decoration: none; cursor: pointer; box-shadow: 0 3px 0 var(--primary-deep); }
     .btn:hover { background: var(--primary-deep); color: var(--accent-on); }
     .btn:active { transform: translateY(3px); box-shadow: none; }
     .btn:focus-visible { background: var(--focus); color: var(--text); box-shadow: 0 3px 0 var(--text); }
@@ -104,9 +105,9 @@
     .rc-home li a:hover .rc-n { text-decoration: underline; }
     .rc-home .rc-src { margin: -4px 0 6px; font-size: 14px; color: var(--text-muted); }
     .rc-home .rc-d { color: var(--text-muted); font-size: 14px; font-variant-numeric: tabular-nums; }
-    .rc-home .rc-n { min-width: 0; font-weight: 600; }
+    .rc-home .rc-n { min-width: 0; font-weight: 500; }
     .rc-home .rc-kk { font-size: 13px; padding: 1px 8px; border-radius: 999px; background: var(--gold-pale); color: var(--text-2); white-space: nowrap; }
-    .rc-home .rc-all { display: inline-flex; align-items: center; min-height: 40px; margin-top: 8px; color: var(--primary-deep); font-weight: 600; }
+    .rc-home .rc-all { display: inline-flex; align-items: center; min-height: 40px; margin-top: 8px; color: var(--primary-deep); font-weight: 500; }
     .er { margin-top: 20px; padding: 20px; border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: var(--r-card); background: var(--bg-card); color: var(--text); }
     .er h2 { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; font-size: 22px; color: var(--primary-deep); }
     .btn-er { width: 100%; }
@@ -118,8 +119,8 @@
     /* 手機：上面 3 個、下面 2 個放在上排的空隙下，左右對稱（261208 負責人：原本 2＋3 看起來歪） */
     .stats-grid:not(.stats-4) li:nth-child(4) { grid-column: 2 / span 2; }
     .stats-4 li { grid-column: span 3; } /* 文章還沒上線、只有四項時排成 2×2 */
-    .num { font-size: 32px; font-weight: 800; line-height: 1.15; color: var(--primary-deep); font-variant-numeric: tabular-nums; }
-    .stats-grid span { font-size: 15px; font-weight: 600; }
+    .num { font-size: 32px; font-weight: 600; line-height: 1.15; color: var(--primary-deep); font-variant-numeric: tabular-nums; }
+    .stats-grid span { font-size: 15px; font-weight: 500; }
 
     /* 四個入口 */
     .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
@@ -141,7 +142,7 @@
     .posts { display: grid; gap: 12px; }
     .post { display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid var(--border-strong); border-radius: var(--r-card); background: var(--bg-card); }
     .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 14px; color: var(--text-muted); }
-    .tag-draft, .tag-reviewed { padding: 0 8px; border-radius: 6px; font-size: 13px; font-weight: 700; line-height: 1.7; }
+    .tag-draft, .tag-reviewed { padding: 0 8px; border-radius: 6px; font-size: 13px; font-weight: 500; line-height: 1.7; }
     .tag-draft { background: var(--gold-pale); color: var(--draft-text); }
     .tag-reviewed { background: var(--primary-pale); color: var(--primary-deep); }
     .post h3 { font-size: 18px; line-height: 1.45; }
@@ -441,5 +442,6 @@
   });
 })();
 </script>
+<script src="js/site-search.js?v=20261224" defer></script>
 </body>
 </html>

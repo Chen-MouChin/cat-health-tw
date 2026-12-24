@@ -14,9 +14,9 @@
   <meta property="og:url" content="https://cathealthtw.com/feeding-calculator.html">
   <meta name="description" content="輸入貓的體重、生活階段和包裝上的熱量，算出一天大約幾大卡、乾糧幾克、罐頭幾罐。公式來自 FEDIAF、WSAVA、AAHA 的公開指引，每個數字都附出處。">
   <link rel="canonical" href="https://cathealthtw.com/feeding-calculator.html">
-  <link rel="stylesheet" href="css/theme.css?v=20261018">
-  <link rel="stylesheet" href="css/shell.css?v=2026121403">
-  <link rel="stylesheet" href="css/site.css?v=20261019">
+  <link rel="stylesheet" href="css/theme.css?v=20261224">
+  <link rel="stylesheet" href="css/shell.css?v=20261224">
+  <link rel="stylesheet" href="css/site.css?v=20261224">
   <script src="js/theme.js?v=2026121403"></script>
   <style>
 /* 餵食量計算器：樣式都限定在 #feeding-calc 底下 */
@@ -33,7 +33,7 @@
 #feeding-calc .card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:20px}
 #feeding-calc .card h2{font-size:20px;margin:0 0 12px}
 #feeding-calc fieldset{border:0;margin:0 0 18px;padding:0;min-width:0}
-#feeding-calc legend,#feeding-calc .lbl{font-weight:700;margin-bottom:6px;padding:0;display:block}
+#feeding-calc legend,#feeding-calc .lbl{font-weight:600;margin-bottom:6px;padding:0;display:block}
 #feeding-calc .hint{color:var(--text-muted);font-size:14px;margin:4px 0 0}
 #feeding-calc .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #feeding-calc input[type=number]{font:inherit;font-size:18px;width:7.5em;min-height:44px;padding:6px 10px;border:1px solid var(--text-muted);border-radius:10px;background:var(--bg-card);color:var(--text)}
@@ -41,7 +41,7 @@
 #feeding-calc .seg{display:flex;flex-wrap:wrap;gap:8px}
 #feeding-calc .seg label{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border:1px solid var(--text-muted);border-radius:999px;cursor:pointer;background:var(--bg-card)}
 #feeding-calc .seg input{accent-color:var(--primary);width:18px;height:18px;margin:0}
-#feeding-calc .seg label:has(input:checked){border-color:var(--primary);background:var(--primary-pale);color:var(--primary-deep);font-weight:700}
+#feeding-calc .seg label:has(input:checked){border-color:var(--primary);background:var(--primary-pale);color:var(--primary-deep);font-weight:600}
 #feeding-calc .seg label:has(input:disabled){opacity:.55;cursor:default}
 #feeding-calc .check{display:flex;gap:10px;align-items:flex-start;min-height:44px;cursor:pointer}
 #feeding-calc .check input{accent-color:var(--primary);width:20px;height:20px;margin:3px 0 0;flex:none}
@@ -51,22 +51,22 @@
 #feeding-calc .unit{color:var(--text-muted)}
 #feeding-calc [hidden]{display:none!important}
 #feeding-calc .msg{background:var(--primary-pale);color:var(--primary-deep);border-radius:12px;padding:12px 14px;margin:0 0 12px}
-#feeding-calc .big{font-size:clamp(28px,5vw,40px);font-weight:700;color:var(--primary-deep);line-height:1.2}
+#feeding-calc .big{font-size:clamp(28px,5vw,40px);font-weight:600;color:var(--primary-deep);line-height:1.2}
 #feeding-calc .res{border-top:1px solid var(--border);padding:14px 0}
 #feeding-calc .res:first-of-type{border-top:0;padding-top:4px}
-#feeding-calc .res h3{font-size:16px;margin:0 0 4px;color:var(--text-muted);font-weight:700}
+#feeding-calc .res h3{font-size:16px;margin:0 0 4px;color:var(--text-muted);font-weight:500}
 #feeding-calc .res h3 .tag{display:inline-block;font-size:12px;border:1px solid var(--gold);color:var(--text);border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:2px;font-weight:500}
 #feeding-calc .portions{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:10px}
 #feeding-calc .portion{background:var(--bg);border-radius:12px;padding:8px 12px}
 #feeding-calc .portion b{display:block;font-size:20px;color:var(--text)}
 #feeding-calc .portion span{font-size:13px;color:var(--text-muted)}
 #feeding-calc details{margin-top:10px}
-#feeding-calc summary{cursor:pointer;color:var(--primary-deep);font-weight:700;min-height:44px;display:flex;align-items:center;gap:6px;list-style:none}
+#feeding-calc summary{cursor:pointer;color:var(--primary-deep);font-weight:500;min-height:44px;display:flex;align-items:center;gap:6px;list-style:none}
 #feeding-calc summary::-webkit-details-marker{display:none}
 #feeding-calc summary::before{content:"▸";transition:transform .15s}
 #feeding-calc details[open]>summary::before{transform:rotate(90deg)}
 #feeding-calc .bar{position:fixed;left:0;right:0;bottom:0;background:var(--primary-deep);color:var(--bg-card);padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:5}
-#feeding-calc .bar a{color:var(--bg-card);font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+#feeding-calc .bar a{color:var(--bg-card);font-weight:500;min-height:44px;display:inline-flex;align-items:center}
 @media (min-width:900px){#feeding-calc .bar{display:none!important}}
 #feeding-calc .how{background:var(--bg);border-radius:12px;padding:10px 14px;margin-top:6px;font-size:15px}
 #feeding-calc .how ol,#feeding-calc .how ul{margin:4px 0;padding-left:1.3em}

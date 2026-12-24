@@ -1,0 +1,8 @@
+/* 站內搜尋（261224）：首頁與 search.html 共用 */
+.search { position: relative; }
+.sg { position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; right: 0; margin: 0; padding: 6px; list-style: none; background: var(--bg-card);
+  border: 1px solid var(--border-strong); border-radius: 14px; box-shadow: 0 10px 28px rgba(0, 0, 0, .14); text-align: left; }
+.sg a { display: block; padding: 9px 8px; border-radius: 10px; color: var(--text); text-decoration: none; line-height: 1.4; }
+.sg b { display: block; font-size: 16px; font-weight: 500; }
+.sg span { display: block; overflow: hidden; color: var(--text-muted); font-size: 14px; font-weight: 400; white-space: nowrap; text-overflow: ellipsis; }
+.sg a:hover, .sg [aria-selected="true"] a { background: var(--primary-pale); }

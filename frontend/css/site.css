@@ -27,10 +27,10 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 var
 /* 區塊標題：金色脈搏記號 */
 .sec-h { display: flex; align-items: center; gap: 10px; margin: 36px 0 12px; font-size: 22px; line-height: 1.35; }
 .sec-h::before { content: ""; width: 30px; height: 14px; flex: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 14' fill='none' stroke='%23b8860b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 7.5h9l2.2-5 3.6 9.5 3-7.5 1.7 3H29'/%3E%3C/svg%3E") no-repeat center / contain; }
-.sec-h .count { margin-left: 4px; font-size: 15px; font-weight: 600; color: var(--text-muted); }
+.sec-h .count { margin-left: 4px; font-size: 15px; font-weight: 500; color: var(--text-muted); }
 
 /* 按鈕 */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 0; border-radius: var(--r-pill); background: var(--primary); color: var(--accent-on); font: 700 16px/1.2 var(--ui); text-decoration: none; cursor: pointer; box-shadow: 0 3px 0 var(--primary-deep); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 0; border-radius: var(--r-pill); background: var(--primary); color: var(--accent-on); font: 500 16px/1.2 var(--ui); text-decoration: none; cursor: pointer; box-shadow: 0 3px 0 var(--primary-deep); }
 .btn:hover { background: var(--primary-deep); color: var(--accent-on); }
 .btn:active { transform: translateY(3px); box-shadow: none; }
 .btn .i { width: 20px; height: 20px; }
@@ -40,7 +40,7 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 var
 
 /* 篩選膠囊：未選淺金、選中苔綠 */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 600 15px/1.2 var(--ui); text-decoration: none; cursor: pointer; white-space: nowrap; }
+.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 500 15px/1.2 var(--ui); text-decoration: none; cursor: pointer; white-space: nowrap; }
 .chip:hover { background: var(--gold-pale-deep); color: var(--text); }
 .chip.active, .chip[aria-pressed="true"] { background: var(--primary); color: var(--accent-on); }
 .chip .cnt { font-weight: 400; opacity: 0.75; font-size: 13px; }
@@ -53,7 +53,7 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 var
 .panel { padding: 16px 18px; border: 1px solid var(--border-strong); border-radius: var(--r-card); background: var(--bg-card); }
 .note-box { padding: 12px 16px; border-radius: 12px; background: var(--gold-pale); color: var(--text-2); font-size: 15px; line-height: 1.65; }
 .note-box strong { color: var(--text); }
-.tag { display: inline-flex; align-items: center; padding: 0 8px; border-radius: 6px; font-size: 13px; font-weight: 700; line-height: 1.75; white-space: nowrap; }
+.tag { display: inline-flex; align-items: center; padding: 0 8px; border-radius: 6px; font-size: 13px; font-weight: 500; line-height: 1.75; white-space: nowrap; }
 .tag-reviewed { background: var(--primary-pale); color: var(--primary-deep); }
 .tag-draft { background: var(--gold-pale); color: var(--draft-text); }
 .tag-quiet { background: var(--accent-light); color: var(--text-2); }
@@ -85,7 +85,7 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 var
 .title-row > :first-child { flex: 1; min-width: 0; }
 .title-cat { flex: none; width: 56px; }
 .title-cat svg { display: block; width: 100%; height: 100%; }
-.cover-ph-label { font-size: 14px; font-weight: 700; color: var(--primary-deep); letter-spacing: 0.08em; }
+.cover-ph-label { font-size: 14px; font-weight: 500; color: var(--primary-deep); letter-spacing: 0.08em; }
 
 
 .cat-body { fill: var(--bg-card); }
@@ -103,7 +103,7 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 var
 .gl:hover, .gl[aria-describedby] { background: var(--primary-pale); border-radius: 3px; }
 .gl-pop { position: absolute; z-index: 60; box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--border-strong); border-radius: 12px; background: var(--bg-card); color: var(--text); box-shadow: 0 8px 24px rgba(0, 0, 0, .14); font-size: 15px; line-height: 1.6; }
 .gl-pop[hidden] { display: none; }
-.gl-pop .gl-t { font-weight: 700; color: var(--primary-deep); }
+.gl-pop .gl-t { font-weight: 600; color: var(--primary-deep); }
 .gl-pop .gl-en { font-size: 13px; color: var(--text-muted); }
 .gl-pop .gl-d { margin: 6px 0 0; }
-.gl-pop a { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 600; }
+.gl-pop a { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 500; }

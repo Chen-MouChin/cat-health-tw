@@ -29,9 +29,9 @@
   }
   </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "送養可以收費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "動物保護法規定，經許可並領有營業證照的業者才能販賣特定寵物。要向認養人收費之前，先問所在縣市的動保處。"}}, {"@type": "Question", "name": "貓還沒有登記晶片，可以送養嗎？", "acceptedAnswer": {"@type": "Answer", "text": "貓自 2025 年起要登記，2026 年 1 月 1 日起未登記可處罰鍰。送養前先帶去植入晶片、辦好登記，轉讓後一個月內再辦變更登記。"}}, {"@type": "Question", "name": "真的找不到人認養，可以送到收容所嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。動物保護法允許飼主把動物送交收容處所或主管機關指定的場所，這不算棄養。送交前先聯絡當地動保處，了解收容的規定和流程。"}}]}</script>
-  <link rel="stylesheet" href="../css/theme.css?v=20261018">
-  <link rel="stylesheet" href="../css/shell.css?v=2026121403">
-  <link rel="stylesheet" href="../css/site.css?v=20261019">
+  <link rel="stylesheet" href="../css/theme.css?v=20261224">
+  <link rel="stylesheet" href="../css/shell.css?v=20261224">
+  <link rel="stylesheet" href="../css/site.css?v=20261224">
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -41,12 +41,12 @@
     /* 文章欄 */
     .article-col { max-width: 720px; margin: 0 auto; }
     .crumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 22px 0 10px; font-size: 14px; color: var(--text-muted); }
-    .crumb a { font-weight: 600; }
-    .cat-badge { display: inline-flex; align-items: center; min-height: 28px; padding: 0 10px; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font-size: 13px; font-weight: 700; }
+    .crumb a { font-weight: 500; }
+    .cat-badge { display: inline-flex; align-items: center; min-height: 28px; padding: 0 10px; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font-size: 13px; font-weight: 500; }
     article h1 { margin: 0; font-size: 30px; line-height: 1.3; letter-spacing: 0.01em; text-wrap: balance; color: var(--text); }
-    article h1 .sub { display: block; margin-top: 8px; font-size: 18px; font-weight: 600; line-height: 1.5; letter-spacing: 0; color: var(--text-2); }
+    article h1 .sub { display: block; margin-top: 8px; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0; color: var(--text-2); }
     .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 12px 0 0; font-size: 14px; color: var(--text-muted); }
-    .article-meta a { font-weight: 600; }
+    .article-meta a { font-weight: 500; }
     .article-meta .based-on { flex-basis: 100%; color: var(--text-2); line-height: 1.6; }
     .lede { margin-top: 10px; }
 
@@ -64,9 +64,9 @@
     article li.task input { flex: none; width: 20px; height: 20px; margin: 3px 0 0; accent-color: var(--primary); cursor: pointer; }
     article li::marker { color: var(--primary); }
     article strong { font-weight: 700; }
-    article a { font-weight: 600; text-underline-offset: 0.22em; }
+    article a { font-weight: 500; text-underline-offset: 0.22em; }
     article table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 8px 0 20px; font-size: 15px; line-height: 1.55; border: 1px solid var(--border-strong); border-radius: 12px; overflow: hidden; }
-    article th { background: var(--primary-pale); color: var(--primary-deep); padding: 10px 12px; text-align: left; font-weight: 700; }
+    article th { background: var(--primary-pale); color: var(--primary-deep); padding: 10px 12px; text-align: left; font-weight: 600; }
     article td { padding: 9px 12px; border-top: 1px solid var(--border); vertical-align: top; }
     article blockquote { margin: 0 0 18px; padding: 14px 18px; border-radius: 12px; background: var(--gold-pale); color: var(--text-2); }
     article blockquote p:last-child { margin-bottom: 0; }
@@ -84,7 +84,7 @@
     .er-box h2 { margin: 0 0 8px; color: var(--primary-deep); }
     .er-box p:last-child, .er-box ul:last-child, .er-box table:last-child { margin-bottom: 0; }
 
-    /* 「30 秒重點」：淺苔綠色塊 */
+    /* 「重點速覽」：淺苔綠色塊 */
     .key-box { margin: 28px 0 8px; padding: 18px 20px; border-radius: var(--r-card); background: var(--primary-pale); }
     .key-box h2 { margin: 0 0 6px; color: var(--primary-deep); }
     .key-box ol { margin-bottom: 0; }
@@ -92,11 +92,11 @@
 
     /* 章節重點（markdown: > ⚡ 重點） */
     .section-hint { display: grid; grid-template-columns: auto 1fr; gap: 10px; margin: 6px 0 18px; padding: 12px 14px; border-radius: 12px; background: var(--gold-pale); font-size: 15px; line-height: 1.65; }
-    .section-hint .hint-label { color: var(--draft-text); font-weight: 700; white-space: nowrap; }
+    .section-hint .hint-label { color: var(--draft-text); font-weight: 600; white-space: nowrap; }
 
     /* 句內註腳與參考文獻（期刊排版） */
     sup.fn { font-size: 0.72em; line-height: 0; vertical-align: super; margin-left: 1px; }
-    sup.fn a { display: inline-block; min-width: 1.5em; padding: 0 4px; border-radius: 6px; background: var(--primary-pale); color: var(--primary-deep); text-decoration: none; font-weight: 700; text-align: center; }
+    sup.fn a { display: inline-block; min-width: 1.5em; padding: 0 4px; border-radius: 6px; background: var(--primary-pale); color: var(--primary-deep); text-decoration: none; font-weight: 500; text-align: center; }
     sup.fn a:hover { background: var(--primary); color: var(--accent-on); }
     .sources-box, .references { margin-top: 40px; padding-top: 18px; border-top: 2px solid var(--primary-pale); font-family: var(--serif); }
     .references h2, .sources-box h3 { font-family: var(--ui); font-size: 20px; margin: 0 0 10px; }
@@ -104,7 +104,7 @@
     .references ol { margin: 0; padding-left: 1.6em; font-size: 15px; line-height: 1.6; }
     .references li { margin: 8px 0; padding-left: 4px; }
     .references li::marker { color: var(--text-muted); font-family: var(--ui); font-size: 13px; }
-    .references .ref-title { color: var(--text); font-weight: 700; text-decoration: none; }
+    .references .ref-title { color: var(--text); font-weight: 600; text-decoration: none; }
     .references .ref-title:hover { text-decoration: underline; }
     .references .ref-url { display: inline-block; margin-left: 6px; font-family: var(--ui); font-size: 13px; }
     .references .ref-en { color: var(--text-2); font-size: 14px; }
@@ -114,11 +114,11 @@
 
     /* 草稿警語、免責、找獸醫、相關文章 */
     .draft-warning { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 16px 0 18px; padding: 12px 16px; border-radius: 12px; background: var(--gold-pale); color: var(--text-2); font-size: 15px; line-height: 1.6; }
-    .draft-warning .lbl { padding: 0 8px; border-radius: 6px; background: var(--gold-pale-deep); color: var(--draft-text); font-size: 13px; font-weight: 700; line-height: 1.7; }
+    .draft-warning .lbl { padding: 0 8px; border-radius: 6px; background: var(--gold-pale-deep); color: var(--draft-text); font-size: 13px; font-weight: 600; line-height: 1.7; }
     .disclaimer { margin: 28px 0 0; font-size: 14px; line-height: 1.6; color: var(--text-muted); }
     .find-vet-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 32px 0 0; padding: 18px 20px; border-radius: var(--r-card); background: var(--primary-pale); }
-    .find-vet-cta .label { font-weight: 700; color: var(--primary-deep); }
-    .find-vet-cta a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: var(--r-pill); background: var(--primary); color: var(--accent-on); font-weight: 700; text-decoration: none; box-shadow: 0 2px 0 var(--primary-deep); }
+    .find-vet-cta .label { font-weight: 500; color: var(--primary-deep); }
+    .find-vet-cta a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: var(--r-pill); background: var(--primary); color: var(--accent-on); font-weight: 500; text-decoration: none; box-shadow: 0 2px 0 var(--primary-deep); }
     .find-vet-cta a:hover { background: var(--primary-deep); color: var(--accent-on); }
     .find-vet-cta a:active { transform: translateY(2px); box-shadow: none; }
     .related-box { margin: 32px 0 0; }
@@ -128,12 +128,12 @@
     .related-box a { display: block; padding: 14px 16px; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--bg-card); color: var(--primary-deep); text-decoration: none; }
     .related-box a:hover { border-color: var(--primary); text-decoration: underline; }
     .tldr-box { margin: 18px 0 0; padding: 16px 18px; border-radius: var(--r-card); background: var(--primary-pale); }
-    .tldr-box .tldr-label { font-size: 13px; letter-spacing: 0.08em; color: var(--primary-deep); font-weight: 700; margin-bottom: 4px; }
+    .tldr-box .tldr-label { font-size: 13px; letter-spacing: 0.08em; color: var(--primary-deep); font-weight: 500; margin-bottom: 4px; }
     .tldr-box ul { margin: 0; padding-left: 1.2em; }
     .key-facts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 0; }
     .key-fact { padding: 14px 10px; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--bg-card); text-align: center; }
-    .key-fact .kf-value { font-size: 26px; font-weight: 800; line-height: 1.15; color: var(--primary-deep); font-variant-numeric: tabular-nums; }
-    .key-fact .kf-label { margin-top: 4px; font-size: 14px; font-weight: 600; }
+    .key-fact .kf-value { font-size: 26px; font-weight: 500; line-height: 1.15; color: var(--primary-deep); font-variant-numeric: tabular-nums; }
+    .key-fact .kf-label { margin-top: 4px; font-size: 14px; font-weight: 500; }
     .key-fact .kf-note { margin-top: 2px; font-size: 13px; color: var(--text-muted); line-height: 1.4; }
     .related-products { display: none; }
 
@@ -204,7 +204,7 @@
 
 
     <p>搬家、家人過敏、家庭狀況改變，或家裡的貓多到照顧不來，都可能讓飼主需要幫貓找新家。這篇整理送養前要知道的台灣法規、怎麼和想認養的人談、要準備哪些資料給新飼主，以及送養之後怎麼幫貓適應，讓貓到一個能好好照顧牠的家。</p>
-<section class="key-box"><h2 id="30">30 秒重點</h2>
+<section class="key-box"><h2 id="30">重點速覽</h2>
 <ol>
 <li><strong>不能棄養。</strong> 動物保護法規定，飼主除了把動物送交收容處所或主管機關指定的場所，不得棄養，違反可處 3 萬到 15 萬元罰鍰<sup class="fn"><a href="../library.html?id=TW-ANIMAL-PROTECTION-ACT" title="動物保護法" data-cite="TW-ANIMAL-PROTECTION-ACT">1</a></sup>。</li>
 <li><strong>轉讓要辦變更登記。</strong> 貓自 2025 年起納入應登記的寵物<sup class="fn"><a href="../library.html?id=MOA-CAT-REGISTRATION-2024" title="農業部：增列貓為應辦理登記之寵物（2025 年 1 月 1 日起）" data-cite="MOA-CAT-REGISTRATION-2024">2</a></sup>，轉讓已登記的寵物，要在一個月內辦理變更登記<sup class="fn"><a href="../library.html?id=TW-PET-REGISTRATION-RULES" title="寵物登記管理辦法（民國 106 年 4 月 12 日修正）" data-cite="TW-PET-REGISTRATION-RULES">3</a></sup>。</li>
@@ -304,7 +304,7 @@
 
     <div class="find-vet-cta"><span class="label">需要找獸醫？</span><a href="../vets.html?cat=1">查貓專科醫院</a></div>
 
-        <div class="related-box">
+        <div class="related-box" data-pagefind-ignore>
       <h3>📚 站內相關</h3>
       <ul>
         <li><a href="./new-cat-first-week-guide.html">新貓到家第一週：逐日安置指南</a></li>
@@ -316,7 +316,7 @@
 
     <p class="disclaimer">本文僅供參考。</p>
 
-    <div class="sources-box references">
+    <div class="sources-box references" data-pagefind-ignore>
       <h3>參考文獻</h3>
       <ol>
       <li id="ref-TW-ANIMAL-PROTECTION-ACT"><a class="ref-title" href="../library.html?id=TW-ANIMAL-PROTECTION-ACT">動物保護法</a> <a class="ref-url" href="https://law.moa.gov.tw/LawContent.aspx?id=FL014739" target="_blank" rel="noopener">原文</a><div class="ref-en">動物保護法（中華民國）</div><div class="ref-meta">中華民國農業部 · 全國法規資料庫 / 農業部 · 2021</div></li>

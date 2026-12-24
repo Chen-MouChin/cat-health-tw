@@ -9,9 +9,9 @@
   <meta property="og:image" content="https://cathealthtw.com/images/og-default.png">
 <title>學術文獻庫 — 貓健康站</title>
 <meta name="description" content="貓健康知識的學術引用文獻庫，每筆來自國際獸醫指引、大學獸醫中心與同儕審查期刊，標「已審核」的逐項核對過原文">
-<link rel="stylesheet" href="css/theme.css?v=20261018">
-<link rel="stylesheet" href="css/shell.css?v=2026121403">
-<link rel="stylesheet" href="css/site.css?v=20261019">
+<link rel="stylesheet" href="css/theme.css?v=20261224">
+<link rel="stylesheet" href="css/shell.css?v=20261224">
+<link rel="stylesheet" href="css/site.css?v=20261224">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CollectionPage","name":"學術文獻庫 — 貓健康站","description":"貓健康學術文獻庫：國際獸醫指引、大學獸醫中心與同儕審查期刊，每筆附原文連結與中文摘要，標「已審核」的逐項核對過原文。","url":"https://cathealthtw.com/library.html","inLanguage":"zh-TW"}
 </script>
@@ -24,7 +24,7 @@
 .page-head { position: relative; }
 .page-head .lede { max-width: 36em; }
 .lang-toggle { position: absolute; top: 4px; right: 0; display: flex; gap: 6px; }
-.lang-toggle button { min-height: 36px; padding: 0 12px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 600 14px var(--ui); cursor: pointer; }
+.lang-toggle button { min-height: 36px; padding: 0 12px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 500 14px var(--ui); cursor: pointer; }
 .lang-toggle button.active { background: var(--primary); color: var(--accent-on); }
 .stats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .stat { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px; border-radius: var(--r-pill); background: var(--primary-pale); font-size: 14px; color: var(--text-2); }
@@ -34,7 +34,7 @@
 .controls .field { width: 100%; }
 
 .filter-group { margin: 0 0 10px; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--bg-card); overflow: hidden; }
-.filter-header { display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; cursor: pointer; user-select: none; font-size: 16px; font-weight: 700; }
+.filter-header { display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; cursor: pointer; user-select: none; font-size: 16px; font-weight: 500; }
 .filter-header:hover { background: var(--primary-pale); }
 .filter-header .label { color: var(--text); }
 .filter-header .count { margin-left: auto; font-size: 13px; font-weight: 400; color: var(--text-muted); }
@@ -42,18 +42,18 @@
 .filter-group.open .arrow { transform: rotate(90deg); }
 .filter-body { display: none; flex-wrap: wrap; gap: 8px; padding: 2px 14px 14px; }
 .filter-group.open .filter-body { display: flex; }
-.filter-btn { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 600 14px/1.2 var(--ui); cursor: pointer; white-space: nowrap; }
+.filter-btn { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 500 14px/1.2 var(--ui); cursor: pointer; white-space: nowrap; }
 .filter-btn:hover { background: var(--gold-pale-deep); }
 .filter-btn.active { background: var(--primary); color: var(--accent-on); }
 
 .hint { margin: 12px 0 10px; font-size: 15px; color: var(--text-2); }
-.clear-btn { margin-left: 8px; color: var(--primary); font-weight: 600; text-decoration: underline; cursor: pointer; }
+.clear-btn { margin-left: 8px; color: var(--primary); font-weight: 500; text-decoration: underline; cursor: pointer; }
 
 /* 文獻卡片 */
 .card { margin: 0 0 12px; padding: 16px 18px; border: 1px solid var(--border-strong); border-radius: var(--r-card); background: var(--bg-card); }
 .card-header { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
 .cid { font-family: ui-monospace, "Consolas", monospace; font-size: 12px; color: var(--text-muted); margin-right: 4px; }
-.badge { display: inline-flex; align-items: center; padding: 0 8px; border-radius: 6px; font-size: 12px; font-weight: 700; line-height: 1.75; }
+.badge { display: inline-flex; align-items: center; padding: 0 8px; border-radius: 6px; font-size: 12px; font-weight: 500; line-height: 1.75; }
 .badge-approved { background: var(--primary-pale); color: var(--primary-deep); }
 .badge-pending { background: var(--gold-pale); color: var(--draft-text); }
 .badge-rejected { background: var(--accent-light); color: var(--text-2); }
@@ -61,7 +61,7 @@
 .badge-paid, .badge-untranslated, .badge-no-abstract { background: var(--accent-light); color: var(--text-2); }
 .badge-cited { background: var(--bg-card); color: var(--primary-deep); box-shadow: inset 0 0 0 1px var(--primary); cursor: pointer; }
 .badge-cited:hover { background: var(--primary); color: var(--accent-on); }
-.card-title { font-family: var(--serif); font-size: 18px; font-weight: 700; line-height: 1.45; }
+.card-title { font-family: var(--serif); font-size: 18px; font-weight: 600; line-height: 1.45; }
 .card-title-zh { margin-top: 2px; font-family: var(--serif); font-size: 15px; color: var(--text-2); }
 .card-meta { margin: 6px 0 0; font-size: 13px; color: var(--text-muted); }
 .card-abstract { position: relative; margin: 10px 0 0; padding: 10px 14px; max-height: 9.5em; overflow: hidden; border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; background: var(--gold-pale); font-family: var(--serif); font-size: 15px; line-height: 1.75; white-space: pre-wrap; cursor: pointer; transition: max-height 0.3s; }
@@ -72,7 +72,7 @@
 .keyword { padding: 0 10px; border-radius: var(--r-pill); background: var(--primary-pale); color: var(--primary-deep); font-size: 13px; line-height: 1.9; cursor: pointer; }
 .keyword:hover { background: var(--primary); color: var(--accent-on); }
 .card-link { margin-top: 10px; font-size: 14px; }
-.card-link a { font-weight: 700; word-break: break-all; }
+.card-link a { font-weight: 500; word-break: break-all; }
 .card-link .i { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; color: var(--text-muted); }
 .card-link-note { margin-top: 4px; font-size: 13px; color: var(--text-muted); word-break: normal; }
 .cited-by { margin: 10px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--primary-pale); font-size: 14px; }
@@ -91,15 +91,15 @@
 .term-card:hover { border-color: var(--primary); }
 .term-card.highlight { border-color: var(--primary); box-shadow: 0 0 0 2px var(--primary-pale); }
 .term-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
-.term-key { font-family: ui-monospace, "Consolas", monospace; font-size: 16px; font-weight: 700; color: var(--primary-deep); }
-.term-cat { padding: 0 8px; border-radius: 6px; background: var(--accent-light); color: var(--text-2); font-size: 12px; font-weight: 700; line-height: 1.75; }
+.term-key { font-family: ui-monospace, "Consolas", monospace; font-size: 16px; font-weight: 600; color: var(--primary-deep); }
+.term-cat { padding: 0 8px; border-radius: 6px; background: var(--accent-light); color: var(--text-2); font-size: 12px; font-weight: 500; line-height: 1.75; }
 .term-full { margin-top: 2px; font-size: 13px; color: var(--text-muted); line-height: 1.5; }
 .term-def { margin-top: 6px; font-size: 15px; line-height: 1.7; }
 .term-points { display: none; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border-strong); }
 .term-card.expanded .term-points { display: block; }
 .term-points ul { margin: 0; padding-left: 1.2em; font-size: 14px; color: var(--text-2); line-height: 1.7; }
 .term-related { margin-top: 6px; font-size: 13px; color: var(--text-muted); }
-.term-related a { font-weight: 600; cursor: pointer; }
+.term-related a { font-weight: 500; cursor: pointer; }
 .term-tag { border-bottom: 1px dashed var(--primary); cursor: help; }
 .card-abstract a.breed-link { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
 .term-tag:hover { background: var(--primary-pale); }

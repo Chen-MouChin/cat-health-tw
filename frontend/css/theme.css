@@ -110,7 +110,7 @@ a:focus-visible { outline-offset: 1px; background-color: var(--focus); color: va
   background: var(--accent);
   color: var(--accent-on);
   border-color: var(--accent);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 /* 手機：轉向時不自動放大字；輸入框至少 16px，iOS 小於 16px 點下去會自動放大畫面 */
@@ -118,3 +118,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (max-width: 600px) {
   input:not([type="checkbox"]):not([type="radio"]), select, textarea { font-size: 16px !important; }
 }
+
+/* 大標與分區標題用 jf 粉圓（261224 負責人定案）：只收標題用到的字，改標題後跑 scripts/fetch_home_font.py --site */
+@font-face { font-family: "Huninn"; src: url("../fonts/huninn-site.woff2") format("woff2"); font-display: swap; }
+h1, h2 { font-family: "Huninn", -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; font-weight: 400; font-synthesis: none; letter-spacing: .02em; }
+h3, th { font-weight: 600; }
+/* 卡片裡的標題要一眼看得到，維持黑體半粗 */
+h2.foot-h, .article-card h2, .rc h2 { font-family: inherit; font-weight: 600; letter-spacing: 0; }

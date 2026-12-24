@@ -9,23 +9,34 @@
 <link rel="apple-touch-icon" href="favicon-180.png">
 <title>搜尋 — 貓健康站</title>
 <meta name="description" content="搜尋貓健康站的文章、品種介紹、各縣市動物醫院名單、夜間急診與結紮補助。">
-<link rel="stylesheet" href="css/theme.css?v=20261018">
-<link rel="stylesheet" href="css/shell.css?v=2026121403">
-<link rel="stylesheet" href="css/site.css?v=20261019">
-<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<link rel="stylesheet" href="css/theme.css?v=20261224">
+<link rel="stylesheet" href="css/shell.css?v=20261224">
+<link rel="stylesheet" href="css/site.css?v=20261224">
+<link rel="stylesheet" href="css/site-search.css?v=20261224">
 <script src="js/theme.js?v=2026121403"></script>
 <style>
 .sr-col { max-width: 760px; margin: 0 auto; }
-.sr-col h1 { margin: 26px 0 8px; font-size: 28px; }
+.sr-col .btn, .sr-col .chip { font-weight: 500; }
+.sr-col h1 { margin: 26px 0 10px; font-size: 32px; }
 .sr-col .lede { margin: 0 0 18px; color: var(--text-2); line-height: 1.7; }
-/* Pagefind 介面配色跟網站色票 */
-#search { --pagefind-ui-scale: 1; --pagefind-ui-primary: var(--primary); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--bg-card);
-  --pagefind-ui-border: var(--border-strong); --pagefind-ui-tag: var(--primary-pale); --pagefind-ui-border-width: 2px; --pagefind-ui-border-radius: 14px;
-  --pagefind-ui-font: inherit; }
-#search .pagefind-ui__search-input { font-size: 17px; }
-#search .pagefind-ui__result-link { color: var(--primary-deep); }
-#search mark { background: var(--gold-pale); color: inherit; }
-#search .pagefind-ui__search-clear { border: 0; background: transparent; color: var(--text-muted); box-shadow: none; }
+.search { display: flex; gap: 8px; }
+.search input { flex: 1; min-width: 0; min-height: 52px; padding: 0 12px; border: 2px solid var(--text); border-radius: 14px; background: var(--bg-card); color: var(--text); font: inherit; font-size: 17px; }
+.search input::placeholder { color: var(--text-muted); opacity: 1; font-size: 15px; }
+#srStatus { min-height: 1.6em; margin: 14px 0 0; color: var(--text-2); }
+.sr-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.sr-group h2, .sr-pop h2 { margin: 28px 0 4px; font-size: 21px; }
+.sr-pop .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.sr-list { margin: 10px 0 12px; padding: 0; overflow: hidden; border: 1px solid var(--border-strong); border-radius: var(--r-card); background: var(--bg-card); list-style: none; }
+.sr-list li + li { border-top: 1px solid var(--border); }
+.sr-list a { display: block; padding: 14px 16px; color: var(--text); text-decoration: none; }
+.sr-list a:focus-visible { outline-offset: -3px; }
+.sr-list small, .sr-list b, .sr-list p { display: block; margin: 0; }
+.sr-list small { margin-bottom: 2px; color: var(--text-2); font-size: 13px; line-height: 1.5; }
+.sr-list b { color: var(--primary-deep); font-size: 17px; font-weight: 500; line-height: 1.6; letter-spacing: .01em; text-wrap: pretty; }
+.sr-list a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.sr-list p { display: -webkit-box; overflow: hidden; margin-top: 4px; color: var(--text-2); font-size: 15px; line-height: 1.7; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.sr-list mark { background: none; color: var(--primary); font-weight: 500; }
+#sr { min-height: 45vh; }
 @media (min-width: 880px) { .sr-col h1 { margin-top: 36px; font-size: 36px; } }
 </style>
 </head>
@@ -52,8 +63,13 @@
 </header>
 <main id="main" class="sr-col">
   <h1>搜尋</h1>
-  <p class="lede">搜尋文章、品種介紹、各縣市動物醫院名單、夜間急診與結紮補助。醫院可以打院名或地區找。</p>
-  <div id="search"></div>
+  <form class="search" action="search.html" method="get" role="search">
+    <label class="vh" for="q">搜尋</label>
+    <input id="q" name="q" type="search" placeholder="症狀、疾病、品種或醫院" autocomplete="off" enterkeyhint="search">
+    <button class="btn" type="submit">搜尋</button>
+  </form>
+  <p id="srStatus" role="status"></p>
+  <div id="sr"></div>
   <noscript><p>搜尋要開啟 JavaScript。也可以從<a href="articles/index.html">文章列表</a>、<a href="vets.html">動物醫院</a>找。</p></noscript>
 </main>
 <footer class="foot">
@@ -84,24 +100,6 @@
 </footer>
 <!-- Cloudflare Web Analytics --><script>if (location.hostname === "cathealthtw.com") { var s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", '{"token": "8bb92e6ce2274ca3ade14f5ed0eafd08"}'); document.head.appendChild(s); }</script>
 </div>
-<script src="pagefind/pagefind-ui.js"></script>
-<script>
-window.addEventListener('DOMContentLoaded', () => {
-  // 台灣常見的異體字先統一；「貓癬」會被切成「貓」而列出所有文章，改用「癬」找
-  const fixTerm = s => s.replace(/臺/g, '台').replace(/便祕/g, '便秘').replace(/貓癬/g, '癬').replace(/^(貓咪?)?口炎$/, '"口炎"');
-  const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false, resetStyles: false,
-    processTerm: fixTerm,
-    translations: { placeholder: '症狀、疾病、品種或醫院名稱', zero_results: '找不到「[SEARCH_TERM]」，換個說法試試' } });
-  const q = new URLSearchParams(location.search).get('q');
-  if (q) ui.triggerSearch(q);
-  // 搜尋字跟著網址，重新整理或分享都還在
-  document.querySelector('#search').addEventListener('input', e => {
-    if (!e.target.matches('input')) return;
-    const u = new URL(location.href);
-    e.target.value ? u.searchParams.set('q', e.target.value) : u.searchParams.delete('q');
-    history.replaceState(null, '', u);
-  });
-});
-</script>
+<script src="js/site-search.js?v=20261224"></script>
 </body>
 </html>

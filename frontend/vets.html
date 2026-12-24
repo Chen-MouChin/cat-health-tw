@@ -9,9 +9,9 @@
   <meta property="og:image" content="https://cathealthtw.com/images/og-default.png">
 <title>全台動物醫院查詢：夜間急診與貓專科獸醫院 — 貓健康站</title>
 <meta name="description" content="全台 22 縣市動物醫院查詢，資料來自農業部與縣市政府公開資料（連江縣沒有登記的動物醫院）。可篩夜間急診與貓專科，手機可定位找附近的醫院。">
-<link rel="stylesheet" href="css/theme.css?v=20261018">
-<link rel="stylesheet" href="css/shell.css?v=2026121403">
-<link rel="stylesheet" href="css/site.css?v=20261019">
+<link rel="stylesheet" href="css/theme.css?v=20261224">
+<link rel="stylesheet" href="css/shell.css?v=20261224">
+<link rel="stylesheet" href="css/site.css?v=20261224">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CollectionPage","name":"全台動物醫院查詢：夜間急診與貓專科獸醫院 — 貓健康站","description":"全台 22 縣市動物醫院查詢，可篩夜間急診與貓專科。資料來源：農業部與縣市政府公開資料。","url":"https://cathealthtw.com/vets.html","inLanguage":"zh-TW"}
 </script>
@@ -22,7 +22,7 @@
 .vets-col { max-width: 760px; margin: 0 auto; }
 .page-head .meta-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 10px; font-size: 14px; color: var(--text-muted); }
 .page-head .meta-line strong { color: var(--text); }
-.data-quality-badge { font-weight: 600; }
+.data-quality-badge { font-weight: 500; }
 
 .notice { margin: 0 0 16px; }
 .toolbar { margin: 0 0 12px; }
@@ -34,23 +34,23 @@
 
 .near-panel { margin: 0 0 14px; padding: 12px 14px; border: 1px solid var(--border-strong); border-radius: 14px; background: var(--bg-card); scroll-margin-top: 1rem; }
 .near-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.near-label { font-size: 14px; font-weight: 700; color: var(--text-2); margin-right: 2px; }
+.near-label { font-size: 14px; font-weight: 600; color: var(--text-2); margin-right: 2px; }
 .near-note { margin-top: 8px; font-size: 14px; color: var(--text-muted); line-height: 1.6; }
 .near-note .warn { color: var(--draft-text); }
-.btn-relocate { padding: 0; border: 0; background: none; color: var(--primary); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
+.btn-relocate { padding: 0; border: 0; background: none; color: var(--primary); font: inherit; font-weight: 500; text-decoration: underline; cursor: pointer; }
 
 .filter-hint { margin: 0 0 14px; }
 .city-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
-.city-chip { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 14px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 600 15px/1.2 var(--ui); cursor: pointer; white-space: nowrap; }
+.city-chip { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 14px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 500 15px/1.2 var(--ui); cursor: pointer; white-space: nowrap; }
 .city-chip:hover { background: var(--gold-pale-deep); }
 .city-chip.active { background: var(--primary); color: var(--accent-on); }
 .city-chip .cnt { font-weight: 400; font-size: 13px; opacity: 0.75; }
 /* 看哪一科（261129）：只列有資料的科別，一次選一科 */
 .sp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
 .sp-row[hidden] { display: none; }
-.sp-row .lbl { font-size: 15px; font-weight: 700; color: var(--text-2); margin-right: 2px; }
+.sp-row .lbl { font-size: 15px; font-weight: 600; color: var(--text-2); margin-right: 2px; }
 .vet-sp { font-size: 14px; color: var(--text-2); }
-.vet-sp b { font-weight: 700; color: var(--primary-deep); }
+.vet-sp b { font-weight: 500; color: var(--primary-deep); }
 /* 疾病搜尋的說明（261214） */
 .disease-hint { margin: -4px 0 14px; font-size: 15px; line-height: 1.7; }
 .disease-hint .city-chip { margin: 4px 6px 4px 0; vertical-align: middle; background: var(--bg-card); border: 1px solid var(--border-strong); }
@@ -59,24 +59,24 @@
 .hint { margin: 4px 0 10px; font-size: 15px; color: var(--text-2); }
 .vet-list { display: grid; gap: 10px; }
 .vet-card { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; border: 1px solid var(--border-strong); border-radius: 16px; background: var(--bg-card); }
-.vet-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--text); }
+.vet-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--text); }
 .vet-name .pos { font-size: 14px; font-weight: 400; color: var(--text-muted); }
-.badge-24h, .badge-cat { display: inline-flex; align-items: center; padding: 0 8px; border-radius: 6px; font-size: 13px; font-weight: 700; line-height: 1.75; }
+.badge-24h, .badge-cat { display: inline-flex; align-items: center; padding: 0 8px; border-radius: 6px; font-size: 13px; font-weight: 500; line-height: 1.75; }
 .badge-24h { background: var(--gold-pale); color: var(--draft-text); }
 .badge-cat { background: var(--primary-pale); color: var(--primary-deep); }
-.vet-distance { margin-left: auto; font-size: 15px; font-weight: 700; color: var(--primary-deep); font-variant-numeric: tabular-nums; }
+.vet-distance { margin-left: auto; font-size: 15px; font-weight: 600; color: var(--primary-deep); font-variant-numeric: tabular-nums; }
 .vet-distance .approx { margin-left: 4px; font-size: 13px; font-weight: 400; color: var(--text-muted); }
 .vet-meta { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 15px; color: var(--text-2); }
 .vet-meta .i, .vet-hours .i { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; color: var(--text-muted); }
-.vet-tel { font-variant-numeric: tabular-nums; font-weight: 600; }
+.vet-tel { font-variant-numeric: tabular-nums; font-weight: 500; }
 .vet-hours { font-size: 14px; color: var(--text-muted); white-space: pre-line; line-height: 1.6; }
 .vet-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.vet-actions a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--r-pill); background: var(--bg-card); color: var(--primary-deep); font-size: 15px; font-weight: 700; text-decoration: none; box-shadow: inset 0 0 0 2px var(--primary-pale); }
+.vet-actions a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--r-pill); background: var(--bg-card); color: var(--primary-deep); font-size: 15px; font-weight: 500; text-decoration: none; box-shadow: inset 0 0 0 2px var(--primary-pale); }
 .vet-actions a:hover { box-shadow: inset 0 0 0 2px var(--primary); }
 .vet-actions .i { width: 18px; height: 18px; }
 /* 「更多」下拉選單（261129）：官網以外的社群、Google 地圖、搜尋評價收在這裡，一個連結一整行 */
 .vet-more { position: relative; }
-.vet-more > summary { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--r-pill); background: var(--bg-card); color: var(--primary-deep); font-size: 15px; font-weight: 700; cursor: pointer; list-style: none; box-shadow: inset 0 0 0 2px var(--primary-pale); }
+.vet-more > summary { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--r-pill); background: var(--bg-card); color: var(--primary-deep); font-size: 15px; font-weight: 500; cursor: pointer; list-style: none; box-shadow: inset 0 0 0 2px var(--primary-pale); }
 .vet-more > summary::-webkit-details-marker { display: none; }
 .vet-more > summary::after { content: ""; width: 7px; height: 7px; margin-left: 2px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
 .vet-more[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
@@ -280,7 +280,13 @@ const NIGHT_Q = /急診|24小時|24h|夜間|半夜|晚上/i;   // 連同夜間�
 const CAT_Q = /^(貓專科|貓科|貓醫院|貓專門|只看貓)$/;   // 只列貓專科；院名寫「犬貓專科」的不算
 /** 臺＝台、大小寫、空格統一 */
 const norm = s => (s || '').toLowerCase().replace(/臺/g, '台');
-const words = q => norm(q).split(/\s+/).filter(Boolean);
+// 行政區名（全名與去掉「區市鄉鎮」的簡稱），「板橋牙科」拆成「板橋」「牙科」
+const PLACES = [...new Set(DATA.flatMap(v => [v.d, v.c].filter(Boolean).flatMap(d => [d, d.length > 2 ? d.slice(0, -1) : d]).map(norm)))].sort((a, b) => b.length - a.length);
+const words = q => norm(q).split(/\s+/).filter(Boolean).flatMap(w => {
+  const p = PLACES.find(p => w.startsWith(p) && w.length > p.length);
+  const rest = p && w.slice(p.length).replace(/^的/, '');
+  return rest && (diseaseSp(rest) || NIGHT_Q.test(rest) || CAT_Q.test(rest) || NOT_LISTED.test(rest)) ? [p, rest] : [w];
+});
 /** 搜尋字對到的科別（牙結石算牙科，不算泌尿） */
 // 單一個字、院名常有又可能是在找病的（261214 負責人：只打「心」時，院名有心的和心臟門診都列，再給「你可能想找」）
 const AMBIG = { '心': '心臟' };
@@ -302,6 +308,7 @@ let autoLocate = false;
   if (params.get('cat') === '1') filters.onlyCat = true;
   if (SP_LIST.includes(params.get('sp'))) filters.sp = params.get('sp');
   if (params.get('city')) filters.city = params.get('city');
+  if (params.get('q')) { filters.q = params.get('q'); document.getElementById('q').value = filters.q; }   // 首頁搜尋帶過來的字（261224）
   // near=1：進站就定位（「找附近夜間急診」入口用）；r=範圍 km
   if (params.get('near') === '1') autoLocate = true;
   if (params.has('r') && RADII.includes(Number(params.get('r')))) radiusKm = Number(params.get('r'));
@@ -749,6 +756,7 @@ if (filters.only24h) document.getElementById('btn24h').classList.add('active');
 if (filters.onlyCat) document.getElementById('btnCat').classList.add('active');
 renderSpChips();
 if (filters.sp) updateFilterHint();
+if (filters.q) updateDiseaseHint();
 updateFilterHint();  // URL 帶參數進來時也要顯示對應 hint
 
 refreshAll();
