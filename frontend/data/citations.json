@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "貓健康站 literature database",
-    "total": 329
+    "total": 330
   },
   "WILHELMY-2016-BREED-COAT-BEHAVIOR": {
     "title": "Behavioral associations with breed, coat type, and eye color in single-breed cats",
@@ -7785,5 +7785,34 @@
     "cited_by": [
       "should-i-adopt-cat-decision-taiwan"
     ]
+  },
+  "ICATCARE-CKD-2026": {
+    "title": "2026 iCatCare consensus guidelines on the diagnosis and management of chronic kidney disease in cats",
+    "title_zh": "iCatCare 貓慢性腎臟病診斷與管理共識指引（2026）",
+    "authors": "Samantha Taylor, Natalie Finch, Sarah Caney, Jonathan Elliott, Rebecca Geddes, Femke Mortier, Valerie Parker, Jessica Quimby, Gilad Segev, Joanna White",
+    "source": "JFMS",
+    "journal": "Journal of Feline Medicine and Surgery",
+    "year": 2026,
+    "type": "consensus_guideline",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "2026 年的貓慢性腎臟病（CKD）共識指引。\n\n■ 飲食（Dietary intervention 節）\n- 照顧重點是讓貓吃到足夠的熱量，維持體重、體態和肌肉量。有些貓吃到靜止能量需求（RER，70 × 體重公斤^0.75）就能維持體重，其他貓大約要乘 1.2 到 1.4 倍；要吃超過 2 倍才能維持的，建議再檢查有沒有甲狀腺亢進、慢性腸病、胰外分泌不足等問題。\n- 最優先控制的營養素是磷。腎臟處方飲食大約每 100 大卡含磷 80 到 130 毫克，一般飲食可能到 400 至 600 毫克。\n- 最好全部吃處方飲食；做不到時，處方飲食佔一部分也值得繼續，佔一半以上對存活可能有幫助。\n- 標榜早期腎病的處方通常蛋白質略高；吃不夠熱量的貓，選蛋白質較高的可能比較合適。\n- 換食物要慢慢來，至少 1 到 2 週，新舊分開放可能比混在一起容易接受；生病或住院期間不要換新的食物，免得貓從此討厭它。\n- 罐頭的熱量密度低，要吃比較大的量，有些貓因此較難維持體重。\n\n■ 食慾差（Management of nausea and hyporexia 節）\n- 食慾差可能造成蛋白質與熱量營養不良，體重和體態下降時要積極處理；持續吃不好的貓，餵食管可能有幫助。\n\n■ 篩檢與風險（Prevalence、Risk factors 節）\n- 7 歲以上建議篩檢（體重、驗血、驗尿）；7 到 10 歲每年一次，10 歲以上最好每年兩次。\n- 年齡是最一致的風險因子；甲狀腺亢進、持續蛋白尿、反覆輸尿管阻塞和風險增加有關，牙周病可能是。\n\n■ 診斷與分期（Symmetric dimethylarginine、IRIS staging 節）\n- 有些研究看到 SDMA 比肌酸酐早 17 個月升高；後續研究顯示兩者和腎絲球過濾率的相關性相當，SDMA 較不受肌肉量影響。兩者分期不一致時，2 到 4 週後重驗，仍不一致就用較後面的一期。\n\n■ 磷與鈣（Further management of hyperphosphataemia、Management of hypercalcaemia 節）\n- 血磷目標（mg/dL）：第 2 期 2.5–4.5、第 3 期 2.5–5.0、第 4 期 2.5–6.0。處方飲食 4 到 6 週後未達標，可考慮磷結合劑，拌進每一餐；高血鈣的貓避免含鈣的。\n- 約 20% 診斷時離子鈣過高，另 26% 在 12 個月內出現；換成限磷飲食後，約一半的貓血鈣會隨時間上升。血鈣過高時改用每 100 大卡鈣 200 毫克以下、鈣磷比低於 1.4:1 的處方。\n\n■ 其他（dehydration、anaemia、hypertension、Monitoring、Prognosis 節）\n- 居家皮下輸液不是每隻都建議，可用於其他做法後仍持續脫水的貓。紅血球生成素治療開始時建議補鐵。收縮壓最理想低於 140，否則低於 160 mmHg。\n- 剛診斷或有明顯變化時例如每 2 到 4 週追蹤，穩定後每 3 到 6 個月。持續惡化的貓存活中位數 287 天，穩定的 894 天。\n- 五百多隻貓的研究，診斷前 12 個月體重減少的中位數是 8.9%（Clinical signs 節）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554608/",
+    "keywords": [
+      "iCatCare",
+      "CKD",
+      "chronic kidney disease",
+      "renal diet",
+      "RER"
+    ],
+    "disease_tags": [
+      "ckd"
+    ],
+    "url_verified": true,
+    "doi": "10.1177/1098612X261466553",
+    "pmid": "42693626",
+    "pmcid": "PMC13554608",
+    "cited_by": []
   }
 }

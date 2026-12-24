@@ -62,7 +62,7 @@
       else if (isNight && night) { u.set('only24h', '1'); label = '夜間急診'; count = night; }
       else if (isCat && cat) { u.set('cat', '1'); label = '貓專科醫院'; count = cat; }
       else if (sp >= 0 || isNight || isCat) note = `，名單上還沒有${sp >= 0 ? data.sps[sp] + '門診' : isNight ? '夜間急診' : '貓專科'}`;
-      out.push({ url: 'vets.html?' + u, term: where || '全台', title: `${where || '全台'}${label}`, note: `${count} 家${note}`, n: count });
+      out.push({ url: 'vets.html#?' + u, term: where || '全台', title: `${where || '全台'}${label}`, note: `${count} 家${note}`, n: count });
     }
     return out.sort((a, b) => b.n - a.n).slice(0, 4);
   }
@@ -138,7 +138,7 @@
     return hits.filter((h, i) => hits.findIndex(x => x[1] === h[1]) === i).slice(0, 2);
   }
   const popular = data => el('div', { className: 'sr-pop' }, el('h2', { textContent: '常搜的' }),
-    el('div', { className: 'chips' }, ...data.popular.map(([t, url]) => el('a', { className: 'chip', href: root + (url || 'search.html?q=' + encodeURIComponent(t)), textContent: t }))));
+    el('div', { className: 'chips' }, ...data.popular.map(([t, url]) => el('a', { className: 'chip', href: root + (url || 'search.html#?q=' + encodeURIComponent(t)), textContent: t }))));
 
   /* 每一筆都是同一種列：分類（小字）、標題、摘要，整列可點 */
   function row(url, tag, title, body) {

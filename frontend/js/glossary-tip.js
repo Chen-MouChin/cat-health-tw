@@ -23,7 +23,7 @@
     if (g.d) { var d = document.createElement('p'); d.className = 'gl-d'; d.textContent = g.d; pop.appendChild(d); }
     if (g.lib) {
       var a = document.createElement('a');
-      a.href = '../library.html?term=' + encodeURIComponent(key);
+      a.href = '../library.html#?term=' + encodeURIComponent(key);
       a.textContent = '在文獻庫看完整解釋';
       pop.appendChild(a);
     }
