@@ -118,7 +118,7 @@
 <main id="main"><div id="feeding-calc">
   <header class="fc-head">
     <h1>貓咪一天吃多少？</h1>
-    <p>輸入貓的體重、生活階段和包裝上的熱量，算出一天大約幾大卡、乾糧幾克、罐頭幾罐；也能算慢性腎臟病的貓。公式來自歐洲寵物食品工業聯合會（FEDIAF）、世界小動物獸醫協會（WSAVA）、美國動物醫院協會（AAHA）與英國貓福利組織（iCatCare）的指引。結果下的「怎麼算的」可以展開；綠色編號點了會顯示出處和頁碼。</p>
+    <p>輸入貓的體重、生活階段和包裝上的熱量，算出一天大約幾大卡、乾糧幾克、罐頭幾罐；也能算慢性腎臟病的貓。公式來自歐洲寵物食品工業聯合會（FEDIAF）、世界小動物獸醫協會（WSAVA）、美國動物醫院協會（AAHA）等機構的指引。結果下的「怎麼算的」可以展開；綠色編號點了會顯示出處和頁碼。</p>
   </header>
 
   <div class="fc-grid">
@@ -646,7 +646,7 @@ if (typeof module !== "undefined") module.exports = Calc;
       how: (e, r) => [`精瘦的貓：${fmtW(e.w)} 公斤的 0.67 次方約 ${fmt(e.mw, 2)}，再 × 100，約 ${fmt(100 * e.mw)} 大卡`,
         `容易胖的貓：${fmtW(e.w)} 公斤的 0.4 次方約 ${fmt(Math.pow(e.w, 0.4), 2)}，再 × 130，約 ${fmt(130 * Math.pow(e.w, 0.4))} 大卡`,
         `兩個數字中間都可以：${range(r.low, r.high)} 大卡`] },
-    "icatcare-ckd": { name: "iCatCare：慢性腎臟病的貓", claims: ["C-CKD-01"], pow: (e) => [e.w, [0.75]],
+    "icatcare-ckd": { name: "慢性腎臟病的貓", claims: ["C-CKD-01"], pow: (e) => [e.w, [0.75]],
       how: (e, r) => [conv(e.w, 0.75), `基本熱量（貓休息時也會用掉的熱量，英文縮寫 RER）：${fmt(Math.pow(e.w, 0.75), 2)} × 70，約 ${r.rer} 大卡。有些貓吃到這裡就夠`,
         `需要多一點的貓：${r.rer} × 1.2 = ${r.mid} 大卡，到 ${r.rer} × 1.4 = ${r.high} 大卡`] },
     "aaha-loss": { name: "AAHA：減重", tag: "用理想體重算", claims: ["C-CALC-04", "C-CALC-05", "C-CALC-11", "C-CALC-06"], pow: (e, r) => [r.targetKg, [0.75]],
@@ -803,7 +803,7 @@ if (typeof module !== "undefined") module.exports = Calc;
     else if (rows.length > 1) out.push(`<p class="hint">各指引的公式不同（FEDIAF${chip(rows[0].key === "fediaf-active" ? "C-CALC-02" : "C-CALC-01")}、WSAVA${chip("C-KCAL-09")}），這裡並列。要經常看體態，再調整餵的量${chip("C-BCS-06")}。</p>`);
     $("out").innerHTML = out.join("");
     const first = rows[0];
-    $("barText").textContent = first ? `每天 ${range(first.low, first.high)} 大卡（${ROWS[first.key].name.split("：")[0]}）` : "填好資料就會算出結果";
+    $("barText").textContent = first ? `每天 ${range(first.low, first.high)} 大卡${ROWS[first.key].name.includes("：") ? `（${ROWS[first.key].name.split("：")[0]}）` : ""}` : "填好資料就會算出結果";
     writeURL(s);
   }
 
