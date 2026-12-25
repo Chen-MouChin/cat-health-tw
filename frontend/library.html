@@ -186,6 +186,8 @@
     </div>
     <div class="filter-body" id="filter-topic"></div>
   </div>
+  <!-- 手機先收起主題按鈕（展開約 890px，會把文獻推到第二個螢幕之後）；要在畫面出來前執行，版面才不會跳 -->
+  <script>if (matchMedia('(max-width: 599px)').matches) document.querySelector('.filter-group[data-group="topic"]').classList.remove('open');</script>
 
   <!-- 來源（多選）-->
   <div class="filter-group" data-group="source">
