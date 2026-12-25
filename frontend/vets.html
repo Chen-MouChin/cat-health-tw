@@ -59,6 +59,13 @@
 
 .hint { margin: 4px 0 10px; font-size: 15px; color: var(--text-2); }
 .vet-list { display: grid; gap: 10px; }
+/* 清單與縣市按鈕由程式填入，先留好高度，載入時版面才不會跳（261225） */
+#totalCount { display: inline-block; min-width: 2.7em; text-align: center; }
+.vet-list:empty { min-height: 100vh; }
+.city-chips:empty { min-height: 376px; }
+@media (min-width: 400px) { .city-chips:empty { min-height: 328px; } }
+@media (min-width: 560px) { .city-chips:empty { min-height: 232px; } }
+@media (min-width: 900px) { .city-chips:empty { min-height: 184px; } }
 .vet-card { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; border: 1px solid var(--border-strong); border-radius: 16px; background: var(--bg-card); }
 .vet-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--text); }
 .vet-name .pos { font-size: 14px; font-weight: 400; color: var(--text-muted); }

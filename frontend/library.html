@@ -43,6 +43,12 @@
 .filter-group.open .arrow { transform: rotate(90deg); }
 .filter-body { display: none; flex-wrap: wrap; gap: 8px; padding: 2px 14px 14px; }
 .filter-group.open .filter-body { display: flex; }
+/* 主題按鈕由程式填入，先留好高度，載入時版面才不會跳（261225） */
+#filter-topic:empty { min-height: 888px; }
+@media (min-width: 375px) { #filter-topic:empty { min-height: 800px; } }
+@media (min-width: 420px) { #filter-topic:empty { min-height: 756px; } }
+@media (min-width: 560px) { #filter-topic:empty { min-height: 492px; } }
+@media (min-width: 900px) { #filter-topic:empty { min-height: 316px; } }
 .filter-btn { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 0; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font: 500 14px/1.2 var(--ui); cursor: pointer; white-space: nowrap; }
 .filter-btn:hover { background: var(--gold-pale-deep); }
 .filter-btn.active { background: var(--primary); color: var(--accent-on); }
