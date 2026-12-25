@@ -3,7 +3,6 @@
     "description": "貓醫療專業術語對照庫（含組織/期刊/疾病/藥物/檢驗/文獻類型）",
     "last_updated": "2026-10-18"
   },
-
   "guideline": {
     "term": "guideline",
     "full_en": "Clinical Guideline",
@@ -16,7 +15,6 @@
     ],
     "related": []
   },
-
   "consensus_guideline": {
     "term": "consensus_guideline",
     "full_en": "Consensus Guideline",
@@ -28,7 +26,6 @@
     ],
     "related": []
   },
-
   "consensus_statement": {
     "term": "consensus_statement",
     "full_en": "Consensus Statement",
@@ -40,9 +37,10 @@
       "聚焦單一議題（HCM、高血壓等）",
       "證據等級明確標示"
     ],
-    "related": ["ACVIM"]
+    "related": [
+      "ACVIM"
+    ]
   },
-
   "research_paper": {
     "term": "research_paper",
     "full_en": "Research Paper",
@@ -56,7 +54,6 @@
     ],
     "related": []
   },
-
   "educational": {
     "term": "educational",
     "full_en": "Educational Article",
@@ -68,9 +65,11 @@
       "深度引用優先用 guideline",
       "適合作飼主溝通範本"
     ],
-    "related": ["VCA", "Cornell"]
+    "related": [
+      "VCA",
+      "Cornell"
+    ]
   },
-
   "database": {
     "term": "database",
     "full_en": "Database / Reference",
@@ -82,9 +81,10 @@
       "需注意版本/查詢日",
       "適合查找特定條目"
     ],
-    "related": ["ASPCA"]
+    "related": [
+      "ASPCA"
+    ]
   },
-
   "government": {
     "term": "government",
     "full_en": "Government Document",
@@ -96,9 +96,11 @@
       "台灣在地規定（如狂犬病疫苗強制施打）",
       "需注意修訂版本"
     ],
-    "related": ["MOA", "regulation"]
+    "related": [
+      "MOA",
+      "regulation"
+    ]
   },
-
   "SDMA": {
     "term": "SDMA",
     "full_en": "Symmetric Dimethylarginine",
@@ -108,9 +110,12 @@
     "key_points_zh": [
       "與肌酸酐並用更精準"
     ],
-    "related": ["creatinine", "IRIS", "CKD"]
+    "related": [
+      "creatinine",
+      "IRIS",
+      "CKD"
+    ]
   },
-
   "creatinine": {
     "term": "Creatinine（肌酸酐）",
     "full_en": "Serum Creatinine",
@@ -122,9 +127,12 @@
       "需空腹+水合狀態+至少兩次測量",
       "現在通常與 SDMA 並用"
     ],
-    "related": ["SDMA", "BUN", "IRIS"]
+    "related": [
+      "SDMA",
+      "BUN",
+      "IRIS"
+    ]
   },
-
   "UPC": {
     "term": "UPC（尿蛋白/肌酸酐比）",
     "full_en": "Urine Protein-to-Creatinine ratio",
@@ -135,9 +143,12 @@
       "用來判斷有沒有蛋白尿，IRIS 用它把慢性腎病再細分",
       "測量前需排除泌尿道炎症/出血"
     ],
-    "related": ["IRIS", "proteinuria", "CKD"]
+    "related": [
+      "IRIS",
+      "proteinuria",
+      "CKD"
+    ]
   },
-
   "IRIS": {
     "term": "IRIS",
     "full_en": "International Renal Interest Society",
@@ -149,9 +160,12 @@
       "用肌酸酐和 SDMA 分期",
       "再依蛋白尿與血壓做次分期"
     ],
-    "related": ["CKD", "SDMA", "creatinine"]
+    "related": [
+      "CKD",
+      "SDMA",
+      "creatinine"
+    ]
   },
-
   "AAFP": {
     "term": "AAFP",
     "full_en": "American Association of Feline Practitioners",
@@ -164,9 +178,12 @@
       "貓疫苗指引（與 AAHA 聯合）",
       "老貓照護指引"
     ],
-    "related": ["ISFM", "JFMS", "vaccination"]
+    "related": [
+      "ISFM",
+      "JFMS",
+      "vaccination"
+    ]
   },
-
   "ISFM": {
     "term": "ISFM",
     "full_en": "International Society of Feline Medicine",
@@ -178,9 +195,11 @@
       "出版 JFMS（與 FelineVMA 共同）",
       "ISFM 共識指引系列"
     ],
-    "related": ["AAFP", "JFMS"]
+    "related": [
+      "AAFP",
+      "JFMS"
+    ]
   },
-
   "WSAVA": {
     "term": "WSAVA",
     "full_en": "World Small Animal Veterinary Association",
@@ -193,9 +212,11 @@
       "Pain Management Guidelines",
       "推廣犬貓體態評分（BCS）"
     ],
-    "related": ["vaccination", "nutrition"]
+    "related": [
+      "vaccination",
+      "nutrition"
+    ]
   },
-
   "ABCD": {
     "term": "ABCD",
     "full_en": "European Advisory Board on Cat Diseases",
@@ -208,9 +229,13 @@
       "Boehringer Ingelheim 贊助（揭露）",
       "歐洲視角，與 AAFP 互補"
     ],
-    "related": ["FIP", "FeLV", "FIV", "FCoV"]
+    "related": [
+      "FIP",
+      "FeLV",
+      "FIV",
+      "FCoV"
+    ]
   },
-
   "ACVIM": {
     "term": "ACVIM",
     "full_en": "American College of Veterinary Internal Medicine",
@@ -223,9 +248,11 @@
       "心臟病用藥指引",
       "JVIM 期刊出版單位"
     ],
-    "related": ["HCM", "CKD"]
+    "related": [
+      "HCM",
+      "CKD"
+    ]
   },
-
   "Cornell": {
     "term": "Cornell",
     "full_en": "Cornell Feline Health Center",
@@ -239,7 +266,6 @@
     ],
     "related": []
   },
-
   "VCA": {
     "term": "VCA",
     "full_en": "VCA Animal Hospitals",
@@ -254,7 +280,6 @@
     ],
     "related": []
   },
-
   "ASPCA": {
     "term": "ASPCA",
     "full_en": "American Society for the Prevention of Cruelty to Animals",
@@ -266,9 +291,10 @@
       "百合、葡萄、巧克力等毒物清單",
       "需付費諮詢但資料庫免費"
     ],
-    "related": ["toxicology"]
+    "related": [
+      "toxicology"
+    ]
   },
-
   "JFMS": {
     "term": "JFMS",
     "full_en": "Journal of Feline Medicine and Surgery",
@@ -280,9 +306,11 @@
       "ISFM 與 FelineVMA 的共識指引常在這裡發表",
       "子刊 JFMS Open Reports 全部免費閱讀"
     ],
-    "related": ["ISFM", "AAFP"]
+    "related": [
+      "ISFM",
+      "AAFP"
+    ]
   },
-
   "JVMS": {
     "term": "JVMS",
     "full_en": "Journal of Veterinary Medical Science (Japan)",
@@ -296,7 +324,6 @@
     ],
     "related": []
   },
-
   "AABS": {
     "term": "Applied Animal Behaviour Science",
     "full_en": "Applied Animal Behaviour Science (Elsevier)",
@@ -308,9 +335,12 @@
       "ISAE（國際應用動物行為學會）官方刊",
       "多數論文需付費"
     ],
-    "related": ["behavior", "enrichment", "FIC"]
+    "related": [
+      "behavior",
+      "enrichment",
+      "FIC"
+    ]
   },
-
   "KDCAT": {
     "term": "KDCAT",
     "full_en": "Taiwan Kidney Cat Association",
@@ -323,9 +353,11 @@
       "處方飼料台灣售價",
       "皮下輸液在地耗材清單"
     ],
-    "related": ["CKD", "IRIS"]
+    "related": [
+      "CKD",
+      "IRIS"
+    ]
   },
-
   "MOA": {
     "term": "MOA",
     "full_en": "Ministry of Agriculture, Taiwan",
@@ -338,9 +370,11 @@
       "狂犬病疫苗強制施打規定",
       "寵物登記、業者特定許可"
     ],
-    "related": ["regulation", "vaccination"]
+    "related": [
+      "regulation",
+      "vaccination"
+    ]
   },
-
   "CKD": {
     "term": "CKD（慢性腎臟病）",
     "full_en": "Chronic Kidney Disease",
@@ -353,9 +387,13 @@
       "治療：飲食控制 + 磷結合劑 + 皮下輸液",
       "預後和分期有關，越早期發現、存活時間通常越長"
     ],
-    "related": ["IRIS", "SDMA", "creatinine", "FLUTD"]
+    "related": [
+      "IRIS",
+      "SDMA",
+      "creatinine",
+      "FLUTD"
+    ]
   },
-
   "FLUTD": {
     "term": "FLUTD（下泌尿道疾病）",
     "full_en": "Feline Lower Urinary Tract Disease",
@@ -368,9 +406,11 @@
       "FIC 與壓力有關，需環境豐富化",
       "增加飲水量是重要預防"
     ],
-    "related": ["FIC", "urethral_obstruction"]
+    "related": [
+      "FIC",
+      "urethral_obstruction"
+    ]
   },
-
   "FIC": {
     "term": "FIC（貓特發性膀胱炎）",
     "full_en": "Feline Idiopathic Cystitis",
@@ -383,9 +423,11 @@
       "環境豐富化可降低發作",
       "增加濕食、多砂盆"
     ],
-    "related": ["FLUTD", "stress"]
+    "related": [
+      "FLUTD",
+      "stress"
+    ]
   },
-
   "FIP": {
     "term": "FIP（傳染性腹膜炎）",
     "full_en": "Feline Infectious Peritonitis",
@@ -396,9 +438,11 @@
       "分濕性（腹水/胸水）和乾性（神經/眼）",
       "幼貓和多貓家庭高風險"
     ],
-    "related": ["FCoV", "GS-441524"]
+    "related": [
+      "FCoV",
+      "GS-441524"
+    ]
   },
-
   "FCoV": {
     "term": "FCoV（貓冠狀病毒）",
     "full_en": "Feline Coronavirus",
@@ -410,9 +454,10 @@
       "突變機制不明",
       "與 SARS-CoV-2 不同種"
     ],
-    "related": ["FIP"]
+    "related": [
+      "FIP"
+    ]
   },
-
   "GS-441524": {
     "term": "GS-441524",
     "full_en": "GS-441524 (Remdesivir metabolite)",
@@ -424,9 +469,10 @@
       "劑量按 FIP 分型調整",
       "費用高昂"
     ],
-    "related": ["FIP"]
+    "related": [
+      "FIP"
+    ]
   },
-
   "HCM": {
     "term": "HCM（肥厚性心肌病）",
     "full_en": "Hypertrophic Cardiomyopathy",
@@ -439,9 +485,11 @@
       "NT-proBNP 血檢可篩檢",
       "治療依分期：有血栓風險時用 clopidogrel（抗血小板藥），心衰竭時另加利尿劑等"
     ],
-    "related": ["NT-proBNP", "ATE"]
+    "related": [
+      "NT-proBNP",
+      "ATE"
+    ]
   },
-
   "ATE": {
     "term": "ATE（動脈血栓栓塞）",
     "full_en": "Arterial Thromboembolism",
@@ -452,9 +500,11 @@
       "症狀：後肢突然冰冷、無脈、癱瘓",
       "預防靠 clopidogrel"
     ],
-    "related": ["HCM", "clopidogrel"]
+    "related": [
+      "HCM",
+      "clopidogrel"
+    ]
   },
-
   "FORL": {
     "term": "FORL（齒吸收病灶）",
     "full_en": "Feline Odontoclastic Resorptive Lesion",
@@ -467,9 +517,10 @@
       "治療：拔牙，部分類型可做牙冠切除",
       "原因不明，無法預防"
     ],
-    "related": ["dental"]
+    "related": [
+      "dental"
+    ]
   },
-
   "FVRCP": {
     "term": "FVRCP（三合一疫苗）",
     "full_en": "Feline Viral Rhinotracheitis, Calicivirus, Panleukopenia",
@@ -480,9 +531,13 @@
       "接種時程依 WSAVA、AAFP 指引，由獸醫安排",
       "可改用抗體效價檢測決定追加"
     ],
-    "related": ["FHV", "FCV", "FPV", "vaccination"]
+    "related": [
+      "FHV",
+      "FCV",
+      "FPV",
+      "vaccination"
+    ]
   },
-
   "FHV": {
     "term": "FHV-1（貓疱疹病毒）",
     "full_en": "Feline Herpesvirus type 1",
@@ -495,9 +550,12 @@
       "離胺酸（L-lysine）補充曾經很流行，目前的證據不支持",
       "FVRCP 疫苗預防"
     ],
-    "related": ["FCV", "FVRCP", "URI"]
+    "related": [
+      "FCV",
+      "FVRCP",
+      "URI"
+    ]
   },
-
   "FCV": {
     "term": "FCV（貓卡里西病毒）",
     "full_en": "Feline Calicivirus",
@@ -510,9 +568,12 @@
       "FVRCP 疫苗預防",
       "強毒株（VS-FCV）少見，但致死率高"
     ],
-    "related": ["FHV", "FVRCP", "URI"]
+    "related": [
+      "FHV",
+      "FVRCP",
+      "URI"
+    ]
   },
-
   "FPV": {
     "term": "FPV（貓瘟）",
     "full_en": "Feline Panleukopenia Virus",
@@ -525,9 +586,11 @@
       "環境消毒要用對小病毒有效的產品，如稀釋漂白水",
       "與犬小病毒同科"
     ],
-    "related": ["FVRCP", "vaccination"]
+    "related": [
+      "FVRCP",
+      "vaccination"
+    ]
   },
-
   "FeLV": {
     "term": "FeLV（貓白血病病毒）",
     "full_en": "Feline Leukemia Virus",
@@ -539,9 +602,11 @@
       "一歲以下幼貓建議施打，成貓依外出風險評估",
       "與 FIV 不同病毒"
     ],
-    "related": ["FIV", "vaccination"]
+    "related": [
+      "FIV",
+      "vaccination"
+    ]
   },
-
   "FIV": {
     "term": "FIV（貓免疫不全病毒）",
     "full_en": "Feline Immunodeficiency Virus",
@@ -554,9 +619,10 @@
       "免疫低下，易二次感染",
       "與 FeLV 同為反轉錄病毒但不同種"
     ],
-    "related": ["FeLV"]
+    "related": [
+      "FeLV"
+    ]
   },
-
   "T4": {
     "term": "T4（甲狀腺素）",
     "full_en": "Thyroxine (T4)",
@@ -568,9 +634,10 @@
       "邊界值需測 free T4",
       "甲亢治療選擇：藥物、放射碘、手術、處方飼料"
     ],
-    "related": ["hyperthyroidism"]
+    "related": [
+      "hyperthyroidism"
+    ]
   },
-
   "BUN": {
     "term": "BUN（血液尿素氮）",
     "full_en": "Blood Urea Nitrogen",
@@ -582,9 +649,11 @@
       "脫水會升高",
       "BUN/creatinine 比值有診斷意義"
     ],
-    "related": ["creatinine", "CKD"]
+    "related": [
+      "creatinine",
+      "CKD"
+    ]
   },
-
   "PCV": {
     "term": "PCV（血容比/血比容）",
     "full_en": "Packed Cell Volume",
@@ -595,9 +664,11 @@
       "貧血嚴重時，獸醫會評估補充紅血球生成素（EPO）",
       "與 hematocrit (HCT) 同義"
     ],
-    "related": ["CKD", "EPO"]
+    "related": [
+      "CKD",
+      "EPO"
+    ]
   },
-
   "EPO": {
     "term": "EPO（紅血球生成素）",
     "full_en": "Erythropoietin",
@@ -610,9 +681,11 @@
       "需配合鐵劑",
       "費用較高"
     ],
-    "related": ["CKD", "PCV"]
+    "related": [
+      "CKD",
+      "PCV"
+    ]
   },
-
   "URI": {
     "term": "URI（上呼吸道感染）",
     "full_en": "Upper Respiratory Infection",
@@ -625,9 +698,11 @@
       "症狀治療為主",
       "FVRCP 疫苗預防"
     ],
-    "related": ["FHV", "FCV"]
+    "related": [
+      "FHV",
+      "FCV"
+    ]
   },
-
   "IBD": {
     "term": "IBD（發炎性腸道疾病）",
     "full_en": "Inflammatory Bowel Disease",
@@ -640,9 +715,10 @@
       "治療：飲食 + 類固醇 + 維他命 B12",
       "與小細胞淋巴瘤難區分"
     ],
-    "related": ["lymphoma"]
+    "related": [
+      "lymphoma"
+    ]
   },
-
   "OA": {
     "term": "OA（骨關節炎）",
     "full_en": "Osteoarthritis",
@@ -655,9 +731,10 @@
       "NSAIDs 長期使用要監測腎功能",
       "環境改造很重要（降低跳躍）"
     ],
-    "related": ["NSAID"]
+    "related": [
+      "NSAID"
+    ]
   },
-
   "NSAID": {
     "term": "NSAID（非類固醇消炎止痛藥）",
     "full_en": "Non-Steroidal Anti-Inflammatory Drug",
@@ -670,9 +747,11 @@
       "人用的 ibuprofen、aspirin 劑量會讓貓中毒",
       "長期用必須定期監測"
     ],
-    "related": ["pain", "OA"]
+    "related": [
+      "pain",
+      "OA"
+    ]
   },
-
   "FGF23": {
     "term": "FGF23（纖維母細胞生長因子 23）",
     "full_en": "Fibroblast Growth Factor 23",
@@ -684,9 +763,12 @@
       "FelineVMA 的高血磷管理建議把它列為評估磷代謝的指標",
       "用於決定是否限磷"
     ],
-    "related": ["CKD", "IRIS", "phosphate"]
+    "related": [
+      "CKD",
+      "IRIS",
+      "phosphate"
+    ]
   },
-
   "RAAS": {
     "term": "RAAS（腎素-血管收縮素-醛固酮系統）",
     "full_en": "Renin-Angiotensin-Aldosterone System",
@@ -699,9 +781,12 @@
       "脫水時不用，會讓 GFR 明顯下降",
       "需先補水再用藥"
     ],
-    "related": ["CKD", "telmisartan", "ACE"]
+    "related": [
+      "CKD",
+      "telmisartan",
+      "ACE"
+    ]
   },
-
   "GFR": {
     "term": "GFR（腎絲球過濾率）",
     "full_en": "Glomerular Filtration Rate",
@@ -714,9 +799,12 @@
       "下降 = 腎功能變差",
       "RAAS 抑制劑可能短暫降低 GFR"
     ],
-    "related": ["creatinine", "SDMA", "RAAS"]
+    "related": [
+      "creatinine",
+      "SDMA",
+      "RAAS"
+    ]
   },
-
   "open_access": {
     "term": "開放取用（Open Access）",
     "full_en": "Open Access",
@@ -867,6 +955,99 @@
     ],
     "related": [
       "Delgado"
+    ]
+  },
+  "古典制約": {
+    "term": "古典制約",
+    "full_en": "classical conditioning",
+    "full_zh": "古典制約",
+    "category": "behavior",
+    "definition_zh": "把兩件常常一起出現的事連在一起。例如看到外出籠就想到看醫生，或聽到罐頭聲就想到吃飯。",
+    "key_points_zh": [
+      "貓不用做什麼，看到或聽到就會有反應",
+      "可以用來把害怕的東西換成好的印象"
+    ],
+    "related": [
+      "反制約",
+      "減敏",
+      "正向強化"
+    ]
+  },
+  "反制約": {
+    "term": "反制約",
+    "full_en": "counterconditioning",
+    "full_zh": "反制約",
+    "category": "behavior",
+    "definition_zh": "讓害怕的東西後面都接著喜歡的東西，慢慢改掉原本不好的印象。",
+    "key_points_zh": [
+      "先出現害怕的東西，再給零食，順序不要反過來",
+      "通常和減敏一起做"
+    ],
+    "related": [
+      "古典制約",
+      "減敏",
+      "正向強化"
+    ]
+  },
+  "減敏": {
+    "term": "減敏",
+    "full_en": "desensitization",
+    "full_zh": "減敏",
+    "category": "behavior",
+    "definition_zh": "從貓不會怕的程度開始接觸，牠一直很放鬆，才一點一點加強。",
+    "key_points_zh": [
+      "貓一緊張就退回上一步",
+      "和過敏的減敏治療是兩回事"
+    ],
+    "related": [
+      "古典制約",
+      "反制約",
+      "正向強化"
+    ]
+  },
+  "正向強化": {
+    "term": "正向強化",
+    "full_en": "positive reinforcement",
+    "full_zh": "正向強化",
+    "category": "behavior",
+    "definition_zh": "貓做對了就給牠喜歡的東西，牠之後會更常這樣做。",
+    "key_points_zh": [
+      "獎勵可以是食物、遊戲、撫摸或稱讚",
+      "獎勵要給得快"
+    ],
+    "related": [
+      "古典制約",
+      "反制約",
+      "減敏"
+    ]
+  },
+  "響片訓練": {
+    "term": "響片訓練",
+    "full_en": "clicker training",
+    "full_zh": "響片訓練",
+    "category": "behavior",
+    "definition_zh": "用按了會喀嚓響的小工具告訴貓「做對了」，接著給零食。",
+    "key_points_zh": [
+      "按下響片後一兩秒內給獎勵"
+    ],
+    "related": [
+      "古典制約",
+      "反制約",
+      "減敏"
+    ],
+    "article": "cat-environment-enrichment-taiwan"
+  },
+  "洪水法": {
+    "term": "洪水法",
+    "full_en": "flooding",
+    "full_zh": "洪水法",
+    "category": "behavior",
+    "definition_zh": "讓動物一次面對很害怕的東西，又不能逃開。可能讓牠更害怕，現在不建議使用。",
+    "key_points_zh": [],
+    "related": [
+      "古典制約",
+      "反制約",
+      "減敏"
     ]
   }
 }

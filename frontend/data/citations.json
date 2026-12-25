@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "貓健康站 literature database",
-    "total": 330
+    "total": 336
   },
   "WILHELMY-2016-BREED-COAT-BEHAVIOR": {
     "title": "Behavioral associations with breed, coat type, and eye color in single-breed cats",
@@ -6728,6 +6728,159 @@
     "pmcid": "PMC11383104",
     "cited_by": []
   },
+  "EVANGELISTA-2020-FGS-CLINICAL": {
+    "title": "Clinical applicability of the Feline Grimace Scale: real-time versus image scoring and the influence of sedation and surgery",
+    "title_zh": "貓疼痛表情量表的臨床應用：現場評分與看照片評分的比較，以及鎮靜和手術的影響",
+    "authors": "Evangelista MC, Benito J, Monteiro BP, Watanabe R, Doodnaught GM, Pang DS, Steagall PV",
+    "source": "PeerJ 2020;8:e8967. doi:10.7717/peerj.8967",
+    "journal": "PeerJ 8",
+    "year": 2020,
+    "type": "research_paper",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "比較現場看貓打分數和事後看照片打分數，結果一不一樣。65 隻母貓做結紮手術，手術前、鎮靜後 15 分鐘，以及拔管後 0.5 到 24 小時，用貓疼痛表情量表現場評分；部分時間點同時錄影，六個月後由同一位評分者看截圖再評一次（Methods）。兩種方式差距很小，平均差 0.057，現場評分稍微偏高，作者認為對臨床判斷影響很小（Results、Conclusions）。用 acepromazine 加 buprenorphine 鎮靜後，分數和鎮靜前沒有差別；拔管後 24 小時的分數也和手術前沒有差別（Results）。13 隻貓需要追加止痛，給藥一小時後分數下降，現場評分由 0.47 降到 0.21（Results）。圖 1 是量表的圖解，五個部位各評 0 到 2 分：0 分是沒有這個變化，1 分是有一點或不確定，2 分是很明顯。",
+    "status": "pending_review",
+    "url": "https://peerj.com/articles/8967/",
+    "keywords": [
+      "疼痛",
+      "疼痛評估",
+      "結紮",
+      "Feline Grimace Scale"
+    ],
+    "url_verified": true,
+    "doi": "10.7717/peerj.8967",
+    "pmcid": "PMC7164424",
+    "cited_by": []
+  },
+  "MARANGONI-2026-FGS-BRACHYCEPHALIC": {
+    "title": "Challenges using the Feline Grimace Scale in brachycephalic cats with ocular pain",
+    "title_zh": "貓疼痛表情量表用在眼睛疼痛的扁臉貓：遇到的困難",
+    "authors": "Marangoni S, Chow D, Garbin M, St Denis K, Bosmans T, Bukhari SSUH, Vanore M, Steagall PV",
+    "source": "Journal of Feline Medicine and Surgery 2026;28(1):1098612X251401338. doi:10.1177/1098612X251401338",
+    "journal": "Journal of Feline Medicine and Surgery",
+    "year": 2026,
+    "type": "research_paper",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "看貓疼痛表情量表能不能用在扁臉貓。28 隻有眼睛疾病的扁臉貓，包括異國短毛貓 13 隻、波斯貓 5 隻、英國短毛貓 5 隻，在加拿大和香港的醫院錄影，截出 95 張照片，由四位受過訓練的獸醫評分，再和現場評分比較；眼睛那一項看沒生病的那一眼（Methods、Results）。總分的評分者一致性良好（ICC 0.76），耳朵和眼睛也良好，頭的位置中等，口鼻（0.47）和鬍鬚（0.34）很差。給止痛藥後分數下降，手術前由 0.56 降到 0.38，手術後由 0.60 降到 0.36（Results）。照片評分比現場略高，作者認為可能和扁臉貓的臉型有關；用藥後的分數仍接近建議止痛的門檻（Discussion、Conclusions）。限制：沒有一般臉型的貓當對照，部分貓戴著頸圈，評分的都是有經驗的獸醫（Methods、Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12764747/",
+    "keywords": [
+      "疼痛",
+      "疼痛評估",
+      "短吻貓",
+      "眼睛疾病",
+      "Feline Grimace Scale"
+    ],
+    "url_verified": true,
+    "doi": "10.1177/1098612X251401338",
+    "pmid": "41251310",
+    "pmcid": "PMC12764747",
+    "cited_by": []
+  },
+  "MONTEIRO-2023-FGS-CAREGIVERS": {
+    "title": "Can cat caregivers reliably assess acute pain in cats using the Feline Grimace Scale? A large bilingual global survey",
+    "title_zh": "飼主能不能用貓疼痛表情量表可靠地評估急性疼痛：大型雙語全球問卷",
+    "authors": "Monteiro BP, Lee NHY, Steagall PV",
+    "source": "Journal of Feline Medicine and Surgery 2023;25(1):1098612X221145499. doi:10.1177/1098612X221145499",
+    "journal": "Journal of Feline Medicine and Surgery",
+    "year": 2023,
+    "type": "research_paper",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "2021 年用英文和西班牙文做的網路問卷，請飼主替 10 張貓臉照片評分，再和 8 位獸醫比較。至少評了一張照片的有 1,540 份，全部填完的有 1,262 份，來自 66 個國家（Methods、Results）。飼主和獸醫的總分沒有顯著差異，五個部位裡只有口鼻不同，飼主給的分數較高（0.86 對 0.69，P=0.035）。飼主之間總分的一致性良好（ICC 0.65），耳朵和眼睛也良好，口鼻中等，鬍鬚（0.37）和頭的位置（0.38）較差。性別、年齡、國家、有沒有小孩、是不是醫療人員或繁殖者，都不影響總分（Results）。限制：網路自願填答，多數是西方國家的女性；照片是挑過的清楚照片；匿名填寫，同一個人可能填不只一次；也不確定每個人都看過評分說明（Methods、Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10812049/",
+    "keywords": [
+      "疼痛",
+      "疼痛評估",
+      "飼主",
+      "Feline Grimace Scale"
+    ],
+    "url_verified": true,
+    "doi": "10.1177/1098612X221145499",
+    "pmid": "36649089",
+    "pmcid": "PMC10812049",
+    "cited_by": []
+  },
+  "RIEMER-2021-VET-FEAR-REVIEW": {
+    "title": "A Review on Mitigating Fear and Aggression in Dogs and Cats in a Veterinary Setting",
+    "title_zh": "減輕犬貓在動物醫院的恐懼與攻擊：文獻回顧",
+    "authors": "Riemer S, Heritier C, Windschnurer I, Pratsch L, Arhant C, Affenzeller N",
+    "source": "Animals 2021;11(1):158. doi:10.3390/ani11010158",
+    "journal": "Animals 11(1)",
+    "year": 2021,
+    "type": "research_paper",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "整理怎麼減少狗和貓看診時的恐懼與攻擊。減敏是從低到不會引起害怕的強度開始，動物保持放鬆才慢慢加強；強度太高反而會更敏感。反制約是每次出現害怕的東西，後面就接著給很喜歡的食物或遊戲，讓牠把兩件事連在一起；順序要先出現害怕的東西、再給獎勵，兩種方法一起用效果最好。古典反制約不管動物當下的表現都給獎勵，作者認為這樣不會加強恐懼；但動物表現出害怕或攻擊，代表步驟要再調整。洪水法是用全部強度又不讓動物逃開，可能引起恐慌、加重恐懼，因為動物福利的理由已不建議使用。害怕太嚴重時，可以由獸醫評估搭配抗焦慮藥。限制：這是文獻回顧，不少證據和例子來自狗。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7826566/",
+    "keywords": [
+      "減敏",
+      "反制約",
+      "古典制約",
+      "恐懼",
+      "攻擊",
+      "看診"
+    ],
+    "url_verified": true,
+    "doi": "10.3390/ani11010158",
+    "pmid": "33445559",
+    "pmcid": "PMC7826566",
+    "cited_by": []
+  },
+  "RAUCOURT-2025-CLAW-TRIM-DSCC": {
+    "title": "The Effect of Gabapentin on the Efficiency of a Desensitization–Counter-Conditioning Claw-Trimming Protocol for Cats with Healthcare Phobias: A Double-Blind, Placebo-Controlled Crossover Trial",
+    "title_zh": "gabapentin 對怕看診的貓做剪指甲減敏與反制約練習的影響：雙盲安慰劑對照交叉試驗",
+    "authors": "Raucourt L, Masson S",
+    "source": "Animals 2025;15(9):1326. doi:10.3390/ani15091326",
+    "journal": "Animals 15(9)",
+    "year": 2025,
+    "type": "research_paper",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "收了 42 隻害怕看診、在家也很難剪指甲的貓，35 隻完成。練習在家裡或收容所進行，12 天內做 10 次，每次 10 分鐘，把剪指甲拆成 8 步：待在桌上、坐下、給腳掌、讓人握住 5 秒、讓人推出爪子、碰到指甲剪、剪一根、剪完一隻腳。同一步連續成功 3 次、沒有緊張或閃躲才進下一步，成功就給食物（Methods）。每隻貓各有 5 次先吃 gabapentin、5 次吃安慰劑；兩種都吃完的 22 隻，用藥時進步較快（Results）。副作用包括走路不穩、疲倦、食慾增加；結果段寫 42% 的貓有副作用，討論段寫 33%，原文前後不一致。前言提到這類練習花時間，貓太害怕時常常學不進去。限制：貓數不多，由同一位獸醫執行，只測剪指甲，沒有追蹤長期效果；會咬人的貓沒有收（Methods、Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12070960/",
+    "keywords": [
+      "減敏",
+      "反制約",
+      "剪指甲",
+      "gabapentin",
+      "恐懼"
+    ],
+    "url_verified": true,
+    "doi": "10.3390/ani15091326",
+    "pmid": "40362141",
+    "pmcid": "PMC12070960",
+    "cited_by": []
+  },
+  "CISNEROS-2022-UNWANTED-SCRATCHING": {
+    "title": "Unwanted Scratching Behavior in Cats: Influence of Management Strategies and Cat and Owner Characteristics",
+    "title_zh": "貓抓家具的行為：處理方式、貓和飼主特徵的影響",
+    "authors": "Cisneros A, Litwin D, Niel L, Stellato AC",
+    "source": "Animals 2022;12(19):2551. doi:10.3390/ani12192551",
+    "journal": "Animals 12(19)",
+    "year": 2022,
+    "type": "research_paper",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "調查加拿大和美國 2,465 位飼主，58% 說家裡的貓會抓不該抓的東西。會在貓抓對地方時給獎勵、提供劍麻繩和額外的貓抓柱、擋住不想被抓的東西的飼主，回報亂抓的比較少；用罵的或用身體處罰（噴水、輕拍或打）的飼主，回報亂抓的比較多（Results）。作者提醒這只是相關，也可能是貓愛亂抓才常被罵，因果方向還要再研究。限制：網路自願填答，94.3% 是女性，88% 住在加拿大（Discussion）。",
+    "status": "pending_review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9559527/",
+    "keywords": [
+      "抓家具",
+      "正向強化",
+      "處罰",
+      "飼主"
+    ],
+    "url_verified": true,
+    "doi": "10.3390/ani12192551",
+    "pmid": "36230292",
+    "pmcid": "PMC9559527",
+    "cited_by": []
+  },
   "CHENG-2023-FGS-KITTENS": {
     "title": "Construct validity, responsiveness and reliability of the Feline Grimace Scale in kittens",
     "title_zh": "貓疼痛表情量表用在幼貓的建構效度、反應度與信度",
@@ -7158,7 +7311,7 @@
     "type": "research",
     "language": "en",
     "open_access": true,
-    "abstract_zh": "美國密西根 Oakland Veterinary Referral Services 行為醫學科與 Ceva 合作的先導試驗。45 個貓間攻擊至少持續 2 週的多貓家庭（每戶 2 到 5 隻貓），隨機、雙盲分到合成安撫費洛蒙擴散器（20 戶）或安慰劑（25 戶）。開始前 7 天（D−7）飼主都參加講習，學怎麼記錄 12 種攻擊互動，以及處理攻擊的方法（古典制約、用正向強化轉移注意、不處罰不驚嚇貓）；擴散器用 D0 到 D28，記錄到 D42（Methods）。兩組攻擊分數都隨時間下降；D0 到 D28 的組間差異 P=0.06，因為是先導研究，作者把顯著門檻設在 0.10；D0 到 D42 全期重複量測 P=0.0431（Statistical analysis、Results）。貓之間親和行為的分數（OFSIS-Harmony）費洛蒙組略高，但兩組沒有顯著差異（Results）。作者結論是這種費洛蒙有希望用來處理多貓家庭的貓間攻擊。研究由 Ceva Santé Animale 出資，一位作者受僱於 Ceva，第一作者定期替 Ceva 提供顧問服務（Conflict of interest）。",
+    "abstract_zh": "美國密西根 Oakland Veterinary Referral Services 行為醫學科與 Ceva 合作的先導試驗。45 個貓間攻擊至少持續 2 週的多貓家庭（每戶 2 到 5 隻貓），隨機、雙盲分到合成安撫費洛蒙擴散器（20 戶）或安慰劑（25 戶）。開始前 7 天（D−7）飼主都參加講習，學怎麼記錄 12 種攻擊互動，以及處理攻擊的方法（古典制約、用正向強化轉移注意、不處罰不驚嚇貓）；擴散器用 D0 到 D28，記錄到 D42（Methods）。兩組攻擊分數都隨時間下降；D0 到 D28 的組間差異 P=0.06，因為是先導研究，作者把顯著門檻設在 0.10；D0 到 D42 全期重複量測 P=0.0431（Statistical analysis、Results）。貓之間親和行為的分數（OFSIS-Harmony）費洛蒙組略高，但兩組沒有顯著差異（Results）。作者結論是這種費洛蒙有希望用來處理多貓家庭的貓間攻擊。限制：費洛蒙組只有兩隻貓的家庭比較多（55% 對 20%），兩組貓數不同；擴散器還沒插上，兩組的攻擊分數就已經下降，作者認為和講習教飼主不處罰、改用正向引導有關；評分全靠飼主自己回報，停用後只追蹤 2 週（Results、Discussion）。研究由 Ceva Santé Animale 出資，一位作者受僱於 Ceva，第一作者定期替 Ceva 提供顧問服務，另一位作者也替這份稿件提供顧問服務（Conflict of interest）。",
     "status": "pending_review",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6435919/",
     "keywords": [
