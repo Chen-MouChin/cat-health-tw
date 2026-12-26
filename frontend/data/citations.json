@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "貓健康站 literature database",
-    "total": 336
+    "total": 337
   },
   "WILHELMY-2016-BREED-COAT-BEHAVIOR": {
     "title": "Behavioral associations with breed, coat type, and eye color in single-breed cats",
@@ -7975,6 +7975,32 @@
     "doi": "10.1177/1098612X261466553",
     "pmid": "42693626",
     "pmcid": "PMC13554608",
+    "cited_by": []
+  },
+  "FREEMAN-2011-CARDIAC-NUTRITION": {
+    "title": "Can nutrition help with cardiac disease (Proceedings)",
+    "title_zh": "營養對心臟病有沒有幫助（研討會講義）",
+    "authors": "Lisa M. Freeman",
+    "source": "dvm360",
+    "journal": "dvm360 Proceedings（MJH Life Sciences）",
+    "year": 2011,
+    "type": "educational",
+    "language": "en",
+    "open_access": true,
+    "abstract_zh": "塔夫茨大學獸醫營養專科醫師 Freeman 談狗和貓心臟病的飲食（2011-10-01 刊出）。\n\n■ 鈉\n- 還沒有充血性心衰竭的，例如沒有症狀的 HCM 貓：作者只建議輕度限鈉，避開高鈉飲食（每 100 大卡低於 100 毫克），也避開高鈉的零食和人吃的食物。\n- 剛出現充血性心衰竭時：進一步限鈉，每 100 大卡低於 80 毫克。心衰竭更嚴重時，再更嚴格的限鈉可能讓利尿劑用少一點，沒有給數字。\n\n■ 蛋白質與腎病\n- 只有心臟病的貓狗不應限制蛋白質；腎臟病飲食限制蛋白質，除非同時有嚴重腎衰竭，否則不建議給心臟病患者。\n- 超過一半的心臟病貓同時有其他疾病，會影響飲食選擇。\n\n■ 食慾與換食物\n- 飲食要好吃到牠願意吃，才能維持理想體重。較嚴重的患者常時好時壞地沒胃口或挑食，作者會列出幾種合適的飲食讓飼主選。\n- 心衰竭的動物等狀況穩定、回家用藥穩定後，再慢慢換飲食；生病時硬換可能讓牠排斥食物。\n\n■ 零食與餵藥\n- 約三分之一的心臟病貓會吃到零食或人吃的食物；用來包藥的食物常常鈉很高。\n- 每次回診記錄體重，也要評估肌肉量。",
+    "status": "pending_review",
+    "url": "https://www.dvm360.com/view/can-nutrition-help-with-cardiac-disease-proceedings",
+    "keywords": [
+      "心臟病",
+      "HCM",
+      "鈉",
+      "飲食",
+      "心衰竭"
+    ],
+    "disease_tags": [
+      "hcm"
+    ],
+    "url_verified": true,
     "cited_by": []
   }
 }
