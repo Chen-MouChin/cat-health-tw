@@ -962,6 +962,8 @@ function getBodySize(b) {
   return 'medium';
 }
 
+// 連結只收 http、https
+function safeUrl(u) { return /^https?:\/\//i.test(u) ? escapeHtml(u) : '#'; }
 function escapeHtml(s) {
   return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
@@ -974,11 +976,11 @@ function imageUrl(img) {
 function renderDataSources(b) {
   const parts = [];
   if (b.data_source === 'thecatapi') {
-    parts.push(`<a href="${escapeHtml(b.thecatapi_url)}" target="_blank" rel="noopener">TheCatAPI</a>`);
+    parts.push(`<a href="${safeUrl(b.thecatapi_url)}" target="_blank" rel="noopener">TheCatAPI</a>`);
   }
   if (b.wikipedia_url_en || b.wikipedia_url_zh) {
     const url = b.wikipedia_url_zh || b.wikipedia_url_en;
-    parts.push(`<a href="${escapeHtml(url)}" target="_blank" rel="noopener">Wikipedia</a>`);
+    parts.push(`<a href="${safeUrl(url)}" target="_blank" rel="noopener">Wikipedia</a>`);
   }
   if (b.id in SALONEN_BREEDS) {
     parts.push(`<a href="${SALONEN_META.url}" target="_blank" rel="noopener">Salonen 2019</a>（學術論文）`);
@@ -997,7 +999,7 @@ function renderCard(b) {
   const warn = WARN_BREEDS[b.id];
   const iconPrefix = warn ? `<span class="warn-icon warn-${warn.level}" title="${escapeHtml(warn.short)}">${warn.icon}</span> ` : '';
   return `
-    <div class="breed-card" data-id="${b.id}" onclick="openModal('${b.id}')">
+    <div class="breed-card" data-id="${escapeHtml(b.id)}" onclick="openModal(this.dataset.id)">
       <div class="img-wrap">${firstImg?`<img src="${escapeHtml(firstImg)}" alt="${escapeHtml(b.name_zh)}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>圖片載入失敗</div>'">`:`<div class="no-img">無圖片</div>`}</div>
       <div class="body">
         <h3>${iconPrefix}${escapeHtml(b.name_zh)} <span class="en">${escapeHtml(b.name_en)}</span></h3>
@@ -1174,7 +1176,7 @@ function renderComparePicker(currentId) {
         <div id="comparePicker" class="cmp-grid">${items}</div>
         <div class="cmp-actions">
           <span class="cmp-status">已選 <strong id="compareCount">0</strong> / 2</span>
-          <button id="compareGoBtn" onclick="startCompare('${escapeHtml(currentId)}')" disabled>並排比較</button>
+          <button id="compareGoBtn" data-id="${escapeHtml(currentId)}" onclick="startCompare(this.dataset.id)" disabled>並排比較</button>
         </div>
       </div>
     </details>
@@ -1289,9 +1291,9 @@ function openModal(id, opts) {
     `;
   })();
   const linksHtml = `
-    ${b.wikipedia_url_zh?`<a href="${escapeHtml(b.wikipedia_url_zh)}" target="_blank" rel="noopener">中文 Wikipedia</a>`:''}
-    ${b.wikipedia_url_en?`<a href="${escapeHtml(b.wikipedia_url_en)}" target="_blank" rel="noopener">English Wikipedia</a>`:''}
-    ${b.thecatapi_url?`<a href="${escapeHtml(b.thecatapi_url)}" target="_blank" rel="noopener">TheCatAPI</a>`:''}
+    ${b.wikipedia_url_zh?`<a href="${safeUrl(b.wikipedia_url_zh)}" target="_blank" rel="noopener">中文 Wikipedia</a>`:''}
+    ${b.wikipedia_url_en?`<a href="${safeUrl(b.wikipedia_url_en)}" target="_blank" rel="noopener">English Wikipedia</a>`:''}
+    ${b.thecatapi_url?`<a href="${safeUrl(b.thecatapi_url)}" target="_blank" rel="noopener">TheCatAPI</a>`:''}
   `;
   const heroImg = b.images[0];
   const heroUrl = imageUrl(heroImg);
