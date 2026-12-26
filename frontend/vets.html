@@ -633,6 +633,7 @@ function render() {
     container.innerHTML = '';
     hint.innerHTML = (myLoc && noCoord)
       ? `<div class="empty">符合條件的 ${noCoord} 家座標疑似有誤，無法算距離。關閉附近模式就看得到。</div>`
+      : filters.only24h ? `<div class="empty">${DATA.some(v => v.c === filters.city) && !DATA.some(v => v.e === 1 && v.c === filters.city) ? `${filters.city}政府沒有公告夜間急診名單` : '沒有符合條件的夜間急診'}<br><button class="btn" style="margin-top:12px" onclick="document.getElementById('btn24h').click()">看全部動物醫院</button></div>`
       : '<div class="empty"><div class="empty-art cat-art" aria-hidden="true">' + EMPTY_ART + '</div>沒有符合條件的動物醫院</div>';
     moreBtn.style.display = 'none';
     return;

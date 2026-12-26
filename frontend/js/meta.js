@@ -1,7 +1,7 @@
 // 由 build.py 自動生成，請勿手動修改
 const SITE_META = {
-  built_at: "2026-12-25T09:53:00Z",
-  data_updated: "2026-12-25",
+  built_at: "2026-12-26T05:05:31Z",
+  data_updated: "2026-12-26",
   developer: "Chen-MouChin",
   developer_url: "https://github.com/Chen-MouChin"
 };
