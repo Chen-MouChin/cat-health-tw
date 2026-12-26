@@ -33,6 +33,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -170,12 +172,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">疾病</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%82%B3%E6%9F%93%E7%97%85">傳染病</a>
   </nav>
+  <details class="side"><summary>傳染病：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%82%B3%E6%9F%93%E7%97%85">傳染病</a></p><ul><li><a href="fiv-felv-management-taiwan.html">貓愛滋（FIV）與貓白血病（FeLV）</a></li><li><a href="cat-fip-guide-taiwan.html" aria-current="page">貓傳染性腹膜炎（FIP）</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_1">哪些情況建議帶去看醫生</a></li><li><a href="#fip">FIP 是怎麼來的？</a></li><li><a href="#_2">哪些貓風險比較高？</a></li><li><a href="#_3">濕型和乾型有什麼不同？</a></li><li><a href="#fip_1">怎麼確認是不是 FIP？</a></li><li><a href="#gs-441524">GS-441524 怎麼治？</a></li><li><a href="#_10">在台灣怎麼和醫生討論治療？費用怎麼估？</a></li><li><a href="#_11">居家能做的事</a></li><li><a href="#_12">常見問題</a></li></ul><p class="side-h">其他健康問題</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%8E%E8%87%9F">腎臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E6%B3%8C%E5%B0%BF">泌尿</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%BF%83%E8%87%9F">心臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%98%B4%E5%B7%B4%E7%89%99%E9%BD%92">嘴巴牙齒</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%B8%E8%83%83%E8%82%9D%E8%87%9F">腸胃肝臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%AB%E7%98%A4">腫瘤</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%B3%96%E5%B0%BF%E7%97%85%E7%94%B2%E4%BA%A2">糖尿病甲亢</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%9C%BC%E7%9D%9B%E8%80%B3%E6%9C%B5">眼睛耳朵</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E9%A0%90%E9%98%B2">預防</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>貓傳染性腹膜炎（FIP）<span class="vh">：</span><span class="sub">症狀、診斷與 GS-441524 治療</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <g class="anim-breathe" style="transform-origin: 24px 36px;">
@@ -391,6 +394,7 @@
   <script type="application/json" id="gl-data">{"FIP": {"t": "貓傳染性腹膜炎（FIP）", "en": "Feline Infectious Peritonitis", "d": "貓冠狀病毒（FCoV）在貓體內突變後引起的疾病，過去幾乎都會致死。近年 GS-441524 等抗病毒藥物的治療，讓許多貓得以康復。", "lib": true}, "Pedersen": {"t": "Pedersen", "en": "Pedersen NC", "d": "美國加州大學戴維斯分校（UC Davis）的研究者，團隊 2019 年發表抗病毒藥 GS-441524 治療貓傳染性腹膜炎（FIP）的臨床試驗。", "lib": true}, "GS-441524": {"t": "GS-441524（瑞德西韋代謝物）（GS-441524）", "en": "GS-441524 (Remdesivir metabolite)", "d": "治療 FIP（貓傳染性腹膜炎）的抗病毒藥。各國的取得方式與法規不同，使用前要和獸醫討論。", "lib": true}, "Rivalta": {"t": "Rivalta 試驗（Rivalta）", "en": "", "d": "把一滴積液滴進稀醋酸，看會不會散開；陰性時 FIP 的可能性很低，陽性要再用其他檢查確認", "lib": false}, "RT-PCR": {"t": "反轉錄聚合酶連鎖反應（RT-PCR）", "en": "", "d": "偵測 RNA 病毒基因的檢驗", "lib": false}, "ABCD": {"t": "歐洲貓病諮詢委員會（ABCD）", "en": "European Advisory Board on Cat Diseases", "d": "歐洲貓病諮詢委員會，由歐洲各國的獸醫專家組成，針對 FIP、FeLV、FIV 等貓傳染病發布管理指引，在官網免費公開。", "lib": true}, "FCoV": {"t": "貓冠狀病毒（FCoV）", "en": "Feline Coronavirus", "d": "常見的貓腸道病毒，多數貓感染後只有輕微腹瀉或沒有症狀。少數貓體內的病毒會突變，引起 FIP。", "lib": true}, "AAFP": {"t": "美國貓科獸醫師協會（AAFP）", "en": "American Association of Feline Practitioners", "d": "美國專注貓科醫療的獸醫師組織，2024 年 9 月改名為美國貓科獸醫師協會（FelineVMA）。制定多項貓專屬臨床指引（疫苗、老貓、看診壓力管理、疼痛、高血壓等），指引可以免費閱讀全文。", "lib": true}, "EveryCat": {"t": "美國的貓健康研究基金會（EveryCat）", "en": "", "d": "", "lib": false}, "免疫組織化學染色": {"t": "免疫組織化學染色（immunohistochemistry）", "en": "", "d": "用抗體把切片裡特定種類的細胞染出來，幫忙分辨腸道發炎和淋巴瘤", "lib": false}, "FDA": {"t": "美國食品藥物管理局（FDA）", "en": "", "d": "", "lib": false}, "Cornell": {"t": "康乃爾大學貓健康中心（Cornell）", "en": "Cornell Feline Health Center", "d": "康乃爾大學獸醫學院附設貓健康研究與衛教中心。網站提供大量飼主衛教資訊，學術可信度高。", "lib": true}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

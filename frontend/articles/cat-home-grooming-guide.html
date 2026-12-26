@@ -32,6 +32,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -169,12 +171,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">居家照顧</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a>
   </nav>
+  <details class="side"><summary>居家照顧：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a></p><ul><li><a href="cat-litter-box-guide.html">貓砂盆怎麼選</a></li><li><a href="cat-home-grooming-guide.html" aria-current="page">貓咪居家美容</a></li><li><a href="cat-indoor-vs-outdoor-taiwan.html">室內飼養 vs 放養</a></li><li><a href="cat-environment-enrichment-taiwan.html">貓咪環境豐富化與垂直空間</a></li><li><a href="cat-leaving-home-taiwan.html">出遠門時貓怎麼辦</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">哪些情況建議帶去看醫生</a></li><li><a href="#_3">多久梳一次毛、用什麼梳？</a></li><li><a href="#_7">指甲要不要剪、怎麼剪？</a></li><li><a href="#_11">耳朵需要清嗎？</a></li><li><a href="#_12">刷牙怎麼開始？</a></li><li><a href="#_13">貓需要洗澡嗎？</a></li><li><a href="#_14">常見問題</a></li></ul><p class="side-h">其他分類</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7">健康</a></li><li><a href="index.html#?cat=%E9%A3%B2%E9%A3%9F">飲食</a></li><li><a href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a></li><li><a href="index.html#?cat=%E7%94%9F%E5%91%BD%E9%9A%8E%E6%AE%B5">生命階段</a></li><li><a href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>貓咪居家美容<span class="vh">：</span><span class="sub">梳毛、剪指甲、清耳朵的正確方法</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M 10 26 L 14 21 L 34 21 L 38 26 Z" fill="var(--gold)" opacity="0.25" stroke="none"/>
@@ -348,6 +351,7 @@
   <script type="application/json" id="gl-data">{"iCatCare": {"t": "International Cat Care（iCatCare）", "en": "", "d": "英國的貓福利慈善組織", "lib": false}, "Cornell": {"t": "康乃爾大學貓健康中心（Cornell）", "en": "Cornell Feline Health Center", "d": "康乃爾大學獸醫學院附設貓健康研究與衛教中心。網站提供大量飼主衛教資訊，學術可信度高。", "lib": true}, "ASPCA": {"t": "美國防止虐待動物協會（ASPCA）", "en": "American Society for the Prevention of Cruelty to Animals", "d": "美國歷史悠久的動物保護組織，旗下的動物毒物控制中心整理了常見對貓有毒的植物、食物與用品，是查毒物資料常用的來源。", "lib": true}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

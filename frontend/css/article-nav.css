@@ -1,0 +1,59 @@
+/* article-nav.css — 文章分類快速導覽（261226）：文章列表的格子，和文章頁的側欄。行為在 js/article-nav.js，內容由 build.py 產生 */
+.nav-tabs { margin: 0 0 22px; }
+.nav-tabs .chip, .nav-signs .chip { min-height: 44px; font-size: 16px; }
+.nav-lab { margin: 26px 0 10px; font: 600 18px/1.4 var(--ui); color: var(--text); }
+.search-row { margin: 0 0 14px; }
+.nav-note { margin: 28px 0 0; font-size: 15px; color: var(--text-muted); }
+/* 沒有 JavaScript 時全部攤開，連結一樣點得到 */
+.js .nav-cat:not(.on), .js .nav-pan:not(.on), .js.nav-q .nav-tabs, .js.nav-q .nav-cat { display: none; }
+
+.nav-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.nav-tile { display: flex; flex-direction: column; gap: 3px; min-height: 76px; padding: 13px 14px; border: 1px solid var(--border-strong); border-radius: var(--r-card); background: var(--bg-card); color: var(--text); font-family: var(--ui); text-align: left; cursor: pointer; }
+.nav-tile b { font-size: 19px; font-weight: 600; line-height: 1.35; }
+.nav-tile span { font-size: 15px; line-height: 1.45; color: var(--text-2); }
+.nav-tile:hover { border-color: var(--primary); }
+.nav-tile[aria-expanded="true"] { background: var(--primary); border-color: var(--primary); color: var(--accent-on); }
+.nav-tile[aria-expanded="true"] span { color: var(--accent-on); }
+.nav-pan { grid-column: 1 / -1; padding: 0 0 14px; }
+.nav-pan .sec-h { margin: 10px 0 12px; }
+
+.nav-rows { margin: 0; padding: 0; border-top: 1px solid var(--border-strong); list-style: none; }
+.nav-rows li { border-bottom: 1px solid var(--border-strong); }
+.nav-rows a { display: block; padding: 13px 2px; color: var(--text); text-decoration: none; }
+.nav-rows b { display: block; font-size: 18px; font-weight: 600; line-height: 1.45; color: var(--primary-deep); }
+.nav-rows span { display: block; font-size: 15px; line-height: 1.55; color: var(--text-2); }
+.nav-rows a:hover b { text-decoration: underline; text-underline-offset: .2em; }
+.nav-vet { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; margin-top: 14px; padding: 0 16px; border-radius: var(--r-card); background: var(--primary-pale); color: var(--primary-deep); font: 600 17px/1.3 var(--ui); text-decoration: none; }
+.nav-vet:hover { text-decoration: underline; }
+.nav-vet span { font-size: 15px; font-weight: 400; }
+.nav-wait { margin: 0; font-size: 16px; color: var(--text-2); }
+
+/* 文章頁：窄畫面是標題上方一顆可以展開的按鈕，寬畫面是左邊的側欄 */
+.side { margin: 0 0 16px; font-size: 16px; line-height: 1.5; }
+.side summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: var(--r-pill); background: var(--gold-pale); color: var(--text); font-weight: 500; cursor: pointer; list-style: none; }
+.side summary::-webkit-details-marker { display: none; }
+.side summary::after { content: ""; width: 8px; height: 8px; margin-top: -4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.side[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.side-in { padding: 6px 0 10px; border-bottom: 1px solid var(--border-strong); }
+.side-h { margin: 14px 0 4px; font: 600 16px/1.4 var(--ui); color: var(--text); }
+.side-in ul { margin: 0; padding: 0; list-style: none; }
+.side-in li a { display: block; padding: 7px 0; color: var(--text-2); font-weight: 400; text-decoration: none; }
+.side-in li a:hover, .side-h a:hover { color: var(--primary-deep); text-decoration: underline; }
+.side-in li a[aria-current] { color: var(--primary-deep); font-weight: 600; }
+.side-cats { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; }
+
+@media (min-width: 700px) {
+  .nav-tiles { grid-template-columns: repeat(5, 1fr); }
+  .nav-rows { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
+  .nav-vet { max-width: 440px; }
+}
+@media (min-width: 1024px) {
+  main.article-col.has-side { display: grid; grid-template-columns: 192px minmax(0, 1fr); column-gap: 40px; max-width: none; }
+  .has-side > * { grid-column: 2; min-width: 0; }
+  .has-side > .side { grid-column: 1; grid-row: 1 / span 9; align-self: start; position: sticky; top: 88px; max-height: calc(100vh - 104px); margin: 32px 0 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .js .side summary { display: none; }
+  .side-in { padding: 0 6px 16px 0; border: 0; }
+  .side-h:first-child { margin-top: 0; }
+}
+@media (max-width: 1023px) { .has-side .crumb-cat { display: none; } .has-side .crumb { margin-bottom: 8px; } }
+@media print { .side { display: none; } }

@@ -32,6 +32,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -169,12 +171,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">預防保健</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E9%A0%90%E9%98%B2">預防</a>
   </nav>
+  <details class="side"><summary>預防：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E9%A0%90%E9%98%B2">預防</a></p><ul><li><a href="cat-neutering-aftercare-taiwan.html">貓咪結紮</a></li><li><a href="cat-toxoplasma-pregnancy.html" aria-current="page">懷孕與養貓</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">哪些情況建議看醫生</a></li><li><a href="#_3">弓形蟲怎麼傳到人身上？</a></li><li><a href="#_4">為什麼懷孕時要特別注意？</a></li><li><a href="#_5">貓什麼時候會排出卵囊？</a></li><li><a href="#_6">為什麼每天清貓砂有用？</a></li><li><a href="#_7">台灣的狀況</a></li><li><a href="#_8">居家能做的事</a></li><li><a href="#_9">常見問題</a></li></ul><p class="side-h">其他健康問題</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%8E%E8%87%9F">腎臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E6%B3%8C%E5%B0%BF">泌尿</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%BF%83%E8%87%9F">心臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%98%B4%E5%B7%B4%E7%89%99%E9%BD%92">嘴巴牙齒</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%B8%E8%83%83%E8%82%9D%E8%87%9F">腸胃肝臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%AB%E7%98%A4">腫瘤</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%B3%96%E5%B0%BF%E7%97%85%E7%94%B2%E4%BA%A2">糖尿病甲亢</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%9C%BC%E7%9D%9B%E8%80%B3%E6%9C%B5">眼睛耳朵</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%82%B3%E6%9F%93%E7%97%85">傳染病</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>懷孕與養貓<span class="vh">：</span><span class="sub">弓形蟲怎麼傳染、孕期怎麼預防</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path class="anim-tail" style="transform-origin: 37px 33px;" d="M 37 33 C 43 32, 45 24, 41 19 C 39 17, 36 19, 37 23" />
@@ -310,6 +313,7 @@
   <script type="application/json" id="gl-data">{"寄生蟲": {"t": "寄生蟲（parasite）", "en": "", "d": "住在貓身上或體內、靠貓維生的生物，例如跳蚤、蛔蟲、心絲蟲", "lib": false}, "Cornell": {"t": "康乃爾大學貓健康中心（Cornell）", "en": "Cornell Feline Health Center", "d": "康乃爾大學獸醫學院附設貓健康研究與衛教中心。網站提供大量飼主衛教資訊，學術可信度高。", "lib": true}, "AAFP": {"t": "美國貓科獸醫師協會（AAFP）", "en": "American Association of Feline Practitioners", "d": "美國專注貓科醫療的獸醫師組織，2024 年 9 月改名為美國貓科獸醫師協會（FelineVMA）。制定多項貓專屬臨床指引（疫苗、老貓、看診壓力管理、疼痛、高血壓等），指引可以免費閱讀全文。", "lib": true}, "WSAVA": {"t": "世界小動物獸醫協會（WSAVA）", "en": "World Small Animal Veterinary Association", "d": "全球小動物獸醫協會聯盟，制定全球通用的疫苗、營養、疼痛、肝病等指引。WSAVA 疫苗指引是全球參考標準。", "lib": true}, "糖尿病": {"t": "糖尿病（diabetes mellitus）", "en": "", "d": "身體無法正常利用血糖，血糖一直偏高；常見喝多、尿多、吃多卻變瘦", "lib": false, "art": "cat-diabetes-care"}, "IgG": {"t": "免疫球蛋白 G（IgG）", "en": "", "d": "一種抗體", "lib": false}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

@@ -33,6 +33,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -170,12 +172,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">行為</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a>
   </nav>
+  <details class="side"><summary>行為：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a></p><ul><li><a href="cat-zoomies-night-activity.html">貓咪半夜暴衝</a></li><li><a href="cat-aggression-causes-treatment.html">貓咪為什麼會有攻擊行為</a></li><li><a href="cat-anxiety-stress-management.html">貓咪焦慮與壓力管理</a></li><li><a href="cat-inappropriate-elimination.html">貓咪亂尿尿</a></li><li><a href="cat-pheromone-products-guide.html">貓咪費洛蒙產品指南</a></li><li><a href="multi-cat-household-taiwan.html" aria-current="page">多貓家庭</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#n1">N+1 黃金資源法則</a></li><li><a href="#_2">分階段引介流程</a></li><li><a href="#vs">玩耍 vs 真正打架</a></li><li><a href="#_6">紅黃綠介入信號</a></li><li><a href="#_7">台灣公寓空間規劃</a></li><li><a href="#_8">隱性壓力的早期信號</a></li><li><a href="#_9">費洛蒙輔助</a></li><li><a href="#_10">常見問題</a></li></ul><p class="side-h">其他分類</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7">健康</a></li><li><a href="index.html#?cat=%E9%A3%B2%E9%A3%9F">飲食</a></li><li><a href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a></li><li><a href="index.html#?cat=%E7%94%9F%E5%91%BD%E9%9A%8E%E6%AE%B5">生命階段</a></li><li><a href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>多貓家庭<span class="vh">：</span><span class="sub">引介新貓、空間安排與衝突處理</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="35" r="5" fill="var(--primary-pale)"/>
@@ -449,6 +452,7 @@
   <script type="application/json" id="gl-data">{"AAFP": {"t": "美國貓科獸醫師協會（AAFP）", "en": "American Association of Feline Practitioners", "d": "美國專注貓科醫療的獸醫師組織，2024 年 9 月改名為美國貓科獸醫師協會（FelineVMA）。制定多項貓專屬臨床指引（疫苗、老貓、看診壓力管理、疼痛、高血壓等），指引可以免費閱讀全文。", "lib": true}, "ASPCA": {"t": "美國防止虐待動物協會（ASPCA）", "en": "American Society for the Prevention of Cruelty to Animals", "d": "美國歷史悠久的動物保護組織，旗下的動物毒物控制中心整理了常見對貓有毒的植物、食物與用品，是查毒物資料常用的來源。", "lib": true}, "正向強化": {"t": "正向強化（positive reinforcement）", "en": "", "d": "貓做對了就給牠喜歡的東西，牠之後會更常這樣做。", "lib": false}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

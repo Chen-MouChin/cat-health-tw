@@ -33,6 +33,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -170,12 +172,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">居家照顧</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a>
   </nav>
+  <details class="side"><summary>居家照顧：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a></p><ul><li><a href="cat-litter-box-guide.html" aria-current="page">貓砂盆怎麼選</a></li><li><a href="cat-home-grooming-guide.html">貓咪居家美容</a></li><li><a href="cat-indoor-vs-outdoor-taiwan.html">室內飼養 vs 放養</a></li><li><a href="cat-environment-enrichment-taiwan.html">貓咪環境豐富化與垂直空間</a></li><li><a href="cat-leaving-home-taiwan.html">出遠門時貓怎麼辦</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">哪些情況建議帶去看醫生</a></li><li><a href="#_3">貓砂材質怎麼選？</a></li><li><a href="#_4">砂盆本身要怎麼挑？</a></li><li><a href="#_9">要放幾個砂盆、放在哪裡？</a></li><li><a href="#_10">為什麼砂盆設置也是健康問題？</a></li><li><a href="#_11">居家能做的事</a></li><li><a href="#_12">常見問題</a></li></ul><p class="side-h">其他分類</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7">健康</a></li><li><a href="index.html#?cat=%E9%A3%B2%E9%A3%9F">飲食</a></li><li><a href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a></li><li><a href="index.html#?cat=%E7%94%9F%E5%91%BD%E9%9A%8E%E6%AE%B5">生命階段</a></li><li><a href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>貓砂盆怎麼選<span class="vh">：</span><span class="sub">貓砂材質、砂盆大小、數量位置與清潔頻率</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M 10 26 L 14 21 L 34 21 L 38 26 Z" fill="var(--gold)" opacity="0.25" stroke="none"/>
@@ -375,6 +378,7 @@
   <script type="application/json" id="gl-data">{"ISFM": {"t": "國際貓科醫學會（ISFM）", "en": "International Society of Feline Medicine", "d": "全球貓專屬醫學學會（International Cat Care 的獸醫部門），出版 JFMS 期刊與多項共識指引（CKD、糖尿病、高血壓、傳染病等）。", "lib": true}, "AAFP": {"t": "美國貓科獸醫師協會（AAFP）", "en": "American Association of Feline Practitioners", "d": "美國專注貓科醫療的獸醫師組織，2024 年 9 月改名為美國貓科獸醫師協會（FelineVMA）。制定多項貓專屬臨床指引（疫苗、老貓、看診壓力管理、疼痛、高血壓等），指引可以免費閱讀全文。", "lib": true}, "FelineVMA": {"t": "美國貓科獸醫師協會（FelineVMA）", "en": "", "d": "前身 AAFP", "lib": false}, "尿道阻塞": {"t": "尿道阻塞（urethral obstruction）", "en": "", "d": "尿道被結石、黏液栓等堵住而尿不出來，公貓比較常發生，需要盡快處理", "lib": false, "art": "male-cat-urethral-obstruction"}, "Cornell": {"t": "康乃爾大學貓健康中心（Cornell）", "en": "Cornell Feline Health Center", "d": "康乃爾大學獸醫學院附設貓健康研究與衛教中心。網站提供大量飼主衛教資訊，學術可信度高。", "lib": true}, "Buffington": {"t": "Buffington", "en": "C. A. Tony Buffington", "d": "美國俄亥俄州立大學的獸醫研究者，研究貓的特發性膀胱炎與壓力。他的團隊提出潘朵拉（Pandora）症候群的觀點，認為反覆發作的膀胱炎可能是全身壓力反應的一部分，膀胱只是其中一個出問題的地方，所以處理時把環境豐富化、減少壓力放在單純的膀胱用藥之前（BUFFINGTON-2014-PANDORA-FLUTD）。", "lib": true}, "FIC": {"t": "貓特發性膀胱炎（FIC）", "en": "Feline Idiopathic Cystitis", "d": "FLUTD 最常見的原因之一，找不到明確原因（無結石、感染），與壓力、環境、飲水量相關。", "lib": true}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

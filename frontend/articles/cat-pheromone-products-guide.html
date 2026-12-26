@@ -32,6 +32,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -169,12 +171,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">行為</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a>
   </nav>
+  <details class="side"><summary>行為：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a></p><ul><li><a href="cat-zoomies-night-activity.html">貓咪半夜暴衝</a></li><li><a href="cat-aggression-causes-treatment.html">貓咪為什麼會有攻擊行為</a></li><li><a href="cat-anxiety-stress-management.html">貓咪焦慮與壓力管理</a></li><li><a href="cat-inappropriate-elimination.html">貓咪亂尿尿</a></li><li><a href="cat-pheromone-products-guide.html" aria-current="page">貓咪費洛蒙產品指南</a></li><li><a href="multi-cat-household-taiwan.html">多貓家庭</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">費洛蒙是什麼？</a></li><li><a href="#_3">主要產品類型</a></li><li><a href="#_6">使用注意事項</a></li><li><a href="#vs">有效情境 vs 無效情境</a></li><li><a href="#_7">費洛蒙沒效果時</a></li><li><a href="#_8">常見問題</a></li></ul><p class="side-h">其他分類</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7">健康</a></li><li><a href="index.html#?cat=%E9%A3%B2%E9%A3%9F">飲食</a></li><li><a href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a></li><li><a href="index.html#?cat=%E7%94%9F%E5%91%BD%E9%9A%8E%E6%AE%B5">生命階段</a></li><li><a href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>貓咪費洛蒙產品指南<span class="vh">：</span><span class="sub">合成費洛蒙的使用時機與效果</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="35" r="5" fill="var(--primary-pale)"/>
@@ -387,6 +390,7 @@
   <script type="application/json" id="gl-data">{"慢性腎病": {"t": "慢性腎病（chronic kidney disease）", "en": "", "d": "CKD。腎臟功能慢慢變差、無法恢復的病，是老貓常見的疾病，早期常只看到喝多尿多", "lib": false, "art": "cat-ckd-complete-guide"}, "糖尿病": {"t": "糖尿病（diabetes mellitus）", "en": "", "d": "身體無法正常利用血糖，血糖一直偏高；常見喝多、尿多、吃多卻變瘦", "lib": false, "art": "cat-diabetes-care"}, "甲狀腺功能亢進": {"t": "甲狀腺功能亢進（hyperthyroidism）", "en": "", "d": "簡稱甲亢。甲狀腺分泌太多甲狀腺素，是中老年貓最常見的內分泌疾病，常見變瘦但食慾很好、喝多尿多、叫聲變多；要抽血驗 T4 確診", "lib": false, "art": "cat-hyperthyroidism-senior"}, "iCatCare": {"t": "International Cat Care（iCatCare）", "en": "", "d": "英國的貓福利慈善組織", "lib": false}, "gabapentin": {"t": "止痛、鎮靜用藥（gabapentin）", "en": "", "d": "常用在就醫前減壓與慢性疼痛，作用比較快，可能讓貓想睡、走路不穩", "lib": false}, "buspirone": {"t": "抗焦慮藥（buspirone）", "en": "", "d": "要連續吃幾週才見效，由獸醫開立與調整劑量", "lib": false}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

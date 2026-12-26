@@ -33,6 +33,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -170,12 +172,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">居家照顧</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a>
   </nav>
+  <details class="side"><summary>居家照顧：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a></p><ul><li><a href="cat-litter-box-guide.html">貓砂盆怎麼選</a></li><li><a href="cat-home-grooming-guide.html">貓咪居家美容</a></li><li><a href="cat-indoor-vs-outdoor-taiwan.html">室內飼養 vs 放養</a></li><li><a href="cat-environment-enrichment-taiwan.html">貓咪環境豐富化與垂直空間</a></li><li><a href="cat-leaving-home-taiwan.html" aria-current="page">出遠門時貓怎麼辦</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">哪些情況建議帶去看醫生</a></li><li><a href="#_3">為什麼離開家對貓是壓力？</a></li><li><a href="#_4">幾種方式怎麼比？</a></li><li><a href="#_5">請人到家照顧要交代什麼？</a></li><li><a href="#_6">貓旅館怎麼挑？</a></li><li><a href="#_7">動物醫院寄宿要注意什麼？</a></li><li><a href="#_8">出發前要準備什麼？</a></li><li><a href="#_9">接回家以後</a></li><li><a href="#_10">居家能做的事</a></li><li><a href="#_11">常見問題</a></li></ul><p class="side-h">其他分類</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7">健康</a></li><li><a href="index.html#?cat=%E9%A3%B2%E9%A3%9F">飲食</a></li><li><a href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a></li><li><a href="index.html#?cat=%E7%94%9F%E5%91%BD%E9%9A%8E%E6%AE%B5">生命階段</a></li><li><a href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>出遠門時貓怎麼辦<span class="vh">：</span><span class="sub">請人到家照顧、貓旅館與動物醫院寄宿怎麼選</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M 10 26 L 14 21 L 34 21 L 38 26 Z" fill="var(--gold)" opacity="0.25" stroke="none"/>
@@ -397,6 +400,7 @@
   <script type="application/json" id="gl-data">{"WSAVA": {"t": "世界小動物獸醫協會（WSAVA）", "en": "World Small Animal Veterinary Association", "d": "全球小動物獸醫協會聯盟，制定全球通用的疫苗、營養、疼痛、肝病等指引。WSAVA 疫苗指引是全球參考標準。", "lib": true}, "FCV": {"t": "貓卡里西病毒（FCV）", "en": "Feline Calicivirus", "d": "另一個常見上呼吸道病原，特徵是口腔潰瘍。新型強毒株（VS-FCV）罕見但致死率高。", "lib": true}, "AAFP": {"t": "美國貓科獸醫師協會（AAFP）", "en": "American Association of Feline Practitioners", "d": "美國專注貓科醫療的獸醫師組織，2024 年 9 月改名為美國貓科獸醫師協會（FelineVMA）。制定多項貓專屬臨床指引（疫苗、老貓、看診壓力管理、疼痛、高血壓等），指引可以免費閱讀全文。", "lib": true}, "ISFM": {"t": "國際貓科醫學會（ISFM）", "en": "International Society of Feline Medicine", "d": "全球貓專屬醫學學會（International Cat Care 的獸醫部門），出版 JFMS 期刊與多項共識指引（CKD、糖尿病、高血壓、傳染病等）。", "lib": true}, "FHV-1": {"t": "貓疱疹病毒第一型（FHV-1）", "en": "", "d": "貓上呼吸道感染最常見的病毒之一，感染後會潛伏在體內", "lib": false}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

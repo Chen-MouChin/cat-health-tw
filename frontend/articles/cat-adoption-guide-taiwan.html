@@ -33,6 +33,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -170,12 +172,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">養貓入門</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a>
   </nav>
+  <details class="side"><summary>養貓入門：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a></p><ul><li><a href="should-i-adopt-cat-decision-taiwan.html">我適合養貓嗎？10 個自評問題與認養、購買的比較</a></li><li><a href="rehoming-cat-responsibly-taiwan.html">負責任的送養貓咪</a></li><li><a href="cat-adoption-guide-taiwan.html" aria-current="page">台灣認養貓流程</a></li><li><a href="new-cat-first-week-guide.html">新貓到家第一週</a></li><li><a href="mixed-breed-cats-taiwan.html">台灣米克斯貓</a></li><li><a href="scottish-fold-breed-guide-taiwan.html">蘇格蘭折耳貓</a></li><li><a href="renting-with-cats-taiwan.html">在台灣租屋養貓</a></li><li><a href="cat-laws-taiwan.html">台灣養貓法規</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">台灣可以從哪裡認養貓？</a></li><li><a href="#_7">看貓時要怎麼判斷個性？</a></li><li><a href="#_9">認養前要確認哪些健康與法規項目？</a></li><li><a href="#_13">認養合約要看什麼？</a></li><li><a href="#_14">居家能做的事：到家前準備</a></li><li><a href="#_15">認養老貓要先知道什麼？</a></li><li><a href="#_20">常見問題</a></li></ul><p class="side-h">其他分類</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7">健康</a></li><li><a href="index.html#?cat=%E9%A3%B2%E9%A3%9F">飲食</a></li><li><a href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a></li><li><a href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a></li><li><a href="index.html#?cat=%E7%94%9F%E5%91%BD%E9%9A%8E%E6%AE%B5">生命階段</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>台灣認養貓流程<span class="vh">：</span><span class="sub">通路、健康確認、合約與老貓認養</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path class="anim-tail" style="transform-origin: 32px 38px;" d="M 32 38 C 40 38, 43 31, 39 26 C 37 24, 35 26, 36 29" />
@@ -365,6 +368,7 @@
   <script type="application/json" id="gl-data">{"FIV": {"t": "貓免疫不全病毒（FIV）", "en": "Feline Immunodeficiency Virus", "d": "俗稱「貓愛滋」，但與人類 HIV 不能跨種感染。經咬傷傳染，多見於戶外公貓。感染後可活多年。", "lib": true}, "FeLV": {"t": "貓白血病病毒（FeLV）", "en": "Feline Leukemia Virus", "d": "反轉錄病毒，攻擊免疫和造血系統。可致淋巴癌、白血病、貧血。多貓家庭應全部篩檢。", "lib": true}, "AAFP": {"t": "美國貓科獸醫師協會（AAFP）", "en": "American Association of Feline Practitioners", "d": "美國專注貓科醫療的獸醫師組織，2024 年 9 月改名為美國貓科獸醫師協會（FelineVMA）。制定多項貓專屬臨床指引（疫苗、老貓、看診壓力管理、疼痛、高血壓等），指引可以免費閱讀全文。", "lib": true}, "FelineVMA": {"t": "美國貓科獸醫師協會（FelineVMA）", "en": "", "d": "前身 AAFP", "lib": false}, "FVRCP": {"t": "貓三合一疫苗（FVRCP）", "en": "Feline Viral Rhinotracheitis, Calicivirus, Panleukopenia", "d": "貓的核心疫苗之一，預防貓疱疹病毒（FHV-1）、貓卡里西病毒（FCV）與貓瘟（FPV），台灣常叫三合一疫苗。WSAVA 與 AAFP 都把它列為每隻貓都該打的核心疫苗。", "lib": true}, "腫瘤": {"t": "腫瘤（tumor）", "en": "", "d": "身體組織不正常增生形成的團塊，分良性與惡性（癌症）；要靠檢查與切片判斷", "lib": false, "art": "cat-cancer-tumors-guide"}, "ISFM": {"t": "國際貓科醫學會（ISFM）", "en": "International Society of Feline Medicine", "d": "全球貓專屬醫學學會（International Cat Care 的獸醫部門），出版 JFMS 期刊與多項共識指引（CKD、糖尿病、高血壓、傳染病等）。", "lib": true}, "T4": {"t": "甲狀腺素 T4（T4）", "en": "Thyroxine (T4)", "d": "甲狀腺素，甲狀腺分泌的主要激素。老貓甲狀腺亢進時血中 T4 會升高，是診斷甲亢的主要檢驗。", "lib": true}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

@@ -33,6 +33,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -170,12 +172,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">疾病</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%8E%E8%87%9F">腎臟</a>
   </nav>
+  <details class="side"><summary>腎臟：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%8E%E8%87%9F">腎臟</a></p><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_1">哪些情況建議帶去看醫生</a></li><li><a href="#_2">腎臟壞了會發生什麼事</a></li><li><a href="#_3">為什麼早期幾乎看不出來</a></li><li><a href="#iris">IRIS 分期怎麼看</a></li><li><a href="#_4">常見症狀</a></li><li><a href="#_5">飲食管理：最重要的居家措施</a></li><li><a href="#_11">常見合併症與處理方向</a></li><li><a href="#_12">居家能做的事</a></li><li><a href="#_13">常見問題</a></li></ul><p class="side-h">其他健康問題</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E6%B3%8C%E5%B0%BF">泌尿</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%BF%83%E8%87%9F">心臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%98%B4%E5%B7%B4%E7%89%99%E9%BD%92">嘴巴牙齒</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%B8%E8%83%83%E8%82%9D%E8%87%9F">腸胃肝臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%AB%E7%98%A4">腫瘤</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%B3%96%E5%B0%BF%E7%97%85%E7%94%B2%E4%BA%A2">糖尿病甲亢</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%9C%BC%E7%9D%9B%E8%80%B3%E6%9C%B5">眼睛耳朵</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%82%B3%E6%9F%93%E7%97%85">傳染病</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E9%A0%90%E9%98%B2">預防</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>貓咪慢性腎病（CKD）<span class="vh">：</span><span class="sub">分期、飲食與居家照護</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <g class="anim-breathe" style="transform-origin: 24px 36px;">
@@ -504,6 +507,7 @@
   <script type="application/json" id="gl-data">{"CKD": {"t": "慢性腎臟病（CKD）", "en": "Chronic Kidney Disease", "d": "腎臟功能持續、不可逆地退化，是老貓最常見的疾病之一。早期常沒有明顯症狀，要靠血液和尿液檢查發現，再依 IRIS 標準分期。", "lib": true}, "Cornell": {"t": "康乃爾大學貓健康中心（Cornell）", "en": "Cornell Feline Health Center", "d": "康乃爾大學獸醫學院附設貓健康研究與衛教中心。網站提供大量飼主衛教資訊，學術可信度高。", "lib": true}, "IRIS": {"t": "國際腎臟權益協會（IRIS）", "en": "International Renal Interest Society", "d": "國際獸醫腎臟病專家組成的組織，制定犬貓慢性腎病的分期與治療建議，是獸醫判讀腎指數最常用的標準，指引可以在官網免費下載。", "lib": true}, "肌酸酐": {"t": "肌酸酐（creatinine）", "en": "", "d": "肌肉代謝產生的廢物，靠腎臟排出，常用來評估腎功能；數值也會受肌肉量影響", "lib": false}, "SDMA": {"t": "對稱二甲基精胺酸（SDMA）", "en": "Symmetric Dimethylarginine", "d": "血液中的腎功能指標，比傳統的肌酸酐更早反映腎功能下降，也比較不受肌肉量影響，常和肌酸酐一起用來為慢性腎病分期。", "lib": true}, "iCatCare": {"t": "International Cat Care（iCatCare）", "en": "", "d": "英國的貓福利慈善組織", "lib": false}, "ISFM": {"t": "國際貓科醫學會（ISFM）", "en": "International Society of Feline Medicine", "d": "全球貓專屬醫學學會（International Cat Care 的獸醫部門），出版 JFMS 期刊與多項共識指引（CKD、糖尿病、高血壓、傳染病等）。", "lib": true}, "低血鉀": {"t": "低血鉀（hypokalemia）", "en": "", "d": "血液中的鉀太低，可能讓貓肌肉無力、低頭；慢性腎病的貓比較常見", "lib": false}, "甲狀腺亢進": {"t": "甲狀腺亢進（hyperthyroidism）", "en": "", "d": "簡稱甲亢。甲狀腺分泌太多甲狀腺素，是中老年貓最常見的內分泌疾病，常見變瘦但食慾很好、喝多尿多、叫聲變多；要抽血驗 T4 確診", "lib": false, "art": "cat-hyperthyroidism-senior"}, "尿道阻塞": {"t": "尿道阻塞（urethral obstruction）", "en": "", "d": "尿道被結石、黏液栓等堵住而尿不出來，公貓比較常發生，需要盡快處理", "lib": false, "art": "male-cat-urethral-obstruction"}, "高血鈣": {"t": "高血鈣（hypercalcemia）", "en": "", "d": "血液中的鈣太高；原因很多，包括腎病、腫瘤等，要由獸醫找出原因", "lib": false}, "AAFP": {"t": "美國貓科獸醫師協會（AAFP）", "en": "American Association of Feline Practitioners", "d": "美國專注貓科醫療的獸醫師組織，2024 年 9 月改名為美國貓科獸醫師協會（FelineVMA）。制定多項貓專屬臨床指引（疫苗、老貓、看診壓力管理、疼痛、高血壓等），指引可以免費閱讀全文。", "lib": true}, "UPC": {"t": "尿蛋白/肌酸酐比值（UPC）", "en": "Urine Protein-to-Creatinine ratio", "d": "尿液中蛋白質相對於肌酸酐的比例，反映腎臟蛋白漏出程度。CKD 貓的蛋白尿是疾病惡化的重要指標。", "lib": true}, "AAHA": {"t": "美國動物醫院協會（AAHA）", "en": "", "d": "", "lib": false}, "amlodipine": {"t": "降血壓藥（amlodipine）", "en": "", "d": "", "lib": false}, "telmisartan": {"t": "降血壓、減少蛋白尿的藥（telmisartan）", "en": "", "d": "", "lib": false}, "darbepoetin alfa": {"t": "長效紅血球生成素（darbepoetin alfa）", "en": "", "d": "治療腎病貧血", "lib": false}, "maropitant": {"t": "止吐藥（maropitant）", "en": "", "d": "", "lib": false}, "methimazole": {"t": "抗甲狀腺藥（methimazole）", "en": "", "d": "", "lib": false}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

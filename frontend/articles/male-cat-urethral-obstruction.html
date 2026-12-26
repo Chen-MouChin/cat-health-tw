@@ -33,6 +33,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -170,12 +172,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">急症與症狀</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E6%B3%8C%E5%B0%BF">泌尿</a>
   </nav>
+  <details class="side"><summary>泌尿：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E6%B3%8C%E5%B0%BF">泌尿</a></p><ul><li><a href="male-cat-urethral-obstruction.html" aria-current="page">公貓尿道阻塞</a></li><li><a href="cat-inappropriate-elimination.html">貓咪亂尿尿</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">哪些情況建議帶去看醫生</a></li><li><a href="#_3">為什麼公貓特別容易尿道阻塞</a></li><li><a href="#_4">阻塞後體內發生什麼事</a></li><li><a href="#_5">常見成因</a></li><li><a href="#_6">醫院會怎麼做</a></li><li><a href="#_7">居家能做的事</a></li><li><a href="#_8">常見問題</a></li></ul><p class="side-h">其他健康問題</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%8E%E8%87%9F">腎臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%BF%83%E8%87%9F">心臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%98%B4%E5%B7%B4%E7%89%99%E9%BD%92">嘴巴牙齒</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%B8%E8%83%83%E8%82%9D%E8%87%9F">腸胃肝臟</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E8%85%AB%E7%98%A4">腫瘤</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%B3%96%E5%B0%BF%E7%97%85%E7%94%B2%E4%BA%A2">糖尿病甲亢</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E7%9C%BC%E7%9D%9B%E8%80%B3%E6%9C%B5">眼睛耳朵</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E5%82%B3%E6%9F%93%E7%97%85">傳染病</a></li><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7&amp;g=%E9%A0%90%E9%98%B2">預防</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>公貓尿道阻塞<span class="vh">：</span><span class="sub">怎麼辨識、醫院怎麼處理、怎麼預防再發</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M 19 14 C 19 9, 29 9, 29 14" />
@@ -339,6 +342,7 @@
   <script type="application/json" id="gl-data">{"Cornell": {"t": "康乃爾大學貓健康中心（Cornell）", "en": "Cornell Feline Health Center", "d": "康乃爾大學獸醫學院附設貓健康研究與衛教中心。網站提供大量飼主衛教資訊，學術可信度高。", "lib": true}, "ISFM": {"t": "國際貓科醫學會（ISFM）", "en": "International Society of Feline Medicine", "d": "全球貓專屬醫學學會（International Cat Care 的獸醫部門），出版 JFMS 期刊與多項共識指引（CKD、糖尿病、高血壓、傳染病等）。", "lib": true}, "肌酸酐": {"t": "肌酸酐（creatinine）", "en": "", "d": "肌肉代謝產生的廢物，靠腎臟排出，常用來評估腎功能；數值也會受肌肉量影響", "lib": false}, "FIC": {"t": "貓特發性膀胱炎（FIC）", "en": "Feline Idiopathic Cystitis", "d": "FLUTD 最常見的原因之一，找不到明確原因（無結石、感染），與壓力、環境、飲水量相關。", "lib": true}, "Buffington": {"t": "Buffington", "en": "C. A. Tony Buffington", "d": "美國俄亥俄州立大學的獸醫研究者，研究貓的特發性膀胱炎與壓力。他的團隊提出潘朵拉（Pandora）症候群的觀點，認為反覆發作的膀胱炎可能是全身壓力反應的一部分，膀胱只是其中一個出問題的地方，所以處理時把環境豐富化、減少壓力放在單純的膀胱用藥之前（BUFFINGTON-2014-PANDORA-FLUTD）。", "lib": true}, "Pandora": {"t": "潘朵拉（Pandora）", "en": "", "d": "", "lib": false}, "腫瘤": {"t": "腫瘤（tumor）", "en": "", "d": "身體組織不正常增生形成的團塊，分良性與惡性（癌症）；要靠檢查與切片判斷", "lib": false, "art": "cat-cancer-tumors-guide"}, "FIP": {"t": "貓傳染性腹膜炎（FIP）", "en": "Feline Infectious Peritonitis", "d": "貓冠狀病毒（FCoV）在貓體內突變後引起的疾病，過去幾乎都會致死。近年 GS-441524 等抗病毒藥物的治療，讓許多貓得以康復。", "lib": true}, "低血鉀": {"t": "低血鉀（hypokalemia）", "en": "", "d": "血液中的鉀太低，可能讓貓肌肉無力、低頭；慢性腎病的貓比較常見", "lib": false}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');

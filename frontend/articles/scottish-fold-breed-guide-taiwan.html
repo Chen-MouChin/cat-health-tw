@@ -32,6 +32,8 @@
   <link rel="stylesheet" href="../css/theme.css?v=20261224">
   <link rel="stylesheet" href="../css/shell.css?v=20261224">
   <link rel="stylesheet" href="../css/site.css?v=20261224">
+  <link rel="stylesheet" href="../css/article-nav.css?v=20261226">
+  <script>document.documentElement.classList.add("js")</script>
   <script src="../js/theme.js?v=2026121403"></script>
   <style>
     /* 文章頁｜套首頁的「溫暖插畫 × 公共服務」：同一個頁首頁尾、同一組色票與圓角。
@@ -169,12 +171,13 @@
   </div>
 </header>
 
-<main id="main" class="article-col">
+<main id="main" class="article-col has-side">
   <nav class="crumb" aria-label="你在這裡">
     <a href="../">首頁</a><span aria-hidden="true">›</span>
-    <a href="index.html">文章</a><span aria-hidden="true">›</span>
-    <span class="cat-badge">養貓入門</span>
+    <a href="index.html">文章</a><span class="crumb-cat" aria-hidden="true">›</span>
+    <a class="cat-badge crumb-cat" href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a>
   </nav>
+  <details class="side"><summary>養貓入門：文章和段落</summary><nav class="side-in" aria-label="分類與段落"><p class="side-h"><a href="index.html#?cat=%E9%A4%8A%E8%B2%93%E5%85%A5%E9%96%80">養貓入門</a></p><ul><li><a href="should-i-adopt-cat-decision-taiwan.html">我適合養貓嗎？10 個自評問題與認養、購買的比較</a></li><li><a href="rehoming-cat-responsibly-taiwan.html">負責任的送養貓咪</a></li><li><a href="cat-adoption-guide-taiwan.html">台灣認養貓流程</a></li><li><a href="new-cat-first-week-guide.html">新貓到家第一週</a></li><li><a href="mixed-breed-cats-taiwan.html">台灣米克斯貓</a></li><li><a href="scottish-fold-breed-guide-taiwan.html" aria-current="page">蘇格蘭折耳貓</a></li><li><a href="renting-with-cats-taiwan.html">在台灣租屋養貓</a></li><li><a href="cat-laws-taiwan.html">台灣養貓法規</a></li></ul><p class="side-h">這篇的段落</p><ul><li><a href="#30">重點速覽</a></li><li><a href="#_2">哪些情況建議帶去看醫生</a></li><li><a href="#_3">這個病是怎麼來的？</a></li><li><a href="#_4">每隻折耳貓都會發病嗎？</a></li><li><a href="#_5">獸醫組織怎麼看繁殖？</a></li><li><a href="#_6">家裡已經有折耳貓，可以怎麼做？</a></li><li><a href="#_11">正在考慮養折耳貓</a></li><li><a href="#_12">常見問題</a></li></ul><p class="side-h">其他分類</p><ul class="side-cats"><li><a href="index.html#?cat=%E5%81%A5%E5%BA%B7">健康</a></li><li><a href="index.html#?cat=%E9%A3%B2%E9%A3%9F">飲食</a></li><li><a href="index.html#?cat=%E8%A1%8C%E7%82%BA">行為</a></li><li><a href="index.html#?cat=%E5%B1%85%E5%AE%B6%E7%85%A7%E9%A1%A7">居家照顧</a></li><li><a href="index.html#?cat=%E7%94%9F%E5%91%BD%E9%9A%8E%E6%AE%B5">生命階段</a></li></ul></nav></details>
   <article data-pagefind-body>
     <div class="title-row"><h1>蘇格蘭折耳貓<span class="vh">：</span><span class="sub">折耳基因與骨軟骨發育不全</span></h1><span class="title-cat cat-art" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path class="anim-tail" style="transform-origin: 32px 38px;" d="M 32 38 C 40 38, 43 31, 39 26 C 37 24, 35 26, 36 29" />
@@ -340,6 +343,7 @@
   <script type="application/json" id="gl-data">{"osteochondrodysplasia": {"t": "骨軟骨發育不全（osteochondrodysplasia）", "en": "", "d": "軟骨和骨頭發育異常；蘇格蘭折耳貓的折耳和關節病都來自它", "lib": false}, "TRPV4": {"t": "TRPV4 基因（TRPV4）", "en": "", "d": "和軟骨發育有關；蘇格蘭折耳貓的折耳和骨軟骨發育不全來自這個基因的同一個變異", "lib": false}, "International Cat Care": {"t": "英國的貓福利慈善組織（International Cat Care）", "en": "", "d": "", "lib": false}, "iCatCare": {"t": "International Cat Care（iCatCare）", "en": "", "d": "英國的貓福利慈善組織", "lib": false}, "Gandolfi": {"t": "Gandolfi", "en": "Gandolfi B", "d": "貓遺傳學研究者，2016 年找到和蘇格蘭折耳貓折耳、骨軟骨發育不全有關的 TRPV4 基因突變，也發表過緬甸貓低血鉀、德文捲毛貓、柯尼斯捲毛貓的基因研究。", "lib": true}, "乙醯胺酚": {"t": "乙醯胺酚（acetaminophen）", "en": "", "d": "也叫 paracetamol。人用的退燒止痛藥，很多感冒藥、止痛成藥都含這個成分，台灣常見的普拿疼就是。貓代謝這個藥的能力差，不能給貓", "lib": false}}</script>
   <script src="../js/glossary-tip.js?v=20261225" defer></script>
   <script src="../js/meta.js"></script>
+  <script src="../js/article-nav.js?v=20261226"></script>
   <script>
   (function(){
     var q=new URLSearchParams(location.search).get('q');
