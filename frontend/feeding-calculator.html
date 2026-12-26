@@ -700,7 +700,7 @@ if (typeof module !== "undefined") module.exports = Calc;
         `換成每 100 大卡：${fmt(v * 1000)} ÷ ${fmt(k100)} × 100，約 ${fmt(mg)} 毫克`] });
     }
     if (!list.length && !miss.length) return "";
-    const say = (mg) => (mg < 80 ? "比處方飲食常見的範圍還低" : mg <= MAX ? "在處方飲食常見的範圍內" : mg < MAX * 1.1 ? "略高於處方飲食常見的範圍" : `比處方飲食常見的範圍高，約是上限的 ${fmt(mg / MAX, 1)} 倍`);
+    const say = (mg) => (mg < 80 ? "比處方飲食常見的範圍還低" : mg <= MAX ? "在處方飲食常見的範圍內" : mg < MAX * 1.05 ? "約在處方飲食常見範圍的上限" : `比處方飲食常見的範圍高，約是上限的 ${fmt(mg / MAX, 1)} 倍`);
     let h = `<div class="res"><h3>磷：每 100 大卡</h3>${miss.map((m) => `<p class="msg">${m}</p>`).join("")}`;
     if (list.length) {
       h += `<div class="portions">${list.map((x) => `<div class="portion"><span>${x.name}</span><b>${fmt(x.mg)} 毫克</b><span>${say(x.mg)}</span></div>`).join("")}`;
